@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Geo Desk</title>
+<style>
+  :root{
+    --bg:#0e1013; --panel:#16191e; --line:#262b33; --ink:#eceae4; --mute:#8d939d;
+    --accent:#e8b04a; --ok:#6fcf97; --warn:#ff7a66;
+    --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    --sans: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans)}
+  header{position:sticky;top:0;z-index:5;background:rgba(14,16,19,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .bar{max-width:760px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  h1{font:700 22px/1 var(--serif);margin:0;letter-spacing:.01em}
+  h1 span{color:var(--accent)}
+  .grow{flex:1}
+  select,input[type=text]{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;font-size:14px}
+  .progress{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+  .chips{max-width:760px;margin:0 auto;padding:0 16px 12px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+  .chip{white-space:nowrap;border:1px solid var(--line);background:none;color:var(--mute);border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+  .chip.on{background:var(--accent);border-color:var(--accent);color:#1a1405;font-weight:600}
+  main{max-width:760px;margin:0 auto;padding:18px 16px 80px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+  .card.done{opacity:.5}
+  .meta{display:flex;gap:10px;align-items:baseline;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+  .meta .n{font:700 13px var(--serif);color:var(--mute)}
+  .meta .region{color:var(--mute);letter-spacing:.04em;text-transform:none}
+  h2{font:700 20px/1.25 var(--serif);margin:8px 0 12px}
+  textarea{width:100%;background:#0f1216;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit;resize:vertical;min-height:112px}
+  textarea:focus,select:focus,input:focus,button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+  .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+  .count{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums;margin-left:auto}
+  .count.over{color:var(--warn);font-weight:700}
+  button.b{border:1px solid var(--line);background:#1d2127;color:var(--ink);border-radius:8px;padding:8px 12px;font:inherit;font-size:14px;cursor:pointer}
+  button.b:hover{border-color:#3a414c}
+  button.b.primary{background:var(--accent);border-color:var(--accent);color:#1a1405;font-weight:600}
+  button.b.flash{background:var(--ok);border-color:var(--ok);color:#06210f}
+  .take{margin-top:14px;padding:12px 14px;border-left:3px solid var(--accent);background:#12151a;border-radius:0 10px 10px 0}
+  .take .lbl{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
+  .take p{margin:0 0 8px;font-size:15px}
+  .foot{display:flex;gap:12px;align-items:center;margin-top:14px;font-size:13px;color:var(--mute);flex-wrap:wrap}
+  .foot a{color:var(--mute)}
+  .foot label{margin-left:auto;display:flex;gap:6px;align-items:center;cursor:pointer;color:var(--ink)}
+  .settings{border-top:1px solid var(--line);margin-top:28px;padding-top:16px;font-size:13px;color:var(--mute);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .empty{color:var(--mute);text-align:center;padding:60px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1>Geo<span>Desk</span></h1>
+    <div class="grow"></div>
+    <span class="progress" id="progress"></span>
+    <select id="date" aria-label="Day"></select>
+  </div>
+  <div class="chips" id="chips"></div>
+</header>
+<main>
+  <div id="list"><p class="empty">Loading today's drafts…</p></div>
+  <div class="settings">
+    <label for="handle">Your X handle on image cards:</label>
+    <input type="text" id="handle" placeholder="@yourhandle" size="16">
+    <span>Saved on this device only.</span>
+  </div>
+</main>
+
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var store = {
+    get: function(k, d){ try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch(e){ return d; } },
+    set: function(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+  };
+  var day = null, filter = 'All', posted = {};
+
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function getJSON(url){ return fetch(url, {cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }); }
+
+  function flash(btn, text){
+    var old = btn.textContent; btn.textContent = text; btn.classList.add('flash');
+    setTimeout(function(){ btn.textContent = old; btn.classList.remove('flash'); }, 1200);
+  }
+  function copy(text, btn){
+    var done = function(){ flash(btn, 'Copied'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function(){ legacy(text); done(); });
+    } else { legacy(text); done(); }
+  }
+  function legacy(text){
+    var t = document.createElement('textarea'); t.value = text; document.body.appendChild(t);
+    t.select(); try { document.execCommand('copy'); } catch(e){} t.remove();
+  }
+
+  // X counts every link as 23 characters.
+  function xLength(s){ return Array.from(s.replace(/https?:\/\/\S+/g, 'x'.repeat(23))).length; }
+
+  function render(){
+    var items = day.items.filter(function(i){ return filter === 'All' || i.category === filter; });
+    var cats = ['All'].concat(day.items.map(function(i){ return i.category; }).filter(function(c, i, a){ return a.indexOf(c) === i; }));
+    $('chips').innerHTML = cats.map(function(c){
+      return '<button class="chip' + (c === filter ? ' on' : '') + '" data-cat="' + esc(c) + '">' + esc(c) + '</button>';
+    }).join('');
+    $('list').innerHTML = items.map(function(it){
+      var n = day.items.indexOf(it) + 1;
+      return '<article class="card' + (posted[it.id] ? ' done' : '') + '" data-id="' + esc(it.id) + '">' +
+        '<div class="meta"><span class="n">' + String(n).padStart(2, '0') + '</span><span>' + esc(it.category) + '</span><span class="region">' + esc(it.region || '') + '</span></div>' +
+        '<h2>' + esc(it.headline) + '</h2>' +
+        '<textarea aria-label="Tweet text">' + esc(it.tweet) + '</textarea>' +
+        '<div class="row">' +
+          '<button class="b primary" data-act="copy">Copy tweet</button>' +
+          '<button class="b" data-act="copylink">Copy with link</button>' +
+          '<button class="b" data-act="post">Post on X</button>' +
+          '<button class="b" data-act="image">Image card</button>' +
+          '<span class="count"></span>' +
+        '</div>' +
+        '<div class="take"><div class="lbl">Neutral take, for a reply or thread</div><p>' + esc(it.take) + '</p>' +
+          '<button class="b" data-act="copytake">Copy take</button></div>' +
+        '<div class="foot"><span>Source: <a href="' + esc(it.source_url) + '" target="_blank" rel="noopener">' + esc(it.source_name) + '</a></span>' +
+          '<label><input type="checkbox" data-act="done"' + (posted[it.id] ? ' checked' : '') + '> Posted</label></div>' +
+      '</article>';
+    }).join('') || '<p class="empty">Nothing in this category today.</p>';
+    document.querySelectorAll('.card textarea').forEach(updateCount);
+    updateProgress();
+  }
+  function updateCount(ta){
+    var el = ta.parentNode.querySelector('.count'), n = xLength(ta.value);
+    el.textContent = n + ' / 280'; el.classList.toggle('over', n > 280);
+  }
+  function updateProgress(){
+    var n = day.items.filter(function(i){ return posted[i.id]; }).length;
+    $('progress').textContent = n + ' of ' + day.items.length + ' posted';
+  }
+
+  function wrap(ctx, text, maxW){
+    var words = text.split(' '), lines = [], line = '';
+    words.forEach(function(w){
+      var t = line ? line + ' ' + w : w;
+      if (ctx.measureText(t).width > maxW && line) { lines.push(line); line = w; } else line = t;
+    });
+    if (line) lines.push(line);
+    return lines;
+  }
+  function imageCard(it){
+    var W = 1600, H = 900, c = document.createElement('canvas'); c.width = W; c.height = H;
+    var x = c.getContext('2d');
+    x.fillStyle = '#0e1013'; x.fillRect(0, 0, W, H);
+    x.fillStyle = '#e8b04a'; x.fillRect(0, 0, 18, H);
+    x.textBaseline = 'top';
+    x.font = '600 34px system-ui, sans-serif'; x.fillStyle = '#e8b04a';
+    x.fillText((it.category + '  ·  ' + (it.region || '')).toUpperCase(), 110, 100);
+    var size = 92, lines;
+    do { x.font = '700 ' + size + 'px Georgia, serif'; lines = wrap(x, it.headline, W - 220); size -= 6; } while (lines.length * (size + 6) * 1.18 > 520 && size > 44);
+    var lh = (size + 6) * 1.18, y = 190;
+    x.fillStyle = '#eceae4';
+    lines.forEach(function(l){ x.fillText(l, 110, y); y += lh; });
+    x.fillStyle = '#262b33'; x.fillRect(110, H - 150, W - 220, 2);
+    x.font = '500 32px system-ui, sans-serif'; x.fillStyle = '#8d939d';
+    var d = new Date(day.date + 'T00:00:00');
+    x.fillText(d.toLocaleDateString('en-GB', {day:'numeric', month:'long', year:'numeric'}), 110, H - 112);
+    var h = $('handle').value.trim();
+    if (h) { x.textAlign = 'right'; x.fillStyle = '#eceae4'; x.fillText(h, W - 110, H - 112); }
+    c.toBlob(function(blob){
+      var a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+      a.download = day.date + '-' + it.id + '.png'; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
+    }, 'image/png');
+  }
+
+  document.addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if (chip) { filter = chip.dataset.cat; render(); return; }
+    var btn = e.target.closest('[data-act]'); if (!btn || btn.type === 'checkbox') return;
+    var card = btn.closest('.card'), it = day.items.find(function(i){ return i.id === card.dataset.id; });
+    var text = card.querySelector('textarea').value.trim(), act = btn.dataset.act;
+    if (act === 'copy') copy(text, btn);
+    if (act === 'copylink') copy(text + '\n' + it.source_url, btn);
+    if (act === 'copytake') copy(it.take, btn);
+    if (act === 'post') window.open('https://x.com/intent/post?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    if (act === 'image') { imageCard(it); flash(btn, 'Saved'); }
+  });
+  document.addEventListener('input', function(e){ if (e.target.matches('.card textarea')) updateCount(e.target); });
+  document.addEventListener('change', function(e){
+    if (e.target.dataset.act === 'done') {
+      var card = e.target.closest('.card'); posted[card.dataset.id] = e.target.checked;
+      card.classList.toggle('done', e.target.checked);
+      store.set('posted:' + day.date, posted); updateProgress();
+    }
+  });
+  $('handle').value = store.get('handle', '');
+  $('handle').addEventListener('input', function(){ store.set('handle', this.value); });
+
+  function show(d){ day = d; filter = 'All'; posted = store.get('posted:' + d.date, {}); render(); }
+  function loadDay(date){
+    return getJSON('data/' + date + '.json').then(show).catch(function(){
+      $('list').innerHTML = '<p class="empty">Could not load ' + esc(date) + '.</p>';
+    });
+  }
+  function fmt(date){ return new Date(date + 'T00:00:00').toLocaleDateString('en-GB', {weekday:'short', day:'numeric', month:'short'}); }
+
+  if (window.__SEED) {                       // standalone preview file
+    $('date').innerHTML = '<option>' + fmt(window.__SEED.date) + '</option>'; show(window.__SEED);
+  } else {
+    getJSON('data/index.json').then(function(ix){
+      $('date').innerHTML = ix.dates.map(function(d){ return '<option value="' + d + '">' + fmt(d) + '</option>'; }).join('');
+      $('date').addEventListener('change', function(){ loadDay(this.value); });
+      return loadDay(ix.dates[0]);
+    }).catch(function(){ $('list').innerHTML = '<p class="empty">No drafts found yet.</p>'; });
+  }
+})();
+</script>
+</body>
+</html>
