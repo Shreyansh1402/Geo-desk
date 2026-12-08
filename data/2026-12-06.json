@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-06",
+ "items": [
+  {
+   "id": "reko-diq-siege",
+   "category": "Asia",
+   "region": "Pakistan",
+   "visual": "shield",
+   "headline": "Pakistan ends siege at Barrick's Reko Diq mine after deadly hostage attack",
+   "tweet": "Pakistan says its forces have ended a siege at Barrick's Reko Diq copper-gold project in Balochistan. It says three foreign staff, five Pakistani hostages and a soldier were killed, along with all seven attackers. Baloch separatists claimed the raid. #Pakistan #Balochistan",
+   "take": "Reko Diq is the centrepiece of Pakistan's pitch to foreign mining investors, and Barrick had already slowed work there over security. An attack on a site guarded by the army makes that pitch harder, whatever the final toll.",
+   "stat": {
+    "value": "950+",
+    "label": "people brought out safely from the Reko Diq mine camp, according to Balochistan's chief minister"
+   },
+   "fact": "Barrick owns 50% of Reko Diq. Pakistan's federal government and the province of Balochistan hold the other half.",
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
+   "photo_query": "Chagai District Balochistan",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A remote mining camp of prefabricated buildings in a barren desert basin at dawn, a military convoy parked along the perimeter fence, dry mountains on the horizon."
+  },
+  {
+   "id": "kyiv-ballistic-strikes",
+   "category": "Russia-Ukraine",
+   "region": "Ukraine",
+   "visual": "missile",
+   "headline": "Russian ballistic missiles hit homes in Kyiv",
+   "tweet": "Russian ballistic missiles hit homes in Kyiv, killing at least two people and injuring 17, local authorities say. Across Ukraine, officials counted at least eight dead and 59 injured in a day of strikes, including on Kaniv in Cherkasy region. #Ukraine #Kyiv",
+   "take": "Ballistic missiles give far less warning than drones and are harder to intercept, which is why Kyiv keeps asking for air defence. The strikes land as diplomacy shows little movement and a fifth winter of war begins.",
+   "stat": {
+    "value": "59",
+    "label": "people injured across Ukraine in one day of Russian strikes, according to local authorities"
+   },
+   "source_name": "Kyiv Independent",
+   "source_url": "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/",
+   "photo_query": "Kyiv skyline Dnipro",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A damaged residential street in a European capital at first light, firefighters' hoses on the ground, broken windows and scattered debris, emergency vehicles with lights on in the background."
+  },
+  {
+   "id": "temryuk-port-strike",
+   "category": "Russia-Ukraine",
+   "region": "Russia",
+   "visual": "ship",
+   "headline": "Ukraine says it struck Russia's Temryuk port",
+   "tweet": "Ukraine's General Staff says it struck the port of Temryuk in Russia's Krasnodar region, hitting an oil terminal and a fuel depot it says supply Russian forces in occupied Crimea. Days earlier it reported hitting the Taneco refinery in Tatarstan. #Ukraine #Russia",
+   "take": "Kyiv's long-range campaign targets the fuel and export income behind Russia's war effort. Moscow answers with strikes on Ukrainian cities and energy. Each side is betting the other's rear gives out first.",
+   "source_name": "Kyiv Independent",
+   "source_url": "https://kyivindependent.com/news-archive/",
+   "photo_query": "Temryuk port",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A sea port with oil storage tanks and loading arms on a grey winter morning, a column of dark smoke rising from one tank, cargo cranes and a calm estuary in the foreground."
+  },
+  {
+   "id": "shadow-fleet-paris",
+   "category": "Europe",
+   "region": "France / UK / Russia",
+   "visual": "ship",
+   "headline": "France and Britain rally allies against Russia's shadow fleet",
+   "tweet": "France and Britain gathered EU states and allies in Paris to step up pressure on Russia's shadow fleet of oil tankers. A paper prepared for the meeting, seen by Reuters, proposed more boarding operations and inspections at sea. #Russia #Sanctions #Oil",
+   "take": "Boarding ships is a step beyond listing them. It raises the cost for Moscow's oil trade, but also the risk of a confrontation at sea and of legal disputes over flags and passage rights.",
+   "stat": {
+    "value": "12+",
+    "label": "suspected shadow fleet tankers seized by European countries since the start of 2026, according to Reuters"
+   },
+   "fact": "On 1 December the EU's Operation Atalanta carried out its first boarding of a suspected shadow fleet tanker, in the Arabian Sea.",
+   "source_name": "Reuters via Al-Monitor",
+   "source_url": "https://www.al-monitor.com/originals/2026/12/western-allies-weigh-more-ship-boardings-disrupt-russias-shadow-fleet",
+   "photo_query": "oil tanker ship at sea",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A navy patrol vessel sailing alongside a large, rusting oil tanker on open sea under an overcast sky, a small boarding boat crossing the water between them."
+  },
+  {
+   "id": "eu-russian-visas",
+   "category": "Europe",
+   "region": "EU / Russia",
+   "visual": "globe",
+   "headline": "EU agrees to cut visas for Russian tourists 'to the minimum'",
+   "tweet": "EU interior ministers have agreed to cut visas for Russian tourists and sports teams to a minimum, citing Moscow's attacks on Ukraine and hybrid operations in Europe. The pledge is non-binding and sets no targets, leaving it to each member state. #EU #Russia",
+   "take": "Supporters see it as closing a loophole while the war continues. Critics say it punishes ordinary Russians and cuts their contact with Europe. With no numbers attached, the real test is what France, Italy and Spain do.",
+   "stat": {
+    "value": "477,878",
+    "label": "tourist visas issued by EU states to Russian nationals in 2025, the most since the full-scale invasion, according to LRT"
+   },
+   "source_name": "Euronews",
+   "source_url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum",
+   "photo_query": "Schengen visa passport",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A closed passport and a boarding pass lying on an airport border control desk, an empty queue lane and glass booths softly out of focus behind."
+  },
+  {
+   "id": "f16-hormuz",
+   "category": "Middle East",
+   "region": "Iran / Gulf",
+   "visual": "missile",
+   "headline": "US F-16 goes down near the Strait of Hormuz; pilot rescued",
+   "tweet": "A US F-16 went down near the Strait of Hormuz on Friday. The US military says the pilot was rescued in good condition and the cause is under investigation. Iran claims the jet was probably hit by friendly fire. #Hormuz #Iran #US",
+   "take": "Two accounts and no independent confirmation yet. Either way, it shows how crowded and tense the airspace over the strait has become, where one mistake can quickly turn into an international incident.",
+   "fact": "In normal times about a fifth of the world's oil passes through the Strait of Hormuz, which is roughly 33 km wide at its narrowest point.",
+   "source_name": "Reuters via Yahoo News",
+   "source_url": "https://sg.news.yahoo.com/latest-news-bulletin-december-5th-110015156.html",
+   "photo_query": "Strait of Hormuz",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A rescue helicopter hovering low over a calm blue sea at sunset, an orange life raft on the water below, a rocky desert coastline far in the distance."
+  },
+  {
+   "id": "machado-convoy",
+   "category": "Americas",
+   "region": "Venezuela",
+   "visual": "ballot",
+   "headline": "Machado's convoy pelted with stones on pilgrimage route in Venezuela",
+   "tweet": "Stones and bottles were thrown at Maria Corina Machado's convoy in western Venezuela as she travelled to a pilgrimage for the Virgin of Coromoto, a Reuters witness says. No injuries were reported. A press union blamed government supporters. #Venezuela",
+   "take": "It is being reported as the first public security threat to the opposition since Machado returned to the country in October. How the authorities respond will show how much room the opposition has to campaign openly.",
+   "source_name": "Reuters via US News",
+   "source_url": "https://www.usnews.com/news/world/articles/2026-12-05/convoy-of-venezuelan-opposition-leader-machado-targeted-with-stones-bottles",
+   "photo_query": "Basilica Virgen de Coromoto Guanare",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A convoy of cars moving along a rural road through green plains towards a large modern basilica, a crowd with Venezuelan flags seen from behind lining the roadside."
+  },
+  {
+   "id": "gambia-election",
+   "category": "Africa",
+   "region": "Gambia",
+   "visual": "ballot",
+   "headline": "Gambia votes as Barrow seeks a third term",
+   "tweet": "Gambia voted on Saturday in a presidential election in which Adama Barrow is seeking a third term. He took power after Yahya Jammeh's 2016 defeat, and the constitution still has no term limits. More than 1.1 million people were registered. #Gambia #Africa",
+   "take": "Gambia's votes since Jammeh have been judged free and fair, so this is less about whether the election is clean and more about whether a young democracy sets limits on its own leaders.",
+   "stat": {
+    "value": "1.1 million+",
+    "label": "registered voters in Gambia, a country of 2.4 million people, according to AFP"
+   },
+   "source_name": "AFP via Kuwait Times",
+   "source_url": "https://kuwaittimes.com/article/54645/world/gambia-votes-saturday-in-key-test-for-democracy-as-barrow-seeks-3rd-term/",
+   "photo_query": "Banjul Gambia",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A row of painted metal ballot drums on a table under a tree in a West African schoolyard, a long queue of voters seen from behind in bright morning sun."
+  },
+  {
+   "id": "japan-taiwan-pact",
+   "category": "Asia",
+   "region": "Japan / Taiwan / China",
+   "visual": "talks",
+   "headline": "Japan and Taiwan to sign trade agreement next week",
+   "tweet": "Japan and Taiwan are set to sign a trade agreement next week covering five areas, including digital trade and supply chains, the Korea Herald reports. It comes as Tokyo's ties with Beijing remain strained over PM Takaichi's Taiwan remarks. #Japan #Taiwan #China",
+   "take": "Tokyo has no formal diplomatic ties with Taipei, so economic pacts carry political weight. Beijing is likely to read it as a signal while Tokyo presents it as business. Watch China's response next week.",
+   "source_name": "Korea Herald",
+   "source_url": "https://mbiz.heraldcorp.com/article/10958202",
+   "photo_query": "Taipei 101 skyline",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Two fountain pens and two leather document folders on a polished table before a signing ceremony, a container port visible through the window behind."
+  },
+  {
+   "id": "lagarde-wef",
+   "category": "Tech & Trade",
+   "region": "Global",
+   "visual": "chart",
+   "headline": "Christine Lagarde elected head of the World Economic Forum",
+   "tweet": "Christine Lagarde has been elected head of the World Economic Forum, Euronews reports. She became president of the European Central Bank in 2019. #WEF #Economy",
+   "take": "The Forum has been rebuilding since its founder's exit in 2025. Choosing a central banker with long political experience points to a bid for credibility with governments as much as with business.",
+   "source_name": "Euronews",
+   "source_url": "https://www.euronews.com/video/2026/12/04/christine-lagarde-elected-as-head-of-world-economic-forum",
+   "photo_query": "Davos Congress Centre",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A snow-covered Alpine town at dusk with a modern conference centre lit from inside, rows of international flags along the entrance road."
+  }
+ ]
+}
