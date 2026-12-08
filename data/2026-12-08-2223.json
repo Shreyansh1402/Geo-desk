@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "id": "ganga-treaty-four-days",
+   "category": "India",
+   "region": "India / Bangladesh",
+   "visual": "water",
+   "headline": "Ganga water treaty with Bangladesh expires in four days, with no talks yet",
+   "tweet": "4 days left. The 30-year Ganga water-sharing treaty between India and Bangladesh ends on December 12, and formal talks to renew it have not begun, Al Jazeera reports. Dhaka says it is waiting for Delhi. Delhi points to the Joint Rivers Commission. #India #Bangladesh #Ganga",
+   "take": "The treaty has no automatic renewal. The dry-season sharing schedule starts on January 1, so watch for a short extension or a late start to talks.",
+   "stat": {
+    "value": "54",
+    "label": "rivers shared by India and Bangladesh; the Ganga is the only one with a treaty, per Al Jazeera"
+   },
+   "fact": "The Ganga treaty was signed on 12 December 1996 and covers water sharing at the Farakka Barrage in West Bengal.",
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry",
+   "photo_query": "Farakka Barrage",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A long river barrage with rows of steel gates stretching across a wide brown river at sunrise, low water exposing sandbars, a small wooden fishing boat in the foreground."
+  },
+  {
+   "id": "modi-canada-agenda",
+   "category": "India",
+   "region": "India / Canada",
+   "visual": "talks",
+   "headline": "Modi heads to Canada with trade, energy and defence on the agenda",
+   "tweet": "PM Modi is in Toronto on Friday and Ottawa on Saturday. Canada calls it the first bilateral visit by an Indian PM since 2015. India's foreign ministry says the focus is trade, energy and defence. Foreign Secretary Vikram Misri spoke of a \"reset\" in ties. #IndiaCanada #Modi",
+   "take": "Ties froze in 2023 over the Nijjar killing, which India denies any role in. Watch whether the trade pact known as CEPA is signed during the visit.",
+   "stat": {
+    "value": "$70 bn",
+    "label": "two-way trade goal for 2030 set by India and Canada, according to the Canadian Prime Minister's office"
+   },
+   "source_name": "AFP via Business Recorder",
+   "source_url": "https://www.brecorder.com/news/40452653/indias-modi-to-focus-on-trade-defence-and-energy-during-canada-visit",
+   "photo_query": "Parliament Hill Ottawa",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A grand stone parliament building with a clock tower on a snowy hill above a frozen river in winter light, two national flags on poles in the foreground moving in the wind."
+  },
+  {
+   "id": "india-us-deal-final-stage",
+   "category": "Tech & Trade",
+   "region": "India / United States",
+   "visual": "chart",
+   "headline": "Goyal says India-US trade deal is in its final stage",
+   "tweet": "The India-US trade deal is in its \"final stage\" and could be done in the coming days, Commerce Minister Piyush Goyal said on Tuesday. He added that India has made no firm promise to buy $500 billion of US goods. It has only stated an intention. #IndiaUS #Trade",
+   "take": "Goyal also said India does not negotiate against a deadline and that farmers' interests are protected. PM Modi and President Trump are both due at the G20 summit in Miami on December 14-15.",
+   "source_name": "NationPress",
+   "source_url": "https://www.nationpress.com/business/india-us-trade-deal-nears-finish-line-goyal",
+   "photo_query": "Jawaharlal Nehru Port container terminal",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A busy container port at dusk with tall cranes loading a large cargo ship, stacks of coloured containers in neat rows, calm sea behind."
+  },
+  {
+   "id": "nimroz-air-strikes",
+   "category": "Asia",
+   "region": "Pakistan / Afghanistan",
+   "visual": "missile",
+   "headline": "Pakistan bombs Afghanistan's Nimroz after Reko Diq mine attack",
+   "tweet": "Pakistan says its air strikes killed more than three dozen militants in Afghanistan's Nimroz province, tying them to last week's attack on the Reko Diq mine. An Afghan official says three Afghan soldiers died. Al Jazeera could not verify either count. #Pakistan #Afghanistan",
+   "take": "Pakistan's information minister claimed one target was a go-between for India's RAW and the Taliban. India has rejected claims it was involved in the mine attack and has not commented on the new statement.",
+   "fact": "The Reko Diq attack killed eight people and was claimed by the Baloch Liberation Front, Al Jazeera reports.",
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+   "photo_query": "Zaranj Nimroz Province",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A flat desert border town of low mud-brick buildings under a hazy sky, a thin column of smoke rising in the distance, an empty dusty road in the foreground."
+  },
+  {
+   "id": "qatar-umm-slal",
+   "category": "Middle East",
+   "region": "Qatar / Iran / Gulf",
+   "visual": "ship",
+   "headline": "Qatar blames Iran after its gas tanker is hit in the Gulf",
+   "tweet": "Qatar says Iran attacked one of its gas tankers. Owner Nakilat said the LNG carrier Umm Slal was hit by an \"unidentified object\" in the Gulf on Monday. No crew were hurt. Qatar's foreign ministry called it a hostile act and a breach of international law. #Qatar #Hormuz #LNG",
+   "take": "Qatar has been a go-between with Iran, so this public rebuke stands out. India buys a large share of its LNG from Qatar, so damage to Qatari tankers is a direct supply worry.",
+   "stat": {
+    "value": "150+",
+    "label": "incidents involving commercial ships since March, recorded by the International Maritime Organization, per Al Jazeera"
+   },
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
+   "photo_query": "LNG carrier ship",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large gas tanker with four white dome tanks sailing on a hazy blue sea, a rocky coastline faint on the horizon, morning light."
+  },
+  {
+   "id": "helsinki-shelter-summit",
+   "category": "Russia-Ukraine",
+   "region": "Ukraine / Finland",
+   "visual": "shield",
+   "headline": "Ukraine gets €115 million for bomb shelters at Helsinki summit",
+   "tweet": "Ukraine won pledges of €115 million for bomb shelters at a summit in Helsinki on Tuesday, the Kyiv Independent reports. Finland also plans a €340 million military aid package, with air defence, this week. The first shelter is for a kindergarten in Sumy. #Ukraine #Finland",
+   "take": "The money comes as Russian strikes on cities continue. Ukraine's regional officials reported 7 killed and 49 injured in attacks over the past day.",
+   "stat": {
+    "value": "87",
+    "label": "shelter projects in 16 regions of Ukraine being worked on by the shelter coalition, according to President Zelensky"
+   },
+   "source_name": "Kyiv Independent",
+   "source_url": "https://kyivindependent.com/ukraine-secures-funding-for-shelters-air-defense-during-zelenskys-visit-to-finland/",
+   "photo_query": "Helsinki Government Palace",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. The entrance of a new concrete underground shelter beside a low school building in winter, heavy steel door half open, snow on the ground, bare trees."
+  },
+  {
+   "id": "trump-shutdown-troops",
+   "category": "Americas",
+   "region": "United States",
+   "visual": "gavel",
+   "headline": "Trump warns of troop pullbacks and aid cuts if the government shuts down",
+   "tweet": "Trump says a US government shutdown would force him to move troops out of Europe, Asia and Africa and stop foreign aid, including to Ukraine. Congress has until Friday to pass funding. Senate Democrats want to cut money for military action against Iran. #Trump #Shutdown",
+   "take": "Al Jazeera notes it is unclear whether aid could be held back without Congress. For India the watch point is any change to the US military presence in Asia.",
+   "fact": "The US shutdown in October 2025 lasted 43 days, Al Jazeera reports.",
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
+   "photo_query": "United States Capitol",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large white domed capitol building at night under a dark cloudy sky, lights on in a few windows, empty wet plaza reflecting the lamps."
+  },
+  {
+   "id": "vande-bharat-sleeper-112",
+   "category": "Infrastructure",
+   "region": "India",
+   "visual": "train",
+   "headline": "Vande Bharat sleeper trains run at 112% occupancy",
+   "tweet": "India's Vande Bharat sleeper trains ran at 112% average occupancy and carried 6.31 lakh passengers between January 22 and November 30, railway figures show. Six services now run on three routes. Mumbai-Bengaluru is the busiest, at 122%. #VandeBharat #IndianRailways",
+   "take": "Occupancy above 100% means seats are resold along the route as passengers get on and off. Strong demand supports the plan to add more sleeper trainsets.",
+   "stat": {
+    "value": "6.31 lakh",
+    "label": "passengers carried by Vande Bharat sleeper trains from 22 Jan to 30 Nov 2026, per railway figures reported by Deccan Herald"
+   },
+   "fact": "The first Vande Bharat sleeper service began in January 2026 on the Howrah-Guwahati route.",
+   "source_name": "Deccan Herald",
+   "source_url": "https://www.deccanherald.com/india/vande-bharat-sleeper-trains-clock-112-occupancy-carry-over-631-lakh-passengers-4245252",
+   "photo_query": "Vande Bharat Express",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A sleek modern white and orange electric train standing at a clean railway platform at dawn, soft light on its aerodynamic nose, empty platform with overhead wires."
+  },
+  {
+   "id": "roman-first-images",
+   "category": "Science",
+   "region": "Space",
+   "visual": "satellite",
+   "headline": "NASA's Roman telescope sends back its first images",
+   "tweet": "300 million stars in one picture. NASA has released the first images from its new Roman Space Telescope, including a view of the Milky Way's centre made of more than 10 billion pixels. Roman sees a patch of sky 100 times wider than Hubble can. #NASA #Space #Astronomy",
+   "take": "Roman launched in August and starts full science work next month. NASA expects it to find about 100,000 new planets around other stars.",
+   "stat": {
+    "value": "1.6 million km",
+    "label": "distance from Earth to the Roman Space Telescope's parking spot in space, per NASA figures reported by Al Jazeera"
+   },
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope",
+   "photo_query": "Nancy Grace Roman Space Telescope",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A space telescope with a silver barrel and wide solar panel shield floating in deep space, a dense glowing band of the Milky Way filling the background."
+  },
+  {
+   "id": "brazil-marine-forest",
+   "category": "Science",
+   "region": "Brazil",
+   "visual": "globe",
+   "headline": "Brazil maps the world's largest tropical marine forest",
+   "tweet": "Scientists in Brazil have mapped an underwater forest covering at least 14,500 sq km, the largest tropical marine forest known. It lies off the states of Bahia and Espirito Santo and took nearly ten years to chart. The study is in the journal Current Biology. #Ocean #Science",
+   "take": "The lead scientist says such forests pull carbon from the sea and need protection. The forest may reach 20,000 sq km once its northern edge is mapped.",
+   "stat": {
+    "value": "14,500 sq km",
+    "label": "minimum size of the marine forest mapped off Brazil, according to the study in Current Biology"
+   },
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest",
+   "photo_query": "Abrolhos Marine National Park",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. An underwater scene of dense brown and green seaweed swaying over a sandy tropical seabed, shafts of sunlight coming down through clear blue water, small fish among the fronds."
+  }
+ ],
+ "threads": [
+  {
+   "id": "ganga-treaty-explainer",
+   "title": "The Ganga water treaty runs out on December 12. What happens next?",
+   "category": "India",
+   "visual": "water",
+   "tweets": [
+    "A 30-year water deal between India and Bangladesh runs out on December 12. No new deal is ready. Here is what the Ganga treaty is, why it matters to millions of people, and what could happen next.",
+    "The treaty was signed on December 12, 1996. It sets how the Ganga's water is shared at the Farakka Barrage in West Bengal in the dry season, when the river runs low. India and Bangladesh share 54 rivers. This is the only one with a treaty.",
+    "The treaty does not renew by itself. Bangladesh says it has asked for talks and is waiting for Delhi. India says water issues should go through the Joint Rivers Commission. India's water minister wrote on Monday that he is confident of cooperation, but set no talks.",
+    "Why Dhaka worries: Al Jazeera reports the Gorai river has nearly dried up and parts of a 956 sq km irrigation project no longer work. Politics adds strain. Former PM Sheikh Hasina has been in India since August 2024 and faces a death sentence at home.",
+    "What to watch: the dry-season sharing schedule starts on January 1. One expert quoted by Al Jazeera suggests a short extension to buy time. Another says the main hurdle is political, not the water itself. Bangladesh is also planning a $2.8 billion Padma Barrage."
+   ],
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry"
+  },
+  {
+   "id": "india-canada-reset-explainer",
+   "title": "From a frozen row to a trade deal: India and Canada's reset",
+   "category": "India",
+   "visual": "talks",
+   "tweets": [
+    "In 2023 India and Canada were locked in a bitter row. This Friday PM Modi lands in Toronto, with a trade deal on the table. How did the two countries get here, and what is at stake?",
+    "The row began in 2023, when Canada alleged that Indian agents were linked to the killing of Hardeep Singh Nijjar, a Canadian citizen. India rejected the charge and ties froze. In recent months both sides have moved to repair them, AFP reports.",
+    "Now the numbers. Canada's PM office says two-way trade was $30.3 billion in 2025 and the goal is $70 billion by 2030. It also lists a $2.6 billion deal for Canada's Cameco to supply India with nearly 22 million pounds of uranium between 2027 and 2035.",
+    "Modi is in Toronto on December 11 and Ottawa on December 12. India's foreign ministry lists three aims: trade and investment, security and defence, and energy. A wide trade pact called CEPA is in the works. An Indian official says that process \"continues\".",
+    "What to watch: whether CEPA is signed this week. The Hindu quoted an unnamed official putting the chance at 99 percent, but neither government has confirmed it. On the table for India: uranium, energy supplies and a bigger market for its exports."
+   ],
+   "source_name": "Prime Minister of Canada",
+   "source_url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi"
+  }
+ ]
+}
