@@ -64,6 +64,13 @@
   .foot{display:flex;gap:12px;align-items:center;margin-top:14px;font-size:13px;color:var(--mute);flex-wrap:wrap}
   .foot a{color:var(--mute)}
   .foot label{margin-left:auto;display:flex;gap:6px;align-items:center;cursor:pointer;color:var(--ink)}
+  .notice{margin:0 0 16px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font-size:14px;color:var(--ink)}
+  .sech{font:700 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:26px 0 12px}
+  .thread{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+  .thread .tw{display:flex;gap:10px;margin-top:12px}
+  .thread .num{flex:none;width:34px;font:700 14px var(--serif);color:var(--accent);padding-top:12px}
+  .thread .tw > div{flex:1;min-width:0}
+  .thread textarea{min-height:96px}
   .settings{border-top:1px solid var(--line);margin-top:28px;padding-top:16px;font-size:13px;color:var(--mute);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
   .empty{color:var(--mute);text-align:center;padding:60px 0}
 </style>
@@ -74,12 +81,14 @@
     <h1>Geo<span>Desk</span></h1>
     <div class="grow"></div>
     <span class="progress" id="progress"></span>
-    <select id="date" aria-label="Day"></select>
+    <button class="b primary" id="latest">Get latest</button>
+    <select id="date" aria-label="Batch"></select>
   </div>
   <div class="chips" id="chips"></div>
 </header>
 <main>
   <button id="fresh">New tweets are ready. Tap to load them.</button>
+  <p id="latestmsg" class="notice" hidden></p>
   <section class="statbox" id="statbox" hidden>
     <div class="lbl">Random geopolitical stat</div>
     <canvas class="art" id="statart" width="1600" height="900" style="margin-top:0"></canvas>
@@ -90,6 +99,7 @@
       <button class="b" id="statdl">Download image</button>
     </div>
   </section>
+  <div id="threads"></div>
   <div id="list"><p class="empty">Loading today's drafts…</p></div>
   <div class="settings">
     <label for="handle">Your X handle on image cards:</label>
@@ -169,6 +179,7 @@
   }
   function updateCount(ta){
     var el = ta.parentNode.querySelector('.count'), n = xLength(ta.value);
+    if (!el) return;
     el.textContent = n + ' / 280'; el.classList.toggle('over', n > 280);
   }
   function updateProgress(){
@@ -200,13 +211,17 @@
     helmet: {f:'<path d="M32 124c0-54 31-82 68-82s68 28 68 82z"/>', l:'<path d="M18 124h164M58 124q42 48 84 0M100 42v82"/>'},
     satellite: {f:'<g transform="rotate(-35 100 100)"><rect x="78" y="76" width="44" height="48" rx="4"/><rect x="18" y="82" width="50" height="36" fill-opacity=".5"/><rect x="132" y="82" width="50" height="36" fill-opacity=".5"/><path d="M80 142a20 20 0 0 0 40 0z"/></g>', l:'<g transform="rotate(-35 100 100)"><path d="M68 100h10M122 100h10M43 82v36M157 82v36M100 124v18"/></g><path d="M32 150q-4 22 16 28M18 140q-8 38 26 52"/>'},
     chart: {f:'<path d="M46 56l34 28 30-6 30 42 30 26v26H46z" stroke="none"/>', l:'<path d="M28 24v148h154M46 56l34 28 30-6 30 42 30 26M170 146l-19-3M170 146l-5-19"/>'},
-    water: {f:'<path d="M100 18c32 46 48 68 48 94a48 48 0 0 1-96 0c0-26 16-48 48-94z"/>', l:'<path d="M78 118a24 24 0 0 0 20 22M12 178q12-10 24 0t24 0 24 0 24 0 24 0 24 0 24 0"/>'}
+    water: {f:'<path d="M100 18c32 46 48 68 48 94a48 48 0 0 1-96 0c0-26 16-48 48-94z"/>', l:'<path d="M78 118a24 24 0 0 0 20 22M12 178q12-10 24 0t24 0 24 0 24 0 24 0 24 0 24 0"/>'},
+    rocket: {f:'<path d="M100 14c26 24 34 60 30 104H70c-4-44 4-80 30-104z"/><path d="M70 96l-26 34 28-6zM130 96l26 34-28-6z"/><path d="M84 124q16 60 32 0z" fill-opacity=".6"/>', l:'<circle cx="100" cy="68" r="13"/><path d="M62 164l-10 22M100 176v18M138 164l10 22"/>'},
+    bridge: {f:'<path d="M52 40h14v124H52zM134 40h14v124h-14z"/>', l:'<path d="M8 118h184M8 72q51 70 51 0M59 72q41 62 82 0M141 72q0 70 51 0M30 98v20M82 104v14M100 106v12M118 104v14M170 98v20M8 176q12-10 24 0t24 0 24 0 24 0 24 0 24 0 24 0"/>'},
+    flask: {f:'<path d="M82 22h36v52l42 84a14 14 0 0 1-12 20H52a14 14 0 0 1-12-20l42-84z"/><path d="M58 132h84l18 30a10 10 0 0 1-9 14H49a10 10 0 0 1-9-14z" fill-opacity=".55" stroke="none"/>', l:'<path d="M74 22h52"/><circle cx="92" cy="112" r="5"/><circle cx="112" cy="96" r="4"/>'}
   };
   // Each category gets its own colour mood on the image cards.
   var MOOD = {
     'Russia-Ukraine': ['#1d5fc4', '#dbe8ff'], 'Middle East': ['#c06a00', '#ffe7c2'], 'Europe': ['#0a8872', '#d3f5ec'],
     'Asia': ['#cf3349', '#ffdde2'], 'India': ['#d66a00', '#ffe6cc'], 'Americas': ['#6a45d8', '#e8e0ff'],
-    'Tech & Trade': ['#0a80b3', '#d5f1ff'], 'Africa': ['#3a8a1a', '#def5d2']
+    'Tech & Trade': ['#0a80b3', '#d5f1ff'], 'Africa': ['#3a8a1a', '#def5d2'],
+    'Science': ['#7a3fd0', '#ece2ff'], 'Infrastructure': ['#b5541a', '#ffe4d2']
   };
   function mood(it){ return MOOD[it.category] || ['#a87400', '#fbeecb']; }
   var artCache = {};
@@ -331,7 +346,8 @@
       .then(function(){ btn.disabled = false; });
   }
   function itemOf(card){ return day.items.find(function(i){ return i.id === card.dataset.id; }); }
-  function drawAll(){ document.querySelectorAll('.card').forEach(function(card){ drawCard(card.querySelector('canvas.art'), itemOf(card)); }); if (current) drawCard($('statart'), statItem(current), true); }
+  function drawAll(){ document.querySelectorAll('.card').forEach(function(card){ drawCard(card.querySelector('canvas.art'), itemOf(card)); }); if (current) drawCard($('statart'), statItem(current), true);
+    document.querySelectorAll('.thread').forEach(function(el){ drawCard(el.querySelector('canvas.art'), threadItem(threadOf(el))); }); }
   function download(c, it){
     c.toBlob(function(blob){
       var a = document.createElement('a'); a.href = URL.createObjectURL(blob);
@@ -345,7 +361,8 @@
     var chip = e.target.closest('.chip');
     if (chip) { filter = chip.dataset.cat; render(); return; }
     var btn = e.target.closest('[data-act]'); if (!btn || btn.type === 'checkbox') return;
-    var card = btn.closest('.card'), it = day.items.find(function(i){ return i.id === card.dataset.id; });
+    var card = btn.closest('.card'); if (!card) return;
+    var it = day.items.find(function(i){ return i.id === card.dataset.id; });
     var text = card.querySelector('textarea').value.trim(), act = btn.dataset.act;
     if (act === 'copy') copy(text, btn);
     if (act === 'copylink') copy(text + '\n' + it.source_url, btn);
@@ -369,7 +386,41 @@
   $('handle').value = store.get('handle', '');
   $('handle').addEventListener('input', function(){ store.set('handle', this.value); if (day) drawAll(); });
 
-  function show(d, id){ day = d; day.id = id || d.date; filter = 'All'; posted = store.get('posted:' + day.id, {}); render(); buildPool(); }
+  // Explainer threads: day.threads = [{id, title, category, visual, tweets: [...], source_name, source_url}]
+  function threadItem(t){ return {category: t.category || 'India', region: 'Explainer thread', headline: t.title, visual: t.visual}; }
+  function renderThreads(){
+    var ts = day.threads || [];
+    $('threads').innerHTML = !ts.length ? '' : '<div class="sech">Explainer threads</div>' + ts.map(function(t){
+      return '<article class="thread" data-id="' + esc(t.id) + '">' +
+        '<div class="meta"><span>' + esc(t.category || '') + '</span><span class="region">Thread · ' + t.tweets.length + ' tweets</span></div>' +
+        '<h2>' + esc(t.title) + '</h2>' +
+        '<canvas class="art" width="1600" height="900" style="margin-top:0"></canvas>' +
+        t.tweets.map(function(tw, i){
+          return '<div class="tw"><span class="num">' + (i + 1) + '/' + t.tweets.length + '</span><div><textarea aria-label="Thread tweet ' + (i + 1) + '">' + esc(tw) + '</textarea>' +
+            '<div class="row"><button class="b" data-tact="one">Copy</button><span class="count"></span></div></div></div>';
+        }).join('') +
+        '<div class="row"><button class="b primary" data-tact="all">Copy whole thread</button><button class="b" data-tact="post">Post first tweet on X</button><button class="b" data-tact="img">Download image</button></div>' +
+        (t.source_url ? '<div class="foot"><span>Source: <a href="' + esc(t.source_url) + '" target="_blank" rel="noopener">' + esc(t.source_name || 'link') + '</a></span></div>' : '') +
+      '</article>';
+    }).join('');
+    document.querySelectorAll('.thread').forEach(function(el){
+      el.querySelectorAll('textarea').forEach(updateCount);
+      drawCard(el.querySelector('canvas.art'), threadItem(threadOf(el)));
+    });
+  }
+  function threadOf(el){ return (day.threads || []).find(function(t){ return t.id === el.dataset.id; }); }
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-tact]'); if (!btn) return;
+    var el = btn.closest('.thread'), t = threadOf(el), act = btn.dataset.tact;
+    var texts = Array.prototype.map.call(el.querySelectorAll('textarea'), function(a){ return a.value.trim(); });
+    if (act === 'one') copy(btn.closest('.tw').querySelector('textarea').value.trim(), btn);
+    if (act === 'all') copy(texts.map(function(x, i){ return (i + 1) + '/' + texts.length + ' ' + x; }).join('\n\n'), btn);
+    if (act === 'post') window.open('https://x.com/intent/post?text=' + encodeURIComponent(texts[0]), '_blank', 'noopener');
+    if (act === 'img') { download(el.querySelector('canvas.art'), {id: 'thread-' + t.id}); flash(btn, 'Saved'); }
+  });
+  document.addEventListener('input', function(e){ if (e.target.matches('.thread textarea')) updateCount(e.target); });
+
+  function show(d, id){ day = d; day.id = id || d.date; filter = 'All'; posted = store.get('posted:' + day.id, {}); render(); renderThreads(); buildPool(); }
   function loadDay(id){
     return getJSON('data/' + id + '.json').then(function(d){ show(d, id); }).catch(function(){
       $('list').innerHTML = '<p class="empty">Could not load ' + esc(id) + '.</p>';
@@ -385,6 +436,7 @@
   function fillSelect(list){ $('date').innerHTML = list.map(function(d){ return '<option value="' + d + '">' + fmt(d) + '</option>'; }).join(''); }
 
   if (window.__SEED) {                       // standalone preview file
+    $('latest').hidden = true;
     library = (window.__STATS || {}).stats || [];
     $('date').innerHTML = '<option>' + fmt(window.__SEED.date) + '</option>'; show(window.__SEED);
   } else {
@@ -401,7 +453,29 @@
         if (list[0] && list[0] !== known[0]) { known = list; fillSelect(known); $('date').value = day.id; $('fresh').style.display = 'block'; }
       }).catch(function(){});
     }, 5 * 60 * 1000);
-    $('fresh').addEventListener('click', function(){ this.style.display = 'none'; $('date').value = known[0]; loadDay(known[0]); window.scrollTo(0, 0); });
+    $('fresh').addEventListener('click', function(){ this.style.display = 'none'; $('latestmsg').hidden = true; $('date').value = known[0]; loadDay(known[0]); window.scrollTo(0, 0); });
+    // "Get latest": load the newest batch now. If none is newer, say so and keep checking every 30 seconds for 20 minutes.
+    var fastTimer = null;
+    function checkNow(quiet){
+      return getJSON('data/index.json').then(function(ix){
+        var list = ids(ix), newer = list[0] && list[0] !== day.id;
+        known = list; fillSelect(known); $('date').value = newer ? known[0] : day.id;
+        if (newer) { $('fresh').style.display = 'none'; $('latestmsg').hidden = true; clearInterval(fastTimer); return loadDay(known[0]).then(function(){ return true; }); }
+        if (!quiet) {
+          $('latestmsg').hidden = false;
+          $('latestmsg').textContent = 'You already have the newest batch (' + fmt(day.id) + '). To make fresh tweets, run "Geo Desk: get latest tweets" in Claude, or send Claude the message "get latest". This page will load them by itself when they are ready, usually in 5 to 10 minutes.';
+        }
+        return false;
+      });
+    }
+    $('latest').addEventListener('click', function(){
+      var btn = this; btn.disabled = true; btn.textContent = 'Checking…';
+      checkNow(false).then(function(found){
+        btn.disabled = false; btn.textContent = 'Get latest'; if (found) { flash(btn, 'Loaded'); window.scrollTo(0, 0); }
+        clearInterval(fastTimer); var tries = 0;
+        if (!found) fastTimer = setInterval(function(){ if (++tries > 40) return clearInterval(fastTimer); checkNow(true).catch(function(){}); }, 30000);
+      }).catch(function(){ btn.disabled = false; btn.textContent = 'Get latest'; });
+    });
   }
 })();
 </script>
