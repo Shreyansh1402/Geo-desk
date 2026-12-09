@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "hormuz-five-tankers-mines-one-day",
+   "category": "Middle East",
+   "region": "Iran / Strait of Hormuz",
+   "visual": "ship",
+   "headline": "Iran says five tankers hit mines in the Strait of Hormuz in one day",
+   "tweet": "Five oil tankers in one day. Iran's forces say that many ships blew up on sea mines in the Strait of Hormuz on Tuesday after using routes Tehran has banned, Xinhua reports. No ship names were given and there is no outside confirmation yet. Much of India's oil passes here. #Hormuz",
+   "take": "Iran calls the ships \"violating\" tankers and says US air cover will not protect them. Brent crude was near $90.84 a barrel on Wednesday, Reuters reports. Costlier oil means a bigger import bill for India.",
+   "stat": {
+    "value": "5",
+    "label": "tankers Iran's forces say hit mines in the Strait of Hormuz on December 8, per Xinhua"
+   },
+   "fact": "Iran tightened its control of the strait on February 28 after US and Israeli strikes on its territory, Xinhua notes.",
+   "source_name": "Xinhua",
+   "source_url": "https://english.news.cn/20261209/be40736c127b4e1b893ddba70bdf5f80/c.html",
+   "photo_query": "Strait of Hormuz Musandam",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large oil tanker stopped in a narrow blue strait between dry rocky cliffs, a thin column of dark smoke rising from its deck, a small patrol boat in the distance, hazy sky."
+  },
+  {
+   "id": "misri-india-us-trade-few-issues",
+   "category": "Tech & Trade",
+   "region": "India / United States",
+   "visual": "chart",
+   "headline": "India-US trade pact: 'a few issues left', says foreign secretary",
+   "tweet": "India and the US have finished most of the talks on their trade deal, with \"a few issues left\", Foreign Secretary Vikram Misri said on Tuesday. The main open point is a US trade probe. He expects key issues settled in the next few days, HT and India TV report. #IndiaUS",
+   "take": "The probe is under Section 301, a US law used to act against trade practices Washington calls unfair. Misri did not say the deal would be signed when PM Modi is in the US for the G20 next week.",
+   "fact": "PM Modi is due in Miami for the G20 leaders' summit on December 14-15, India's foreign ministry says.",
+   "source_name": "Indian Opinion (citing Hindustan Times, India TV)",
+   "source_url": "https://indianopinion.org/india-us-trade-talks-near-final-stage-misri-says",
+   "photo_query": "container terminal Jawaharlal Nehru Port",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A busy container port at sunrise with tall cranes loading a large cargo ship, rows of coloured containers stacked on the quay, calm water reflecting orange light."
+  },
+  {
+   "id": "pentagon-draft-memo-ukraine-europe",
+   "category": "Russia-Ukraine",
+   "region": "United States / Europe",
+   "visual": "shield",
+   "headline": "Pentagon draft memo would halt all Ukraine support if the US shuts down",
+   "tweet": "About 80,000 US troops are in Europe. A draft Pentagon memo seen by Reuters would start pulling troops out and stop all US support for Ukraine if Congress fails to pass a budget by Friday night. The memo, by Defence Secretary Pete Hegseth, is unsigned. #Ukraine #NATO",
+   "take": "The memo blames a lack of funds. NATO chief Mark Rutte says he trusts Washington, while Zelensky hopes aid will not stop. India watches closely: a longer war keeps food, fuel and fertiliser prices unsettled.",
+   "stat": {
+    "value": "80,000",
+    "label": "approximate number of US military personnel in Europe, per Reuters"
+   },
+   "source_name": "Reuters via Yahoo News",
+   "source_url": "https://www.yahoo.com/news/articles/pentagon-readies-ukraine-aid-halt-015423289.html",
+   "photo_query": "The Pentagon building aerial",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A huge five-sided government office building seen from the air on a grey winter morning, wide car parks around it, a river and bare trees in the background."
+  },
+  {
+   "id": "china-russia-security-talks-japan",
+   "category": "Asia",
+   "region": "China / Russia / Japan",
+   "visual": "talks",
+   "headline": "China says it and Russia agreed to oppose Japan's 'rearmament'",
+   "tweet": "China and Russia held their 21st round of security talks in Beijing on Tuesday. China's foreign ministry says both agreed to oppose Japan's \"attempts at rearmament\". Russia's own account does not mention Japan at all, Al Jazeera and Reuters report. #China #Russia #Japan",
+   "take": "Foreign Minister Wang Yi met Sergei Shoigu, head of Russia's Security Council. Neither side said what action it would take. Japan is a Quad partner of India, so pressure on Tokyo matters in the Indo-Pacific.",
+   "fact": "Xi Jinping and Vladimir Putin met in person three times this year, Wang Yi said, per Al Jazeera.",
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks",
+   "photo_query": "Diaoyutai State Guesthouse Beijing",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A long polished meeting table in a formal state guesthouse hall with two rows of empty chairs facing each other, small flags and flower arrangements in the centre, red carpet."
+  },
+  {
+   "id": "tusk-xi-beijing-ukraine-trade",
+   "category": "Europe",
+   "region": "Poland / China",
+   "visual": "talks",
+   "headline": "Poland's Tusk asks Xi to help steady the Ukraine war",
+   "tweet": "First visit by a Polish prime minister to China since 2017. Donald Tusk met Xi Jinping in Beijing and urged China to play a steadying role on Ukraine. He said both want a ceasefire as soon as possible. He also warned against any tariff war, Reuters reports. #Poland #China",
+   "take": "Tusk took more than 40 Polish companies with him. Europe's trade gap with China topped 370 billion euros in 2025, Reuters notes, which is why the EU is also courting partners like India.",
+   "stat": {
+    "value": "€370 billion+",
+    "label": "EU goods trade deficit with China in 2025, per Reuters"
+   },
+   "source_name": "Reuters via Yahoo News",
+   "source_url": "https://www.yahoo.com/news/articles/polands-tusk-raises-ukraine-trade-151241466.html",
+   "photo_query": "Great Hall of the People Beijing",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A grand stone government hall with tall columns facing a vast empty square under a pale winter sky, rows of red flags along the roofline."
+  },
+  {
+   "id": "eu-diversifyeu-china-trade-package",
+   "category": "Tech & Trade",
+   "region": "European Union / China",
+   "visual": "chart",
+   "headline": "EU to unveil new trade tools to cut its reliance on China",
+   "tweet": "The EU's trade gap with China runs at 1 billion euros a day. Brussels is unveiling new tools today to shrink it, Euronews reports. One, called DiversifyEU, would let it use tariffs and quotas to cut reliance on \"high-risk\" suppliers. #EU #China #Trade",
+   "take": "Brussels says the tools are not aimed at one country. As Europe looks for other suppliers, India is set to sign its free trade deal with the EU on December 16.",
+   "stat": {
+    "value": "€1 billion a day",
+    "label": "size of the EU's trade deficit with China, per Euronews"
+   },
+   "source_name": "Euronews",
+   "source_url": "https://www.euronews.com/2026/12/09/brussels-makes-its-move-to-rebalance-trade-with-china",
+   "photo_query": "Berlaymont building Brussels",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large curved glass office building in a European city with a row of blue flags on poles in front, wet pavement after rain, soft overcast morning light."
+  },
+  {
+   "id": "india-defence-exports-2029-target",
+   "category": "India",
+   "region": "India",
+   "visual": "helmet",
+   "headline": "India aims to sell $5.38 billion of defence goods abroad by 2029",
+   "tweet": "From under $108 million in 2014 to a record $4.14 billion now. India's defence exports have grown almost 40 times, and the target is $5.38 billion by 2029, Defence Minister Rajnath Singh said in Hyderabad, PTI reports via IntelliNews. #MakeInIndia #Defence",
+   "take": "India also wants to raise yearly defence production to $32.35 billion by 2029. Foreign firms can now own up to 74% of a defence venture without special approval, which is meant to draw global makers.",
+   "stat": {
+    "value": "$4.14 billion",
+    "label": "India's record defence exports, as cited by Defence Minister Rajnath Singh, per PTI via IntelliNews"
+   },
+   "source_name": "PTI via IntelliNews",
+   "source_url": "https://finance.yahoo.com/economy/policy/articles/india-targets-32bn-defence-output-193636846.html",
+   "photo_query": "BrahMos missile launcher",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large modern factory hall with a row of military trucks and missile launcher vehicles on an assembly line, overhead cranes, bright clean floor, wide angle."
+  },
+  {
+   "id": "japan-chip-toolmakers-india-fab",
+   "category": "Infrastructure",
+   "region": "India / Japan",
+   "visual": "chip",
+   "headline": "Japanese chip-machine makers back India's first chip factory",
+   "tweet": "India's first chip factory is getting help from Japan's machine makers. In Tokyo, Union Minister Ashwini Vaishnaw said Screen Holdings and Tokyo Electron are backing the country's first fab. Screen is also willing to train Indian students, IANS reports. #Semiconductors",
+   "take": "Chip factories need very precise machines that only a few firms in the world make. Vaishnaw asked the companies to consider building such machines in India too.",
+   "fact": "Another Japanese firm, HTL Co., will set up a facility to support the Tata chip plant at Dholera, Gujarat, Vaishnaw said, per IANS.",
+   "source_name": "IANS via Ommcom News",
+   "source_url": "https://ommcomnews.com/india-news/indias-1st-semiconductor-fab-gets-backing-from-global-equipment-makers-ashwini-vaishnaw/",
+   "photo_query": "semiconductor cleanroom wafer",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Inside a bright yellow-lit chip factory cleanroom, rows of tall white machines, a robotic arm holding a shiny silicon wafer, workers seen only from behind in full white suits."
+  },
+  {
+   "id": "enceladus-ice-grains-life-search",
+   "category": "Science",
+   "region": "Space",
+   "visual": "satellite",
+   "headline": "Saturn's moon Enceladus sorts its ocean spray into single ice grains",
+   "tweet": "A hidden ocean on Saturn's moon Enceladus sprays ice into space. A study of nearly 1,000 ice grains caught by NASA's Cassini probe finds each grain holds a different mix of salts. So signs of life, if any exist, may sit in just a few grains, ScienceDaily reports. #Space #Saturn",
+   "take": "The study, in Science Advances, means future probes should test grains one by one instead of averaging them. Enceladus is one of the top places to look for life beyond Earth.",
+   "stat": {
+    "value": "~1,000",
+    "label": "ice grains from Enceladus studied using Cassini data, per UC Riverside via ScienceDaily"
+   },
+   "source_name": "ScienceDaily",
+   "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+   "photo_query": "Enceladus plumes Cassini",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A small bright white icy moon with blue cracks on its surface, thin jets of ice spraying into black space from its south pole, a ringed giant planet glowing softly behind."
+  },
+  {
+   "id": "snu-solid-battery-5900-cycles",
+   "category": "Science",
+   "region": "South Korea",
+   "visual": "flask",
+   "headline": "New solid battery material survives 5,900 charges, study says",
+   "tweet": "5,900 charges, and still about 80% of its capacity. A Seoul National University team reports in Science a new solid battery material that melts into gaps when heated, then hardens. It works without heavy outside pressure, the university says via Brightsurf. #Battery #EV",
+   "take": "Solid batteries hold no liquid that can catch fire, but poor contact inside them has been a stubborn problem. This is a lab result, not a product yet. Longer-lasting batteries matter for India's fast-growing EV market.",
+   "stat": {
+    "value": "5,900",
+    "label": "charge cycles after which the test battery kept about 80% capacity, per Seoul National University"
+   },
+   "source_name": "Brightsurf (Seoul National University release)",
+   "source_url": "https://www.brightsurf.com/news/L7VEZ5N8/tackling-long-standing-challenges-in-all-solid-state-batteries-at-once-snu-professor-kisuk-kangs-team-develops-a-novel-solid-electrolyte.html",
+   "photo_query": "lithium battery cell laboratory",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A clean research lab bench with small silver coin-sized battery cells in a tray, a glass glovebox with thick black gloves behind it, cables leading to a testing machine."
+  }
+ ],
+ "threads": [
+  {
+   "id": "hormuz-mines-india-explainer",
+   "title": "Mines in the Strait of Hormuz: why India is watching",
+   "category": "Middle East",
+   "visual": "ship",
+   "tweets": [
+    "Iran says five oil tankers struck sea mines in a single day in the Strait of Hormuz. That narrow strip of water carries much of the oil India burns. Here is what we know, and what we do not.",
+    "On Tuesday, Iran's army and Revolutionary Guards said two tankers, then three more, exploded after hitting mines. They called them \"violating\" ships that used banned routes, Xinhua reports. No ship names or flags were given.",
+    "This is not new. On December 4, Iran said three tankers hit mines near Oman's coast, IANS reported. Iran has tightened its hold on the strait since February 28, after US and Israeli strikes on its soil. All these claims come from Iran alone.",
+    "Oil has stayed costly but steady. Brent crude was about $90.84 a barrel on Wednesday. Gulf oil exports in November were still above 80% of pre-war levels, Reuters reports. Ships are getting through, but at higher risk.",
+    "Why India cares: it buys most of its oil from abroad, and a large share comes through this strait. Costlier oil pushes up fuel prices and the import bill. Watch for ship names, insurer warnings and any US response."
+   ],
+   "source_name": "Xinhua",
+   "source_url": "https://english.news.cn/20261209/be40736c127b4e1b893ddba70bdf5f80/c.html"
+  },
+  {
+   "id": "us-shutdown-troops-allies-explainer",
+   "title": "How a US budget fight became a worry for America's allies",
+   "category": "Americas",
+   "visual": "gavel",
+   "tweets": [
+    "A money fight in Washington now has Ukraine, Europe and Asia on edge. If the US government shuts down on Friday night, President Trump says troops abroad and foreign aid are on the line. Here is how it got here.",
+    "A shutdown happens when Congress fails to pass a spending law in time. Funding runs out after midnight on Friday. Reuters notes it would be the fourth shutdown since Trump returned to office.",
+    "On Monday, Trump posted that a shutdown would force the US to move troops from Asia, Europe and Africa. He later said this affects Japan and South Korea too, Al Jazeera reports. He also said foreign aid, including to Ukraine, would stop.",
+    "Then a draft Pentagon memo reached Reuters. It would suspend all US activity in support of Ukraine and begin pulling troops from Europe, where about 80,000 are based. It is unsigned. A Republican senator called the threat a \"Christmas gift\" for Putin.",
+    "What to watch: the Senate has a bill to fund the government until March 19, with a first vote due on Wednesday. For India, the lesson is wider than Ukraine: US security promises in Asia are now tied to budget fights at home."
+   ],
+   "source_name": "Reuters via Yahoo News",
+   "source_url": "https://www.yahoo.com/news/articles/pentagon-readies-ukraine-aid-halt-015423289.html"
+  }
+ ]
+}
