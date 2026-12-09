@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "ganga-treaty-no-deal-in-time",
+   "category": "India",
+   "region": "India / Bangladesh",
+   "visual": "water",
+   "headline": "Dhaka says no new Ganga treaty is likely before the December 12 expiry",
+   "tweet": "3 days left, and Dhaka now says a new Ganga water treaty will not be ready in time. Bangladesh's information adviser calls a fresh deal improbable before December 12 and says Dhaka wants more than a simple extension, The Tribune reports. #Ganga #India #Bangladesh",
+   "take": "The Tribune reports India has not told Dhaka of any decision to extend the current deal and wants the Joint Rivers Commission to work out new terms. Watch for a stopgap before dry-season sharing starts on January 1.",
+   "stat": {
+    "value": "4",
+    "label": "letters Bangladesh says it has sent India asking for renewal talks, per Prothom Alo"
+   },
+   "fact": "There was no Ganga treaty between 1988 and 1996, after an earlier agreement signed in 1977 ran out, The Tribune notes.",
+   "source_name": "The Tribune",
+   "source_url": "https://www.tribuneindia.com/news/india/ganga-treaty-expires-on-dec-12-renewal-stuck-in-india-bdesh-rift/",
+   "photo_query": "Padma River Bangladesh",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A very wide slow river with exposed sandbanks in the dry season at dusk, a line of small wooden boats pulled up on the bank, flat green farmland stretching to the horizon."
+  },
+  {
+   "id": "bangladesh-drone-claim",
+   "category": "India",
+   "region": "India / Bangladesh",
+   "visual": "shield",
+   "headline": "Bangladesh's military says nine suspected Indian drones entered its airspace",
+   "tweet": "Bangladesh's military says nine suspected Indian drones entered its airspace on Monday from the western and north-western border. It says radar spotted them and they left after \"preventive measures\". It gave no radar data. No Indian response is reported. #Bangladesh #India",
+   "take": "Outlook reports that as of Tuesday Dhaka had not decided whether to summon India's envoy, and local media claims of a summons are unconfirmed. The row comes days before the Ganga treaty expires.",
+   "stat": {
+    "value": "9",
+    "label": "drones Bangladesh's military says crossed the border on 7 December; a claim not backed by released radar data"
+   },
+   "source_name": "The Daily Star",
+   "source_url": "https://www.thedailystar.net/news/crime-justice/news/nine-indian-drones-violate-bangladesh-airspace-4355386",
+   "photo_query": "Bangladesh–India border",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A rotating air defence radar dish on a low hill above flat misty farmland and a river at sunrise, a long border fence running across the fields in the distance."
+  },
+  {
+   "id": "modi-four-nation-tour-prague",
+   "category": "India",
+   "region": "India / Czech Republic",
+   "visual": "globe",
+   "headline": "Modi begins four-nation tour in Prague, a first for an Indian PM",
+   "tweet": "PM Modi leaves tomorrow on a four-nation tour that runs to December 17. First stop is Prague, the first visit by an Indian prime minister to the Czech Republic, the PMO says. Then come Canada, the G20 summit in Miami and Brussels. #Modi #India #G20",
+   "take": "In Prague on December 10-11 he meets PM Andrej Babis and President Petr Pavel. The Czech government says the talks cover trade, the defence industry, cybersecurity and research, with a joint statement to follow.",
+   "fact": "India and the Czech Republic adopted a Strategic Partnership on Innovation in January 2024, according to the Czech government.",
+   "source_name": "Prime Minister's Office, India",
+   "source_url": "https://www.pmindia.gov.in/en/news_updates/visit-of-pm-to-the-czech-republic-canada-the-united-states-of-america-and-belgium-10-17-december-2026/?comment=disable",
+   "photo_query": "Straka Academy Prague",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A grand neo-baroque government palace with a green copper dome on a riverbank in an old European city in winter, a stone bridge and church spires behind, light snow on the roofs."
+  },
+  {
+   "id": "us-iran-oil-network-sanctions",
+   "category": "Middle East",
+   "region": "United States / Iran",
+   "visual": "ship",
+   "headline": "US sanctions a shipping network it says moved Iranian oil",
+   "tweet": "The US has hit a shipping network it says moved hundreds of millions of dollars of Iranian oil. Treasury chief Scott Bessent expects Iran's economy to shrink 25% in a year and says the next 100 days \"will be a reckoning\". These are US claims, Al Jazeera notes. #Iran #Oil",
+   "take": "Iran has blocked the Strait of Hormuz since the war began in February, and the US is blockading Iranian ports. For India, every extra month of this keeps oil and gas shipping risky and costly.",
+   "stat": {
+    "value": "25%",
+    "label": "fall in Iran's GDP from March 2026 to March 2027 forecast by the US Treasury secretary; a US estimate, not independently verified"
+   },
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
+   "photo_query": "Oil tanker Persian Gulf",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A rusty oil tanker anchored on a calm hazy sea at dawn, a grey warship on the horizon, an oil terminal with storage tanks faint on the distant shore."
+  },
+  {
+   "id": "kenya-court-us-health-deal",
+   "category": "Africa",
+   "region": "Kenya / United States",
+   "visual": "gavel",
+   "headline": "Kenyan court strikes down $2.5 billion 'America First' health deal",
+   "tweet": "A Kenyan court has struck down a $2.5 billion health deal with the US, the first under Trump's \"America First\" health funding plan. The judge said the public was not consulted and a data clause would have opened Kenyans' medical records to the US, AP reports. #Kenya #Health",
+   "take": "Kenya's health minister says the government will obey the ruling but appeal. The US had pledged $1.6 billion and Kenya $850 million, mainly for HIV, malaria and TB work.",
+   "stat": {
+    "value": "$1.6 bn",
+    "label": "US share of the Kenya health deal, with Kenya adding $850 million, per AP"
+   },
+   "source_name": "AP via PBS NewsHour",
+   "source_url": "https://www.pbs.org/newshour/health/kenyan-court-nullifies-2-5b-america-first-health-deal-with-trump-administration",
+   "photo_query": "Milimani Law Courts Nairobi",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A modern courthouse building with tall columns and wide steps in an African capital under bright midday sun, jacaranda trees along the road, a national flag on a pole."
+  },
+  {
+   "id": "megaspeed-nvidia-indictment",
+   "category": "Tech & Trade",
+   "region": "United States / China / Singapore",
+   "visual": "chip",
+   "headline": "US indictment says $2.5 billion of Nvidia AI tech was diverted to China",
+   "tweet": "$2.5 billion of Nvidia AI technology was secretly diverted to China, a US indictment claims. It charges a Chinese CEO with working with Singapore cloud firm Megaspeed and using \"dummy\" servers to fool stock checks, AP reports. Megaspeed says its business is lawful. #Nvidia #AI",
+   "take": "The accused is believed to be in China and is not in US custody. The case shows how hard chip export rules are to police. India also depends on imported AI chips, so tighter US checks on middlemen are worth watching.",
+   "source_name": "AP via PBS NewsHour",
+   "source_url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges",
+   "photo_query": "Data center server racks",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A long aisle of tall black server racks with blinking green lights in a cool blue-lit data centre, one rack door open showing rows of identical machines, empty polished floor."
+  },
+  {
+   "id": "sweden-patriot-poland-rzeszow",
+   "category": "Russia-Ukraine",
+   "region": "Sweden / Poland / Ukraine",
+   "visual": "shield",
+   "headline": "Sweden sends a Patriot system to Poland to guard Ukraine's supply hub",
+   "tweet": "Sweden has sent a Patriot air defence system to Poland to guard Rzeszow, a key hub for supplies going into Ukraine. It is Sweden's first role in an international Patriot mission, taking over from the Netherlands, the Kyiv Independent reports. #Ukraine #NATO",
+   "take": "The outlet says three Russian ballistic missiles hit eastern Poland weeks ago. It adds that Patriot interceptor missiles are scarce, partly because of the US war on Iran.",
+   "source_name": "Kyiv Independent",
+   "source_url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/",
+   "photo_query": "Rzeszów–Jasionka Airport",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A truck-mounted air defence missile launcher with angled box canisters parked on a snowy field beside an airport runway at dusk, a cargo aircraft and pine forest in the background."
+  },
+  {
+   "id": "railways-thousand-new-trains",
+   "category": "Infrastructure",
+   "region": "India",
+   "visual": "train",
+   "headline": "Railways plans at least 1,000 more trains to ease the ticket crunch",
+   "tweet": "At least 1,000 more trains. That is Railway Minister Ashwini Vaishnaw's plan to ease the scramble for confirmed tickets, Business Today reports. Seven busy corridors are to be expanded to four lines, which could make room for about 2,000 extra services. #IndianRailways #India",
+   "take": "He spoke at the Agenda AajTak event. The report gives no timeline or cost, and says waiting lists will not vanish straight away. More seats, it notes, are the real fix for Tatkal trouble.",
+   "stat": {
+    "value": "2,000",
+    "label": "extra train services the four-line corridor plan could make room for, per Business Today"
+   },
+   "source_name": "Business Today",
+   "source_url": "https://www.businesstoday.in/india/story/struggling-to-get-confirmed-train-tickets-ashwini-vaishnaw-announces-plan-for-1000-new-trains-571759-2026-12-08",
+   "photo_query": "Indian Railways railway track",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Four parallel electrified railway tracks running straight through green Indian countryside at sunrise, a long passenger train approaching on one line, overhead wires and signal posts."
+  },
+  {
+   "id": "risat1-reentry",
+   "category": "Science",
+   "region": "India / Space",
+   "visual": "satellite",
+   "headline": "India's RISAT-1 radar satellite falls back to Earth after 14 years",
+   "tweet": "India's home-built radar satellite RISAT-1 has come down after 14 years in orbit. It re-entered on December 6 and its debris fell into the South Atlantic, says space-tracking firm Digantara, as reported by The Open Press. It was designed to last just five years. #ISRO #Space",
+   "take": "RISAT-1 went up on a PSLV in April 2012 and could take pictures through clouds and at night. The re-entry details come from Digantara, an Indian private company; the report cites no ISRO statement.",
+   "stat": {
+    "value": "1,858 kg",
+    "label": "mass of the RISAT-1 satellite, per The Open Press"
+   },
+   "source_name": "The Open Press",
+   "source_url": "https://theopenpress.in/article/risat-1-re-enters-earth-isro-satellite-7-december",
+   "photo_query": "RISAT-1",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A satellite with a long flat rectangular radar panel and blue solar arrays glowing orange as it begins to burn up high above a dark ocean, a thin bright trail behind it, curved horizon of Earth."
+  },
+  {
+   "id": "pfas-forever-chemicals-filter",
+   "category": "Science",
+   "region": "United States",
+   "visual": "flask",
+   "headline": "New filter destroys 'forever chemicals' in water, study says",
+   "tweet": "\"Forever chemicals\" may not be forever. A team led by Arizona State University built a filter that removed over 90% of six PFAS chemicals from water in a 58-day test and stripped out about 83% of their fluorine. The study is in the journal PNAS. #Science #PFAS #Water",
+   "take": "PFAS are man-made chemicals that barely break down in nature. The filter uses palladium, which costs about $50,000 a kg according to the lead scientist, and the university says more engineering is needed before real use.",
+   "stat": {
+    "value": "90%+",
+    "label": "share of each of six PFAS chemicals removed in a 58-day test, per Arizona State University"
+   },
+   "source_name": "ScienceDaily",
+   "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+   "photo_query": "Water treatment plant",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A close view of a clear laboratory glass column filled with bundles of thin white hollow fibres, water flowing through it, tubes and steel fittings on a clean lab bench in soft daylight."
+  }
+ ],
+ "threads": [
+  {
+   "id": "india-bangladesh-two-tests",
+   "title": "India and Bangladesh: a water deadline and a drone row in one week",
+   "category": "India",
+   "visual": "water",
+   "tweets": [
+    "India and Bangladesh face two tests in one week. A 30-year river treaty runs out on Saturday with no new deal. And Dhaka's military says nine Indian drones crossed its border. Here is what each side is saying.",
+    "The water: the Ganga treaty was signed on December 12, 1996. It sets how the river is shared at Farakka from January to May, when flows are low. Bangladesh says it has written four times asking for renewal talks, Prothom Alo reports.",
+    "India's position: the foreign ministry says river issues belong in the Joint Rivers Commission, a body the two countries already share. A letter from India's water minister last week spoke of cooperation but did not mention renewal, Dhaka's press reports.",
+    "The drones: Bangladesh's military said on Monday that radar tracked nine suspected Indian drones entering from the west and north-west, and that they left after its air force acted. It released no radar data. The Daily Star's report carries no Indian response.",
+    "What to watch: Dhaka says a new treaty is unlikely before Saturday and wants more than a plain extension. There was also no treaty from 1988 to 1996. The key date is January 1, when dry-season sharing begins. Watch for a stopgap deal or a date for talks."
+   ],
+   "source_name": "The Tribune",
+   "source_url": "https://www.tribuneindia.com/news/india/ganga-treaty-expires-on-dec-12-renewal-stuck-in-india-bdesh-rift/"
+  },
+  {
+   "id": "nvidia-megaspeed-explainer",
+   "title": "How $2.5 billion of Nvidia AI tech allegedly reached China",
+   "category": "Tech & Trade",
+   "visual": "chip",
+   "tweets": [
+    "The US bars sales of its most powerful AI chips to China. Yet a new US indictment says $2.5 billion worth of Nvidia technology got there anyway. Here is how prosecutors say it was done, and why it matters.",
+    "Who is charged: Shuwei \"Sam\" Shao, the head of a Chinese electronics firm. Prosecutors say he worked with Megaspeed, a Singapore cloud company, to pay for servers and move them to China. AP reports he is believed to be in China, not in US custody.",
+    "The alleged method: buy Super Micro servers packed with Nvidia chips, pass them through a go-between company to hide the real buyer, and use \"dummy\" servers so stock checks looked normal. These are claims in court papers, not proven facts.",
+    "The replies: Megaspeed says it runs a \"legitimate and lawful business\" and is holding its own inquiry. Nvidia stopped selling to it in June 2025. Nvidia chief Jensen Huang told US lawmakers last week that the company had found no evidence of diversion.",
+    "Why it matters: AI chips are now treated as strategic goods, and export rules are only as strong as the checks on middlemen. Two other men were charged in March; one pleaded not guilty and one is a fugitive. Watch for tighter US rules on sales through third countries."
+   ],
+   "source_name": "AP via PBS NewsHour",
+   "source_url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges"
+  }
+ ]
+}
