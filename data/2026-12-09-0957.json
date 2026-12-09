@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "india-eu-fta-dec16",
+   "category": "Tech & Trade",
+   "region": "India / European Union",
+   "visual": "chart",
+   "headline": "India-EU free trade deal set to be signed in Brussels on December 16",
+   "tweet": "India and the EU are set to sign their free trade deal in Brussels on December 16, PTI reports, citing sources. PM Modi is due to meet EU chiefs Antonio Costa and Ursula von der Leyen that day. The pact covers a market of about 2 billion people. #IndiaEU #FTA #Trade",
+   "take": "Talks ended on January 27 this year. After signing, the European Parliament and India must still approve the deal. PTI says it is expected to take effect in early 2027.",
+   "stat": {
+    "value": "93%",
+    "label": "share of Indian shipments to the EU that get duty-free entry under the deal, as reported by PTI"
+   },
+   "source_name": "PTI via The Tribune",
+   "source_url": "https://www.tribuneindia.com/news/india/pm-modi-to-begin-4-nation-tour-on-thursday-mega-trade-deal-with-eu-likely-to-be-inked-on-december-16/",
+   "photo_query": "Berlaymont building Brussels",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large curved glass and steel government headquarters building in a European city on a clear winter morning, a row of blue flags on tall poles in front, empty paved plaza."
+  },
+  {
+   "id": "nipah-telangana-six-deaths",
+   "category": "India",
+   "region": "India / Telangana",
+   "visual": "flask",
+   "headline": "Nipah outbreak in Telangana: six deaths, two confirmed",
+   "tweet": "Telangana is fighting a Nipah virus outbreak. Six people have died in Jagtial and Karimnagar districts, NationPress reports. Two deaths are confirmed as Nipah. Test results for the other four are awaited. In Jagtial, 564 contacts have been traced. #Nipah #Telangana",
+   "take": "Officials suspect the source is palm toddy drunk in Jagtial, but lab proof is pending. A mobile testing lab from NIV Pune is now at Gandhi Hospital in Secunderabad, and the state has set up a 24x7 control room.",
+   "fact": "Nipah passes from fruit bats to people, often through food or drink that bats have contaminated, according to the World Health Organization.",
+   "source_name": "NationPress",
+   "source_url": "https://www.nationpress.com/national/nipah-toll-hits-six-in-telangana",
+   "photo_query": "Gandhi Hospital Secunderabad",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. The entrance of a large Indian government hospital building in morning light, an ambulance parked under the porch, a white mobile laboratory van beside it, trees along the driveway."
+  },
+  {
+   "id": "india-un-navigation-group",
+   "category": "India",
+   "region": "India / United Nations",
+   "visual": "ship",
+   "headline": "India joins new UN group on freedom of navigation as a core member",
+   "tweet": "India has joined a new UN group to keep sea routes open, as a core member. Greece and Bahrain launched the Group of Friends for the Freedom of Navigation in New York on Monday. It comes days after ships with Indian crews were reported attacked in the Gulf. #India #UN #Shipping",
+   "take": "ANI reports six ships were attacked in the Gulf over the weekend, including the Indian-flagged tanker Desh Viraat with 33 Indian crew. Most of India's oil and gas arrives by sea, so safe shipping lanes are a direct interest.",
+   "stat": {
+    "value": "22",
+    "label": "countries, India included, named as joining the group in the Manama Declaration, per ANI"
+   },
+   "source_name": "ANI via DD India",
+   "source_url": "https://ddindia.co.in/2026/12/india-joins-un-group-on-navigation-freedoms-as-core-member/",
+   "photo_query": "United Nations Headquarters New York",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large oil tanker sailing through a narrow blue sea channel at sunrise, a grey naval patrol ship following at a distance, dry rocky coast on the horizon."
+  },
+  {
+   "id": "riyadh-kingdom-tower-hit",
+   "category": "Middle East",
+   "region": "Saudi Arabia / Yemen",
+   "visual": "missile",
+   "headline": "Houthi projectile hits Riyadh's Kingdom Tower, 13 hurt",
+   "tweet": "A Houthi projectile hit Riyadh's 99-storey Kingdom Tower at 1:27 am on Wednesday. Saudi Civil Defence says 13 people were hurt: seven Saudis and six foreign residents, with an Indian among the nationalities listed. Repairs start today, the owner says. #SaudiArabia #Riyadh",
+   "take": "The Saudi-led coalition says it shot down two ballistic missiles before the hit. Indians were also hurt on November 24, when India's embassy said two nationals were injured in an attack on another Riyadh tower.",
+   "fact": "The Kingdom Centre is about 300 metres tall and stands in Riyadh's Olaya district.",
+   "source_name": "Arab News",
+   "source_url": "https://www.arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733",
+   "photo_query": "Kingdom Centre Riyadh",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A tall glass skyscraper with a curved opening at its top standing over a desert city at dawn, a faint trail of grey smoke near its base, emergency vehicle lights on an empty wide road below."
+  },
+  {
+   "id": "afghanistan-strikes-nushki",
+   "category": "Asia",
+   "region": "Afghanistan / Pakistan",
+   "visual": "shield",
+   "headline": "Afghanistan says it hit a Pakistani intelligence site in Balochistan",
+   "tweet": "Afghanistan says it struck a Pakistani intelligence site in Nushki, Balochistan, on Tuesday night, leaving 24 personnel dead or wounded. Kabul calls it payback for Pakistan's strikes on Monday. Reuters could not confirm it. Pakistan's army has not replied. #Afghanistan #Pakistan",
+   "take": "The two neighbours are now trading strikes after the Reko Diq mine attack. Reuters reports India has denied Pakistan's claim of an Indian link to that attack and has condemned the Pakistani strikes.",
+   "stat": {
+    "value": "24",
+    "label": "Pakistani personnel killed or wounded, as claimed by Afghanistan's defence ministry and not confirmed by Reuters"
+   },
+   "source_name": "Reuters via Arab News",
+   "source_url": "https://www.arabnews.com/world/afghanistan-says-it-struck-targets-in-pakistans-balochistan-in-retaliation-for-airstrikes-3015724",
+   "photo_query": "Nushki Balochistan",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A dry rocky desert valley at night under a starry sky, a walled compound with a few lights in the distance, a faint orange glow and dust rising beyond low hills."
+  },
+  {
+   "id": "afd-saxony-anhalt-premier",
+   "category": "Europe",
+   "region": "Germany",
+   "visual": "ballot",
+   "headline": "AfD takes power in a German state, a first since World War II",
+   "tweet": "For the first time since World War II, a far-right party runs a German state. Ulrich Siegmund of the AfD was elected premier of Saxony-Anhalt on Tuesday with 44 of 83 votes, AFP reports. Chancellor Merz called it \"a profound turning point\". #Germany #AfD",
+   "take": "AFP says five lawmakers from other parties backed him in a secret vote, breaking a long-held promise not to work with the AfD. About 2,000 people protested in Magdeburg.",
+   "stat": {
+    "value": "43.8%",
+    "label": "AfD vote share in Saxony-Anhalt's state election in September, per AFP"
+   },
+   "source_name": "AFP via Business Recorder",
+   "source_url": "https://www.brecorder.com/news/40452718/afd-forms-germanys-first-far-right-state-govt-since-world-war-ii",
+   "photo_query": "Landtag of Saxony-Anhalt Magdeburg",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A pale baroque state parliament building on a cobbled cathedral square in an east German city on a grey winter day, flags on the roof, a crowd seen from far behind holding blank placards."
+  },
+  {
+   "id": "kushner-prisoner-swap-christmas",
+   "category": "Russia-Ukraine",
+   "region": "Russia / Ukraine / United States",
+   "visual": "talks",
+   "headline": "US envoy says a large Russia-Ukraine prisoner swap is planned before Christmas",
+   "tweet": "A large Russia-Ukraine prisoner swap before Christmas? US envoy Jared Kushner says that is the aim, after he and Steve Witkoff spoke with Kremlin aide Yuri Ushakov. He gave no numbers. Meduza's report carries no word yet from Kyiv or Moscow. #Ukraine #Russia",
+   "take": "Kushner also said military officials from the US, Ukraine, European countries, the EU and NATO will meet in Brussels in the coming days to discuss Ukraine's security after the war.",
+   "source_name": "Meduza",
+   "source_url": "https://meduza.io/en/news/2026/12/08/trump-envoy-jared-kushner-says-big-russia-ukraine-prisoner-swap-is-planned-before-christmas",
+   "photo_query": "NATO headquarters Brussels",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Two rows of buses parked facing each other on an empty snowy road at a border crossing at dawn, bare trees and a watchtower in the mist, no people visible."
+  },
+  {
+   "id": "rare-earth-magnet-plant-hyderabad",
+   "category": "Infrastructure",
+   "region": "India / Telangana",
+   "visual": "chip",
+   "headline": "India's first rare earth magnet plant opens near Hyderabad on December 14",
+   "tweet": "India starts making rare earth magnets at home on December 14. Mines Minister G Kishan Reddy says the country's first plant opens that day near Hyderabad. PTI reports Midwest Energy built it for about ₹250 crore, with a first-phase capacity of 500 tonnes a year. #RareEarths",
+   "take": "These magnets go into electric vehicle motors, wind turbines and defence equipment. The plant uses Indian technology and rare earth oxides from state-owned IREL, which cuts the need for imports.",
+   "stat": {
+    "value": "6,000 tonnes",
+    "label": "yearly magnet-making capacity targeted by the government's ₹7,280 crore scheme, per PTI"
+   },
+   "source_name": "PTI via ETV Bharat",
+   "source_url": "https://www.etvbharat.com/en/bharat/india-to-open-first-rare-earth-permanent-magnet-facility-on-dec-14-says-g-kishan-reddy-enn26120803452",
+   "photo_query": "Neodymium magnet",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A clean modern factory floor with trays of small shiny silver metal magnet blocks on a steel workbench, industrial furnaces and robotic arms in the soft-focus background."
+  },
+  {
+   "id": "ev-share-crosses-ten-percent",
+   "category": "Infrastructure",
+   "region": "India",
+   "visual": "chart",
+   "headline": "Electric vehicles cross 10% of India's vehicle sales for the first time",
+   "tweet": "1 in 10 vehicles sold in India this year is electric. EVs made up 10.4% of all vehicle retail sales from January to November, crossing 10% for the first time, dealer body FADA says. November sales jumped 51% to a record 3.45 lakh units. #EV #India #ElectricVehicles",
+   "take": "Electric two-wheelers led with 2.24 lakh units in November, up 79%. FADA's president says the next needs are more charging points, easier loans and better resale value.",
+   "stat": {
+    "value": "32.1 lakh",
+    "label": "electric vehicles sold in India from January to November 2026, per FADA data reported by PTI"
+   },
+   "source_name": "PTI via Daily Excelsior",
+   "source_url": "https://www.dailyexcelsior.com/ev-retail-sales-in-nov-up-51-pc-penetration-crosses-10-pc-in-cy2026-fada",
+   "photo_query": "Electric vehicle charging station India",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A row of electric scooters and a compact electric car plugged into charging posts at a roadside charging station in an Indian city at golden hour, palm trees and apartment blocks behind."
+  },
+  {
+   "id": "tianwen2-quasi-moon-sample",
+   "category": "Science",
+   "region": "China / Space",
+   "visual": "satellite",
+   "headline": "China's Tianwen-2 collects a sample from Earth's 'quasi-moon'",
+   "tweet": "China has grabbed a piece of Earth's \"quasi-moon\". Its Tianwen-2 craft touched down on Kamo'oalewa, an asteroid only about 20 metres long, on December 5, China's space agency says. China is the third country to sample an asteroid, after Japan and the US. #Space #Asteroid",
+   "take": "The samples are due back on Earth by the end of 2027, the Planetary Society reports. A second, harder attempt is planned, in which the craft must fix itself to the tiny rock without help from Earth.",
+   "fact": "Tianwen-2 launched on 28 May 2025 and reached Kamo'oalewa in June 2026.",
+   "source_name": "The Planetary Society",
+   "source_url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa",
+   "photo_query": "Asteroid sample return capsule",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A boxy spacecraft with two round fan-shaped solar panels hovering just above the rough grey surface of a small rocky asteroid, a thin robotic arm reaching down, black space and distant Earth as a small blue dot."
+  }
+ ],
+ "threads": [
+  {
+   "id": "riyadh-towers-explainer",
+   "title": "Why missiles are hitting Riyadh's skyscrapers",
+   "category": "Middle East",
+   "visual": "missile",
+   "tweets": [
+    "At 1:27 am on Wednesday, a projectile hit the 99-storey Kingdom Tower in the heart of Riyadh. 13 people were hurt, and Saudi officials list an Indian among the injured. How did the Saudi capital's skyline become a target? A short explainer.",
+    "Who fired it: Yemen's Houthi movement, which controls much of western Yemen, including the capital Sanaa. A Houthi spokesman called the tower a \"legitimate target\" and told people to leave it. Saudi Arabia says it shot down two ballistic missiles before the hit.",
+    "Why now: a UN-backed truce in 2022 had largely stopped the Yemen war. Al Jazeera reports the fighting restarted in July, as a knock-on effect of the US-Iran war. Since then the Houthis have fired at Saudi airports, oil sites and office towers.",
+    "The pattern: a tower in Riyadh's financial district was hit on November 24, wounding at least 11. India's embassy said two were Indians. Al Faisaliah Tower was targeted two days ago. The Saudi-led coalition is bombing Yemen in reply.",
+    "What to watch: more strikes on Riyadh, and what Saudi Arabia does in reply. For India this is close to home. Many Indians live and work in Saudi Arabia, Indians have now been hurt in two tower attacks, and the Gulf supplies much of India's oil."
+   ],
+   "source_name": "Arab News",
+   "source_url": "https://www.arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733"
+  },
+  {
+   "id": "india-eu-fta-explainer",
+   "title": "India-EU trade deal: what gets signed on December 16",
+   "category": "Tech & Trade",
+   "visual": "chart",
+   "tweets": [
+    "India and the European Union have spent years trying to agree a trade deal. On December 16 in Brussels it is finally expected to be signed, PTI reports. Here is what is in it, and what it could change for Indian exporters and buyers.",
+    "First, the size. India and the 27-nation EU together have about 2 billion people. PTI says they make up 25% of the world's economy and about one-third of global trade. The EU is already India's biggest partner for trade in goods among blocs.",
+    "What India gets: 93% of Indian shipments to the EU will enter duty-free, PTI reports. That includes textiles, leather and footwear. Duty-free means no import tax, so Indian goods can be sold at lower prices in Europe.",
+    "What Europe gets: India will cut its import taxes on European luxury cars and wines, making them cheaper here. Talks wrapped up on January 27 this year. PM Modi is due in Brussels on December 16-17 to meet EU leaders Antonio Costa and Ursula von der Leyen.",
+    "What to watch: signing is not the last step. The European Parliament must agree and India must ratify the deal. PTI reports it is expected to take effect in early 2027. The signing date comes from sources, so wait for the official word."
+   ],
+   "source_name": "PTI via The Tribune",
+   "source_url": "https://www.tribuneindia.com/news/india/pm-modi-to-begin-4-nation-tour-on-thursday-mega-trade-deal-with-eu-likely-to-be-inked-on-december-16/"
+  }
+ ]
+}
