@@ -1,0 +1,202 @@
+{
+ "date": "--write",
+ "items": [
+  {
+   "id": "cyclone-kaani-maldives-track",
+   "category": "India",
+   "region": "India / Maldives",
+   "visual": "flood",
+   "headline": "Cyclone Kaani strengthens south of India, heading for the Maldives",
+   "tweet": "Winds of 110-120 kmph: Cyclone Kaani is growing stronger about 650 km south of Thiruvananthapuram. IMD's 9 am bulletin sees no landfall in India and expects it to cross the Maldives around Friday evening, Dainik Jagran reports. Fishermen are told to stay ashore. #CycloneKaani",
+   "take": "IMD has issued no heavy rain warning for India so far, though parts of Tamil Nadu and Kerala may get showers. Watch the track: the Maldives is a close neighbour where India often sends relief first.",
+   "stat": {
+    "value": "110-120 kmph",
+    "label": "top sustained wind speed of Cyclone Kaani in IMD's 9 am bulletin on December 9, per Dainik Jagran"
+   },
+   "source_name": "Dainik Jagran",
+   "source_url": "https://english.dainikjagranmpcg.com/top-stories/cyclone-kaani-update-imd-forecast-maldives-alert/article-49971",
+   "photo_query": "Kovalam beach Thiruvananthapuram",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A grey, stormy sea under heavy dark clouds on a tropical coast, tall waves breaking near a row of wooden fishing boats pulled high up on the sand, coconut palms bending in strong wind."
+  },
+  {
+   "id": "pakistan-assembly-blames-india-reko-diq",
+   "category": "India",
+   "region": "India / Pakistan",
+   "visual": "talks",
+   "headline": "Pakistan's parliament blames India for the Reko Diq attack; Delhi calls it baseless",
+   "tweet": "Pakistan's National Assembly passed a resolution blaming India for the attack on the Reko Diq mining camp. Interior Minister Mohsin Naqvi called India's role \"very clear\", Dawn reports. India's foreign ministry has rejected the charge as baseless, per UrduPoint. #India #Pakistan",
+   "take": "Naqvi cites an intercepted conversation and footage posted online, but Dawn's report carries no outside confirmation. Watch whether Islamabad takes the charge to the UN or shares its evidence.",
+   "fact": "Reko Diq, in Balochistan's Chagai district, is one of the world's largest undeveloped copper and gold deposits.",
+   "source_name": "Dawn",
+   "source_url": "https://www.dawn.com/news/2049663",
+   "photo_query": "Chagai District Balochistan",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A vast dry desert plain with bare brown hills in the distance, a dusty track leading to a fenced mining camp with low prefab buildings and parked trucks, harsh midday light."
+  },
+  {
+   "id": "eisenkot-confidence-vote-protest",
+   "category": "Middle East",
+   "region": "Israel",
+   "visual": "ballot",
+   "headline": "Netanyahu calls a protest as Eisenkot's new government nears its test vote",
+   "tweet": "Israel may be days from a new prime minister. Ex-general Gadi Eisenkot says he has a government backed by 46 lawmakers. A majority is 61. He has until December 14 to win a vote in parliament. Netanyahu has called a protest outside it today, Al Jazeera reports. #Israel",
+   "take": "A small religious party with 7 seats could decide the result. The outcome matters for the wars in Gaza and with Iran, and so for oil prices and the millions of Indians working in the Gulf.",
+   "stat": {
+    "value": "46 of 120",
+    "label": "lawmakers backing Eisenkot's government when he announced it on December 6, per Al Jazeera"
+   },
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster",
+   "photo_query": "Knesset building Jerusalem",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A wide low modern parliament building of pale stone on a hill at dusk, an empty plaza in front with metal crowd barriers set out, flags on tall poles moving in the wind."
+  },
+  {
+   "id": "dnipro-chernihiv-blackouts",
+   "category": "Russia-Ukraine",
+   "region": "Ukraine",
+   "visual": "shield",
+   "headline": "Russian strikes black out Dnipro and Chernihiv as winter sets in",
+   "tweet": "Two Ukrainian cities lost power in one day. A Russian strike cut electricity across Dnipro, a city of about 1 million before the war. Chernihiv went dark for the second time in a week. Kyiv counts over 1,500 attacks on its power system since September, Reuters reports. #Ukraine",
+   "take": "Russia denies aiming at civilians and says it hits sites that support Ukraine's army. Watch whether US aid continues: Washington's budget fight has put it in doubt.",
+   "stat": {
+    "value": "1,500+",
+    "label": "Russian attacks on Ukraine's power plants, substations and lines since September, per Ukraine's energy ministry via Reuters"
+   },
+   "source_name": "Reuters via TimesLIVE",
+   "source_url": "https://www.timeslive.co.za/news/world/2026-12-08-two-ukrainian-cities-in-blackout-as-russia-steps-up-energy-strikes/",
+   "photo_query": "Dnipro city skyline",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large city beside a wide river at night with almost every building dark, only a few windows lit by candles and car headlights on a snowy road, a pale winter sky above."
+  },
+  {
+   "id": "senate-saudi-nuclear-deal-vote",
+   "category": "Middle East",
+   "region": "US / Saudi Arabia",
+   "visual": "atom",
+   "headline": "US Senate fails by one vote to block Trump's Saudi nuclear deal",
+   "tweet": "49-50. By one vote, the US Senate refused to take up a move to block Trump's civil nuclear deal with Saudi Arabia. Three Republicans joined Democrats. Critics say its safety checks are weaker than usual, Responsible Statecraft reports. #SaudiArabia",
+   "take": "The deal lets the US help Saudi Arabia build nuclear power. Critics fear a nuclear race in a region where India buys much of its oil and has millions of workers.",
+   "stat": {
+    "value": "49-50",
+    "label": "US Senate vote against taking up a resolution to block the Saudi nuclear deal on December 8, per Responsible Statecraft"
+   },
+   "source_name": "Responsible Statecraft",
+   "source_url": "https://responsiblestatecraft.org/saudi-arabia-nuclear-deal-senate/",
+   "photo_query": "United States Capitol Senate wing",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A white domed capitol building under a cold clear sky, bare winter trees in front, long shadows across an empty stone plaza early in the morning."
+  },
+  {
+   "id": "senate-stopgap-march-19",
+   "category": "Americas",
+   "region": "United States",
+   "visual": "gavel",
+   "headline": "US Senate offers a bill to keep the government open until March 19",
+   "tweet": "The US government runs out of money on Friday night. The Senate has now released a short-term bill to keep it funded until March 19, with a first vote due today, Reuters reports. Without a law in time, parts of the government shut down. #Shutdown #USPolitics",
+   "take": "Trump has warned of troop pullbacks and foreign aid cuts if a shutdown happens. A shutdown could also slow US work on visas and trade talks that matter to India.",
+   "fact": "Many Senate Democrats want a bigger package, including limits on military action in Iran, Senator Tim Kaine said, per JBizNews.",
+   "source_name": "Reuters via APA",
+   "source_url": "https://en.apa.az/america/us-senate-unveils-bill-to-avert-government-shutdown-541051",
+   "photo_query": "United States Senate chamber",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A long marble corridor inside a government building with tall columns and closed wooden doors, a single brass clock on the wall, soft morning light from high windows."
+  },
+  {
+   "id": "nigeria-state-police-law",
+   "category": "Africa",
+   "region": "Nigeria",
+   "visual": "gavel",
+   "headline": "Nigeria lets its 36 states set up their own police forces",
+   "tweet": "Africa's most populous country is changing who polices it. President Bola Tinubu has signed a change to Nigeria's constitution that lets each of its 36 states form its own police, ending sole federal control, Ghana's 3News reports. All 36 state assemblies backed it. #Nigeria",
+   "take": "Supporters say local police can respond faster to raids and kidnappings. Tinubu himself said the law still needs rules to stop governors misusing the new forces.",
+   "stat": {
+    "value": "36",
+    "label": "Nigerian states now allowed to set up their own police, all of which ratified the change, per Nigeria's information ministry via 3News"
+   },
+   "source_name": "3News",
+   "source_url": "https://3news.com/news/world/tinubu-signs-nigeria-state-police-law",
+   "photo_query": "Aso Rock Abuja",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large granite rock hill rising behind a modern African capital city, wide roads and government buildings with green roofs in the foreground, warm afternoon light."
+  },
+  {
+   "id": "tejas-kaveri-engine-trials",
+   "category": "Science",
+   "region": "India",
+   "visual": "rocket",
+   "headline": "Air Force lends a Tejas jet to test India's own Kaveri engine",
+   "tweet": "India's home-built Kaveri jet engine is getting a real fighter to test on. The Air Force has given a Tejas Mark-1 to DRDO for 18 months of ground and high-speed runway trials. If all goes well it may even fly, Air Chief Marshal Ashutosh Dixit said, The Week reports. #Tejas #DRDO",
+   "take": "Tejas flies today on American GE engines. Very few countries can build fighter jet engines, so a Kaveri that works would cut a major import dependence.",
+   "stat": {
+    "value": "18 months",
+    "label": "time DRDO has to test the Kaveri engine on a Tejas Mark-1, per the Air Force chief via The Week"
+   },
+   "fact": "The Kaveri project began in 1990 and was later separated from the Tejas programme because the engine fell short on thrust, The Week notes.",
+   "source_name": "The Week",
+   "source_url": "https://www.theweek.in/news/defence/2026/12/07/indias-kaveri-engine-to-the-skies-aboard-lca-tejas-iaf-chief-reveals-crucial-18-month-testing-plan.html",
+   "photo_query": "HAL Tejas aircraft",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A small single-engine delta-wing fighter jet parked inside a bright test hangar, its engine bay panels open, tool trolleys and test cables around it, seen from behind."
+  },
+  {
+   "id": "mumbai-devyaan-electric-hydrofoil",
+   "category": "Infrastructure",
+   "region": "India",
+   "visual": "ship",
+   "headline": "Mumbai tests Devyaan, an electric ferry that rides above the water",
+   "tweet": "Gateway of India to Mandwa in about 25 minutes instead of 75 to 90. Mumbai has begun trial runs of Devyaan, its first electric 'flying' ferry. Underwater wings lift the hull out of the water. It seats 16 and cruises at about 46 kmph, Outlook Traveller reports. #Mumbai",
+   "take": "Regular service has no date yet; some paid routes are expected by 2028. Maharashtra's maritime board has proposed buying 12 such boats for a 340 km water network.",
+   "stat": {
+    "value": "25 min",
+    "label": "expected Gateway of India to Mandwa trip on the Devyaan electric ferry, against 75-90 minutes now, per Outlook Traveller"
+   },
+   "source_name": "Outlook Traveller",
+   "source_url": "https://www.outlooktraveller.com/News/mumbai-unveils-first-electric-flying-ferry-devyaan-route-and-key-details",
+   "photo_query": "Gateway of India Mumbai harbour",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A sleek small white passenger boat gliding above calm harbour water on thin underwater struts, a large stone arch monument and old waterfront buildings behind it, soft morning haze."
+  },
+  {
+   "id": "mit-hair-width-object-quantum",
+   "category": "Science",
+   "region": "United States",
+   "visual": "atom",
+   "headline": "MIT team brings a hair-width object to the edge of the quantum world",
+   "tweet": "Quantum rules usually show up only in things as tiny as atoms. An MIT-led team has now pushed a tiny bar 70 micrometres long, about the width of a human hair, almost to its quietest possible state. They call it the largest object to get this close, ScienceDaily reports. #Science",
+   "take": "The work, in Nature Physics, used laser light to measure and calm the bar's shaking. It helps test whether quantum rules also hold for bigger things and could lead to more exact sensors.",
+   "stat": {
+    "value": "70 micrometres",
+    "label": "length of the bar brought close to its lowest-energy state, per MIT via ScienceDaily"
+   },
+   "source_name": "ScienceDaily",
+   "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+   "photo_query": "optical table laser laboratory",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A physics laboratory table covered with small mirrors, lenses and a shiny metal vacuum chamber, thin red laser beams crossing the table, dim blue room light."
+  }
+ ],
+ "threads": [
+  {
+   "id": "israel-eisenkot-vote-explained",
+   "title": "Israel's test vote: how Netanyahu could lose power this week",
+   "category": "Middle East",
+   "visual": "ballot",
+   "tweets": [
+    "Israel's longest-serving prime minister could be out of office within days. A former army chief says he has a new government ready. But he does not yet have the numbers. Here is what is going on.",
+    "Israel voted on October 27 and no side won a majority. The president then gave opposition leader Gadi Eisenkot, a retired general, 28 days to build a government. On December 6, just before the deadline, he said he had one, Al Jazeera reports.",
+    "The catch: he had 46 lawmakers behind him. A majority in the 120-seat parliament is 61. Four parties have tentative deals with him. A religious party with 7 seats, UTJ, is still in talks. Times of Israel says Hebrew media expect that deal soon.",
+    "Benjamin Netanyahu, still caretaker prime minister, calls it a \"government of destruction and disaster\". He has asked supporters to protest outside parliament and urged lawmakers to vote no, Al Jazeera reports.",
+    "What to watch: Eisenkot has until December 14 to win the vote. If he wins, he is sworn in at once. For India, a change in Israel matters for the wars in Gaza and with Iran, oil prices and the safety of Indians working across the Gulf."
+   ],
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+  },
+  {
+   "id": "reko-diq-pakistan-blames-india",
+   "title": "Reko Diq: what Pakistan alleges and what India says",
+   "category": "India",
+   "visual": "talks",
+   "tweets": [
+    "Pakistan's parliament has formally blamed India for an attack on one of the world's biggest untapped copper and gold sites. India says the charge is baseless. Here is what each side has said so far.",
+    "On the night of December 5, attackers hit the Reko Diq mining camp in Balochistan. Interior Minister Mohsin Naqvi says they used a vehicle with 2,000 kg of explosives. Dawn reports eight people were killed, three of them foreigners.",
+    "Naqvi told parliament India's role was \"very clear\". He cited a conversation he says was intercepted during the attack, and footage he says aired on Indian channels soon after. Dawn's report carries no outside confirmation of this.",
+    "India's foreign ministry rejected the allegation as baseless and said Pakistan should look at its own internal problems, UrduPoint reports. Pakistan's National Assembly still passed a resolution alleging Indian sponsorship.",
+    "What to watch: whether Pakistan shares its evidence or takes the charge abroad. The mine's operator, Barrick, has paused work, UrduPoint reports. With ties already tense, claims like this deserve careful reading on both sides."
+   ],
+   "source_name": "Dawn",
+   "source_url": "https://www.dawn.com/news/2049663"
+  }
+ ]
+}
