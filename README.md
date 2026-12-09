@@ -81,3 +81,8 @@ Each thread has 4 or 5 tweets of 270 characters or fewer. The site adds the 1/5 
 ## Deploy
 
 Netlify: Add new site, Import from Git, pick this repo. Leave the build command empty and set the publish directory to `.`.
+
+
+## Hosting on Cloudflare (Workers static assets)
+- `wrangler.jsonc` serves this folder as a static site. `.assetsignore` keeps config and README files off the public site. `_headers` sets no-cache for `/data/*` and noindex for all pages.
+- In Cloudflare: Workers & Pages > geo-desk > Settings > Build: build command empty, deploy command `npx wrangler deploy`. Every push to `main` redeploys.
