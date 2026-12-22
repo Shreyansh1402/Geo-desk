@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "id": "hormuz-13-ships-week-indian-crew",
+      "category": "Middle East",
+      "region": "Iran / Strait of Hormuz",
+      "visual": "ship",
+      "headline": "13 ships hit in a week near Hormuz; five Indian sailors safe after new strike",
+      "tweet": "13 ships hit in one week. BBC Verify calls it the most since the Iran war began in February. On Monday, a gas tanker with 5 Indian sailors aboard was struck in the Strait of Hormuz. The whole crew is safe, Shipping Minister Sarbananda Sonowal says. #Hormuz #Iran",
+      "take": "The count covers December 14 to 20 and uses reports to the UK's maritime agency, UKMTO. Iran has targeted ships that avoid the routes it allows, while the US blockades Iranian ports. For India, both its sailors and its oil and gas supply are at risk.",
+      "stat": {
+        "value": "13",
+        "label": "vessels hit in and around the Strait of Hormuz, December 14-20, per BBC Verify analysis of UKMTO data"
+      },
+      "fact": "The tanker hit on Monday is the Marshall Islands-flagged Sheng Hai Long, Sonowal said, per ANI.",
+      "source_name": "ANI via The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/world/marshall-islands-flagged-tanker-struck-in-strait-of-hormuz-all-five-indian-seafarers-aboard-safe-shipping-minister-sonowal",
+      "photo_query": "LPG tanker ship at sea",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large gas tanker with round white tanks sailing through a narrow strait between dry rocky cliffs at dawn, a small patrol boat far away, hazy orange sky."
+    },
+    {
+      "id": "india-pakistan-border-killing-two-accounts",
+      "category": "India",
+      "region": "India / Pakistan",
+      "visual": "shield",
+      "headline": "India and Pakistan clash over a man shot at the Punjab border",
+      "tweet": "One man shot dead at the Punjab border, two very different stories. India says he was an armed smuggler 180 metres inside its land who fired first. Pakistan says he was an unarmed farmer. Both have called in each other's diplomats, Al Jazeera reports. #India #Pakistan",
+      "take": "The shooting was on December 17 in Ferozepur district. India's border force says it found a pistol and drugs; Pakistan says there is no proof he was armed or had crossed. Neither side has proposed a joint inquiry.",
+      "stat": {
+        "value": "180 metres",
+        "label": "how far inside India the man was, per India's foreign ministry; Pakistan disputes that he crossed"
+      },
+      "fact": "It was the second time in under three months that the two countries summoned each other's diplomats over a border killing, Al Jazeera reports.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions",
+      "photo_query": "India Pakistan border fence Punjab",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A long border fence with floodlights running through flat green farm fields in winter fog at dawn, an empty watchtower in the distance."
+    },
+    {
+      "id": "india-three-trade-deals-status",
+      "category": "India",
+      "region": "India / EU / US / Canada",
+      "visual": "chart",
+      "headline": "India's three trade deals: one signed, two still to go",
+      "tweet": "3 trade deals in 5 days, but only 1 is signed. India signed with the EU on December 16. Talks with Canada are done, with signing due in 2027. The US deal is \"substantially\" concluded. Minister Piyush Goyal says they open markets worth over $60 trillion. #India #Trade",
+      "take": "The $60 trillion is the size of the partner economies, not the value of trade with India, The Wire notes. The EU deal still needs the European Parliament's consent. Watch for the final US text and the date each deal takes effect.",
+      "stat": {
+        "value": "99.5%",
+        "label": "of India's exports to the EU by value get preferential access under the new deal, per Commerce Minister Piyush Goyal"
+      },
+      "fact": "India and the EU began trade talks in 2007, stopped in 2013 and restarted in 2022.",
+      "source_name": "Deccan Herald",
+      "source_url": "https://www.deccanherald.com/business/three-trade-deals-to-open-access-to-60-trillion-market-says-piyush-goyal-4262241",
+      "photo_query": "container terminal Jawaharlal Nehru Port",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A busy Indian container port at sunrise, tall cranes loading three large cargo ships side by side, rows of coloured containers on the quay, calm water."
+    },
+    {
+      "id": "us-house-ai-chip-export-bill-331-0",
+      "category": "Tech & Trade",
+      "region": "United States / China",
+      "visual": "chip",
+      "headline": "US Congress clears tougher AI chip export rules, 331-0",
+      "tweet": "331 to 0. Not one US House member voted against a bill to tighten control of AI chip sales to China and other rivals. The Senate passed it a day earlier. It now needs President Trump's signature to become law, ABC News reports. #AI #Nvidia #China",
+      "take": "The bill sorts powerful chips into two groups, and Nvidia's top Blackwell chips fall in the stricter one. It follows hearings on Nvidia chips being smuggled into China. India buys such chips for its own AI plans, so watch how the rules treat other buyers.",
+      "stat": {
+        "value": "331-0",
+        "label": "US House vote on the AI chip export control bill on December 21, per ABC News"
+      },
+      "source_name": "ABC News",
+      "source_url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+      "photo_query": "United States Capitol building",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large silicon computer chip on a dark circuit board in sharp focus, a domed white parliament building softly blurred behind it at dusk."
+    },
+    {
+      "id": "un-caretaker-chief-catherine-pollard",
+      "category": "Americas",
+      "region": "United Nations / Guyana",
+      "visual": "globe",
+      "headline": "UN set for a two-month caretaker chief after 11 failed votes",
+      "tweet": "The UN could not agree on a new chief, so it is getting a temporary one. The Security Council has backed Catherine Pollard of Guyana to lead for two months from January 1. If the General Assembly agrees, she will be the first woman to run the UN, Al Jazeera reports. #UN",
+      "take": "Antonio Guterres leaves on December 31. Eleven informal votes since July found no name that all five permanent members accept. India has long asked for changes to the Council, and this deadlock shows how much power those five hold.",
+      "stat": {
+        "value": "11",
+        "label": "failed Security Council attempts to agree on a new UN chief since July, per Al Jazeera"
+      },
+      "fact": "The caretaker cannot be considered for the permanent job, UN News says.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+      "photo_query": "United Nations headquarters New York",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A tall glass office tower beside a river in a large city on a grey winter morning, a long row of colourful flags in front, wet pavement."
+    },
+    {
+      "id": "ukraine-christmas-truce-strike-warning",
+      "category": "Russia-Ukraine",
+      "region": "Ukraine / Russia",
+      "visual": "talks",
+      "headline": "Ukraine truce due Thursday, but Zelensky warns of strikes first",
+      "tweet": "A 48-hour Christmas truce between Russia and Ukraine is due to start on Thursday, the first of three. But on Monday Zelensky said intelligence shows Russia is preparing new missile strikes. He wants a longer truce. The Kremlin says it knows of no such request. #Ukraine #Russia",
+      "take": "The other two pauses are set for December 31 to January 2 and January 6 to 8. Russia says it will hold fire only if Ukraine does too. Past truces were broken, with each side blaming the other. A lasting calm would help steady the fuel and fertiliser prices India pays.",
+      "stat": {
+        "value": "3",
+        "label": "short holiday truces planned between December 24 and January 8, per Russia's defence ministry"
+      },
+      "source_name": "Kyiv Post",
+      "source_url": "https://www.kyivpost.com/post/93606",
+      "photo_query": "Kyiv Saint Sophia Cathedral winter",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A snowy city square in Eastern Europe at dusk with a lit Christmas tree, golden church domes behind, empty benches, soft blue evening light."
+    },
+    {
+      "id": "kim-north-korea-nuclear-new-measures",
+      "category": "Asia",
+      "region": "North Korea",
+      "visual": "missile",
+      "headline": "Kim says North Korea has taken new steps to boost its nuclear forces",
+      "tweet": "Close to 100 nuclear warheads. That is the estimate for North Korea from the UN's atomic watchdog. Now Kim Jong Un says his party has adopted new steps to make its nuclear forces stronger. He gave no details, Al Jazeera and Reuters report. #NorthKorea",
+      "take": "Kim spoke at a party meeting that ended on Monday, state media says. Pyongyang calls the warhead estimate wrong but shares no number of its own. US President Trump says he plans to meet Kim next year.",
+      "stat": {
+        "value": "21",
+        "label": "ballistic missile launches by North Korea this year, against 6 in 2025, per South Korea's military via Al Jazeera"
+      },
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal",
+      "photo_query": "Kim Il-sung Square Pyongyang",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A wide empty parade square in an East Asian capital under a cold grey sky, large plain government buildings around it, light snow on the ground."
+    },
+    {
+      "id": "sleemanabad-narmada-water-tunnel",
+      "category": "Infrastructure",
+      "region": "India / Madhya Pradesh",
+      "visual": "water",
+      "headline": "A 12 km tunnel will carry Narmada water to dry farms in Madhya Pradesh",
+      "tweet": "Digging began in 2008. Tomorrow it is due to open. A water tunnel almost 12 km long will carry the Narmada river to farms in 1,012 villages in Madhya Pradesh. The Hitavada calls it India's longest tunnel moved by gravity alone, with no pumps. #Narmada #Infrastructure",
+      "take": "The Sleemanabad tunnel runs 20 to 40 metres underground and is meant to water about 1.85 lakh hectares in five districts. A trial release of water worked on December 16, NationPress reports. Watch how soon the water reaches the fields.",
+      "stat": {
+        "value": "11.95 km",
+        "label": "length of the Sleemanabad water tunnel in Madhya Pradesh, per The Hitavada"
+      },
+      "source_name": "The Hitavada",
+      "source_url": "https://www.thehitavada.com/Encyc/2026/12/21/narmada-water-to-reach-vindhya-region-via-indias-longest-gravity-flow-tunnel.html",
+      "photo_query": "Bargi Dam Narmada",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. The round concrete mouth of a very large water tunnel opening into a wide irrigation canal, clear water flowing out, green wheat fields on both sides, morning sun."
+    },
+    {
+      "id": "starship-flight-16-double-catch",
+      "category": "Science",
+      "region": "United States / Space",
+      "visual": "rocket",
+      "headline": "SpaceX catches Starship's booster, now aims to catch the ship too",
+      "tweet": "SpaceX caught a giant rocket booster in mid-air with its launch tower. Tonight it wants to catch the other half too. Starship is circling Earth and is due back around 1:15 am India time. Both parts have never been caught on one flight, Via Satellite reports. #Starship #SpaceX",
+      "take": "SpaceX caught the ship alone last month, but not the booster on that flight. Reusing both parts could make launches much cheaper. The ship will try only if its systems look healthy; otherwise it can come down at sea.",
+      "stat": {
+        "value": "24",
+        "label": "Starlink satellites carried on Starship's 16th flight, per Via Satellite"
+      },
+      "source_name": "Via Satellite",
+      "source_url": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/",
+      "photo_query": "Starbase launch tower Texas",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A very tall steel launch tower with two huge mechanical arms on a flat coast at sunset, a silver rocket booster held between the arms, thin white vapour around it."
+    },
+    {
+      "id": "webb-little-red-dots-star-clusters",
+      "category": "Science",
+      "region": "Space",
+      "visual": "satellite",
+      "headline": "Webb telescope's mystery red dots may be baby star clusters",
+      "tweet": "Tiny red dots in space have puzzled scientists since 2022. Now a team at the University of Texas says they may be baby star clusters, each with one giant star at its heart. The Webb telescope sees them as they were billions of years ago, ScienceDaily reports. #JWST #Space",
+      "take": "This is a new idea, not proof. Many scientists think the dots hold giant black holes instead. If the Texas team is right, the dots are the young form of the old star clusters we see around our own galaxy today.",
+      "stat": {
+        "value": "~150",
+        "label": "globular star clusters known in the Milky Way, per ScienceDaily"
+      },
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+      "photo_query": "globular cluster Omega Centauri",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Deep space filled with faint distant galaxies, a few small bright red points of light glowing among them, one tight ball of thousands of golden stars in the foreground."
+    }
+  ],
+  "threads": [
+    {
+      "id": "india-three-trade-deals-explainer",
+      "title": "India's three trade deals: what is done and what is not",
+      "category": "India",
+      "visual": "chart",
+      "tweets": [
+        "India announced three big trade deals in five days: with Canada, the US and the European Union. But they are not all at the same stage. Here is a simple guide to what is done and what is still to come.",
+        "The EU deal is the furthest along. It was signed in Brussels on December 16, after talks that began in 2007. India says 99.5% of its exports by value get better access. It still needs the European Parliament's consent before it can start.",
+        "Canada: talks ended on December 12, but signing is due only in 2027. Almost all Indian goods would enter Canada duty-free. India kept dairy, cereals, spices and cars out of its own offers, DD India reports.",
+        "The US deal is a first step, called an interim deal. Talks were \"substantially\" concluded on December 14. Both sides want $500 billion in trade by 2030. The exact tariff cuts, product by product, are not public yet, The Wire notes.",
+        "Minister Piyush Goyal says the three open markets worth over $60 trillion. That is the size of those economies, not trade with India, which is nearer $480 billion a year by The Wire's estimate. What to watch: the start date of each deal."
+      ],
+      "source_name": "The Wire",
+      "source_url": "https://m.thewire.in/article/politics/goyal-says-trade-deals-connect-india-to-60-trillion-economies"
+    },
+    {
+      "id": "un-chief-deadlock-explainer",
+      "title": "Why the UN has no new chief, and who fills the gap",
+      "category": "Americas",
+      "visual": "globe",
+      "tweets": [
+        "The UN's top job falls empty in ten days, and no one has been chosen to fill it for good. So a caretaker is stepping in. Here is how it got stuck.",
+        "Antonio Guterres finishes ten years as Secretary-General on December 31. To replace him, the 15-member Security Council must first agree on one name. Then all 193 member countries give the final approval.",
+        "The catch: the US, UK, China, France and Russia can each block a name. Since July, 11 attempts have failed. None of the last seven candidates was accepted by all five, Al Jazeera reports.",
+        "So on Monday the Council backed Catherine Pollard of Guyana, who has worked at the UN since 1989. She would serve from January 1 to February 28 and cannot be picked for the permanent job. The General Assembly still has to approve her.",
+        "Why it matters: the UN is short of money and wars are raging, yet a two-month chief can do little that is new. For India, which wants a permanent Council seat, it shows how much five countries decide. Next: the Assembly's vote."
+      ],
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+    }
+  ]
+}
