@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "id": "hasina-return-dec-25-27-india-stand",
+   "category": "India",
+   "region": "Bangladesh / India",
+   "visual": "talks",
+   "headline": "Hasina says she will return to Bangladesh this week; India says papers must come from Dhaka",
+   "tweet": "Sheikh Hasina says she will return to Bangladesh between December 25 and 27, despite a death sentence there. India says she needs travel papers from Dhaka, not Delhi, ANI reports. Today Dhaka briefed diplomats from 30+ countries, The Daily Star says. #Bangladesh #India",
+   "take": "Hasina has lived in India since August 2024. India calls Dhaka's request to send her back a legal matter and has asked all sides in Bangladesh to give up violence. Watch the next four days closely.",
+   "stat": {
+    "value": "30+",
+    "label": "countries whose diplomats Bangladesh's foreign ministry briefed on December 23, per The Daily Star"
+   },
+   "fact": "A Bangladeshi tribunal sentenced Hasina to death in her absence in November 2025, per ANI.",
+   "source_name": "ANI via The Tribune",
+   "source_url": "https://www.tribuneindia.com/news/world/position-remains-same-mea-reiterates-stand-on-hasinas-extradition-request-urges-bangladesh-to-shun-violence",
+   "photo_query": "Petrapole border checkpost",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A quiet land border crossing between two South Asian countries at early morning, a tall gate across a tree-lined road, parked cargo trucks, light mist, flags hanging still on poles."
+  },
+  {
+   "id": "iaf-inducts-htt-40-ankur-trainer",
+   "category": "India",
+   "region": "India / Defence",
+   "visual": "shield",
+   "headline": "IAF inducts 'Ankur', an Indian-built plane for training new pilots",
+   "tweet": "India's air force pilots will now learn to fly on an Indian-built plane. The IAF inducted three HTT-40 'Ankur' trainers made by HAL at Tambaram on Tuesday. 70 are on order for ₹6,828 crore. The engine is still imported, the Air Chief said, Deccan Herald reports. #IAF #MakeInIndia",
+   "take": "About 60% of the plane is made in India today and the Air Chief wants roughly 80%. It replaces the Swiss-made Pilatus PC-7 for a pilot's first stage of training.",
+   "stat": {
+    "value": "60%",
+    "label": "share of the HTT-40 trainer that is made in India, as stated by the Air Chief, per Deccan Herald"
+   },
+   "fact": "The HTT-40 is a two-seat propeller plane with a top speed of about 450 kmph, per Deccan Herald.",
+   "source_name": "Deccan Herald",
+   "source_url": "https://www.deccanherald.com/india/tamil-nadu/60-indigenous-today-aiming-for-80-air-chief-ashutosh-dixit-sets-target-for-hals-htt-40-ankur-4263925",
+   "photo_query": "HAL HTT-40",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A small two-seat propeller training aircraft parked on a sunny military airfield apron, canopy closed, hangars and a windsock in the background, clear blue sky."
+  },
+  {
+   "id": "russia-kyiv-missiles-before-christmas-truce",
+   "category": "Russia-Ukraine",
+   "region": "Ukraine / Kyiv",
+   "visual": "missile",
+   "headline": "Russia hits Kyiv with missiles hours before the Christmas truce",
+   "tweet": "Hours before a Christmas truce, Russia fired nearly 30 ballistic missiles at Kyiv, President Zelensky says. At least 10 people were killed across Ukraine and hundreds of thousands of homes lost power, Euronews reports. The pause is due to begin tonight. #Ukraine #Russia",
+   "take": "The US helped arrange three short truces: Christmas, New Year and Orthodox Christmas in January. Ukraine's military says it sees no sign yet that Russia is preparing to stop firing.",
+   "stat": {
+    "value": "10",
+    "label": "people killed in Russian strikes on Ukraine before the truce, at least, per Euronews on December 23"
+   },
+   "fact": "Six of the dead were in the city of Zaporizhzhia, Ukraine's emergency service said, per Euronews.",
+   "source_name": "Euronews",
+   "source_url": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
+   "photo_query": "Kyiv skyline winter",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A snowy city skyline at dawn with a wide river and bridges, a column of grey smoke rising in the distance, dark apartment blocks with no lights on, cold blue light."
+  },
+  {
+   "id": "pac-bro-china-border-roads-55-of-62",
+   "category": "India",
+   "region": "India / China border",
+   "visual": "bridge",
+   "headline": "55 of 62 China-border roads done; Parliament panel wants BRO made a government company",
+   "tweet": "55 of 62 key roads along the China border are finished, the Defence Ministry has told a Parliament panel. But the panel says early work ran years late. It wants the Border Roads Organisation turned into a government company, Business Standard reports. #India #China",
+   "take": "Good border roads let soldiers and supplies move fast in the mountains. The panel, the Public Accounts Committee, also wants a clear timeline for the roads still left.",
+   "stat": {
+    "value": "55 of 62",
+    "label": "China-border roads given to the BRO that are complete, per the Defence Ministry in a PAC report cited by Business Standard"
+   },
+   "fact": "Only 36% of the first target was met by March 2016, four years after the 2012 deadline, the panel noted, per Business Standard.",
+   "source_name": "Business Standard",
+   "source_url": "https://www.business-standard.com/external-affairs-defence-security/news/turn-bro-into-defence-psu-to-improve-efficiency-says-parliamentary-panel-126122201408_1.html",
+   "photo_query": "Border Roads Organisation Ladakh road",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A newly paved mountain road curving along a high, bare Himalayan valley, a steel bridge over an icy river, a yellow road roller parked at the side, snow peaks behind."
+  },
+  {
+   "id": "irgc-two-tankers-mines-musandam",
+   "category": "Middle East",
+   "region": "Iran / Strait of Hormuz",
+   "visual": "ship",
+   "headline": "Iran's Guards say two tankers hit mines near Hormuz; claim not confirmed",
+   "tweet": "Iran's Revolutionary Guards say two oil tankers hit sea mines and caught fire near Oman's Musandam coast on Wednesday. They say the ships used routes Iran does not allow. The claim is not independently confirmed, Türkiye Today reports. #Hormuz #Iran",
+   "take": "Separately, the UN says talks with Iran on a safe-passage plan, starting with fertiliser ships, went well but still need a political deal. India buys much of its oil, gas and fertiliser through this route.",
+   "stat": {
+    "value": "157",
+    "label": "attacks and incidents involving ships from February 28 to December 13, confirmed by the UN shipping agency IMO, per Gulf News"
+   },
+   "fact": "27 seafarers were killed in those incidents, the IMO says, per Gulf News.",
+   "source_name": "Türkiye Today",
+   "source_url": "https://turkiyetoday.com/region/2-oil-tankers-explode-after-hitting-mines-in-strait-of-hormuz-iran-says-3235119",
+   "photo_query": "Musandam Peninsula coast",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A long oil tanker far out on calm blue water beside steep bare rocky cliffs, a thin line of dark smoke on the horizon, hazy midday light."
+  },
+  {
+   "id": "trump-eisenkot-first-meeting-aid",
+   "category": "Middle East",
+   "region": "Israel / United States",
+   "visual": "talks",
+   "headline": "Trump meets Israel's new PM, talks of ending US military aid",
+   "tweet": "Israel's new PM Gadi Eisenkot met President Trump for the first time on Tuesday. Trump said he would discuss ending US military aid to Israel and selling it arms instead, AP reports. That aid is $3.8 billion a year, CBS News says. Iran and Gaza were also discussed. #Israel #Iran",
+   "take": "Eisenkot took office on December 10 and wants the aid to continue. How the two handle Iran matters to India, because the Iran war has already shaken Gulf shipping and oil prices.",
+   "stat": {
+    "value": "$3.8 billion",
+    "label": "yearly US military aid to Israel under a deal that ends in 2028, per CBS News"
+   },
+   "source_name": "AP via The Korea Times",
+   "source_url": "https://www.koreatimes.co.kr/world/20261223/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks",
+   "photo_query": "Mar-a-Lago",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A grand seaside estate with palm trees and a terracotta roof under bright sun, two empty chairs and a small table set on a terrace, two different flags on stands behind them."
+  },
+  {
+   "id": "china-vows-countermeasures-us-chip-bill",
+   "category": "Tech & Trade",
+   "region": "China / United States",
+   "visual": "chip",
+   "headline": "China warns it will hit back if US chip limits become law",
+   "tweet": "China says it will \"resolutely take countermeasures\" if the US goes ahead with tougher limits on AI chip sales. The bill has passed Congress and now waits for President Trump's signature. A US-China trade truce runs out on January 10, The Straits Times notes. #China #AI #Chips",
+   "take": "Chips are the brains of AI systems. A new US-China fight could disturb supplies and prices for everyone, including India's growing electronics and chip industry.",
+   "fact": "The US bill is called the Export Controls Modernization Act of 2026, per Xinhua.",
+   "source_name": "The Straits Times via The Star",
+   "source_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time",
+   "photo_query": "semiconductor wafer",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A close view of a shiny silicon wafer with rainbow reflections held by a robotic arm inside a clean yellow-lit chip factory, rows of machines blurred behind."
+  },
+  {
+   "id": "gaganyaan-g1-pushed-to-2027",
+   "category": "Science",
+   "region": "India / Space",
+   "visual": "rocket",
+   "headline": "Gaganyaan's first test flight slips from December to 2027",
+   "tweet": "India's first Gaganyaan test flight will not fly this December as planned. The government has told Parliament the crewless mission moves to 2027. Madhyamam and NewsBytes report April at the earliest. Over 8,000 tests are done. Astronauts are due to fly in 2028. #Gaganyaan #ISRO",
+   "take": "Reports differ a little: Madhyamam's text says the reply targets early 2027, while its headline and NewsBytes say April. The reason given is extra safety checks before humans fly. Three crewless flights come first.",
+   "stat": {
+    "value": "8,000+",
+    "label": "qualification tests completed for Gaganyaan, per the government's reply to Parliament as reported by Madhyamam"
+   },
+   "fact": "About ₹6,709 crore has been spent or committed out of an approved ₹20,193 crore, per Madhyamam.",
+   "source_name": "Madhyamam",
+   "source_url": "https://madhyamamonline.com/india/gaganyaans-first-uncrewed-mission-delayed-to-april-2027-1584790",
+   "photo_query": "LVM3 rocket Sriharikota",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A tall white rocket with two side boosters standing on a coastal launch pad at sunrise, service tower beside it, sea and palm trees in the distance, soft golden light."
+  },
+  {
+   "id": "india-18-high-speed-trains-280-kmph",
+   "category": "Infrastructure",
+   "region": "India / Railways",
+   "visual": "train",
+   "headline": "India is building 18 high-speed trains designed for 280 kmph",
+   "tweet": "India is building 18 high-speed trains, designed for 280 kmph, Railway Minister Ashwini Vaishnaw told the Lok Sabha on Wednesday. On the Mumbai-Ahmedabad bullet train line, all land is acquired and 4.8 km of the 21 km tunnel is dug, IANS reports. #BulletTrain #IndianRailways",
+   "take": "Making fast trains at home means fewer imports. The trains are being built by the Integral Coach Factory with BEML. Seven more high-speed lines were announced in this year's Budget.",
+   "stat": {
+    "value": "280 kmph",
+    "label": "design speed of 18 train sets being built in India, per the Railway Minister's Lok Sabha reply reported by IANS"
+   },
+   "fact": "On the 97 km Surat-Vapi stretch, civil work is complete and 80% of the track is laid, per IANS.",
+   "source_name": "IANS via Telangana Today",
+   "source_url": "https://telanganatoday.com/18-high-speed-trains-under-manufacture",
+   "photo_query": "Mumbai Ahmedabad high speed rail viaduct",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A long concrete high-speed rail viaduct crossing green farmland in western India, a sleek white train with a pointed nose on the track, overhead wires, bright clear morning."
+  },
+  {
+   "id": "china-mers-urumqi-three-cases-who",
+   "category": "Science",
+   "region": "China / Health",
+   "visual": "flask",
+   "headline": "China confirms three MERS cases, its first in over a decade; no spread found so far",
+   "tweet": "China has confirmed 3 cases of MERS, a virus that can cause severe lung illness, in Urumqi. One patient died. None had travelled or been near camels, the usual source. 367 contacts were traced and no further spread has been found so far, the WHO says. #MERS #WHO #China",
+   "take": "The puzzle is how they caught it, since no link between the three has been found. The WHO says it will update its risk rating as China's checks continue. No travel limits have been advised.",
+   "stat": {
+    "value": "367",
+    "label": "contacts of the three MERS patients identified in Urumqi, per the WHO on December 21"
+   },
+   "fact": "China's only earlier MERS case was a traveller in May 2015, the WHO says.",
+   "source_name": "WHO",
+   "source_url": "https://www.who.int/china/news/detail/21-12-2026-who-update-on-three-cases-of-middle-east-respiratory-syndrome-%28mers%29-reported-in-urumqi",
+   "photo_query": "Urumqi city",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A hospital laboratory bench with sealed sample tubes in a rack, a microscope and blue gloves laid beside them, soft daylight from a window, a city skyline with mountains outside."
+  }
+ ],
+ "threads": [
+  {
+   "id": "hasina-return-explainer",
+   "title": "Hasina says she is going home: what it means for India",
+   "category": "India",
+   "visual": "talks",
+   "tweets": [
+    "A former prime minister sentenced to death says she is going home this week. Sheikh Hasina, who has lived in India since August 2024, says she will return to Bangladesh between December 25 and 27. Here is what is going on, and why India is in the middle of it.",
+    "Hasina left Bangladesh on August 5, 2024. In November 2025 a tribunal there sentenced her to death in her absence for crimes against humanity. Her party, the Awami League, is barred from political activity. Dhaka wants India to send her back.",
+    "Tension is rising. The Dhaka Tribune reported at least 7 dead and about 50 hurt in clashes in Madaripur and Gopalganj last Saturday. The government says 19 people died in sabotage-linked incidents from November 1 to December 20, and blames Awami League leaders abroad.",
+    "India's line: Dhaka's request to hand her over is \"a legal matter\" and its position is unchanged. On her return, the foreign ministry says she needs a travel document from Bangladesh, not India. It has urged all sides to give up violence, ANI reports.",
+    "What to watch: December 25 to 27. A Dhaka official claimed she already tried to cross at Petrapole. Indian government sources told NDTV she has not moved. On Wednesday Dhaka briefed diplomats from 30+ countries, India included. Calm next door matters to India."
+   ],
+   "source_name": "ANI via The Tribune",
+   "source_url": "https://www.tribuneindia.com/news/world/position-remains-same-mea-reiterates-stand-on-hasinas-extradition-request-urges-bangladesh-to-shun-violence"
+  },
+  {
+   "id": "ukraine-christmas-truce-explainer",
+   "title": "Ukraine's Christmas truce: can it hold after today's strikes?",
+   "category": "Russia-Ukraine",
+   "visual": "missile",
+   "tweets": [
+    "The guns are meant to fall silent in Ukraine tonight for Christmas. But this morning Russia hit Kyiv with nearly 30 ballistic missiles, President Zelensky says. Can a truce that begins like this hold? A short guide.",
+    "The deal: after US mediation, Russia and Ukraine agreed to three short pauses in fighting. The first runs from 12:01 am on December 24 to 12:01 am on December 26, Moscow time, Kyiv Post reports. Two more are planned at New Year and Orthodox Christmas in early January.",
+    "The hours before it were deadly. Euronews reports at least 10 killed across Ukraine. In Kyiv, power, heating and water were disrupted and a five-storey apartment block collapsed, the mayor said. In Zaporizhzhia, six people died, the emergency service said.",
+    "Trust is thin. Ukraine's military says it sees no signs that Russia is getting ready to stop firing. Zelensky says Kyiv will respond in kind to any violation. He called the strikes proof of Russia's wish to destroy lives.",
+    "What to watch: whether the first 48 hours pass without big strikes. That is the test for the two later pauses. For India, a calmer war matters too, because the fighting has pushed up prices of oil, fertiliser and food around the world."
+   ],
+   "source_name": "Euronews",
+   "source_url": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say"
+  }
+ ]
+}
