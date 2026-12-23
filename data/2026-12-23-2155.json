@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "id": "hasina-return-dhaka-bluff-bgb-135-platoons",
+   "category": "India",
+   "region": "Bangladesh / India",
+   "visual": "talks",
+   "headline": "Dhaka calls Hasina's return plan a 'bluff' but sends border guards to 11 districts",
+   "tweet": "Bangladesh's government calls Sheikh Hasina's plan to return this week a \"bluff\". Yet it has sent 135 platoons of border guards to 11 districts. India has urged everyone to avoid violence. Hasina, 79, has lived in India since August 2024, The Tribune reports. #Bangladesh #India",
+   "take": "Hasina faces a death sentence at home and Dhaka has refused her a passport. Any unrest next door touches India's border, trade and security. Watch December 25 to 27.",
+   "stat": {
+    "value": "135",
+    "label": "platoons of Border Guard Bangladesh sent to 11 districts, per The Tribune"
+   },
+   "fact": "A Bangladeshi tribunal sentenced Hasina to death in absentia in November 2025. She denies the charges, AFP reports.",
+   "source_name": "The Tribune",
+   "source_url": "https://www.tribuneindia.com/news/india/ex-bangladesh-pm-sheikh-hasina-plans-dec-25-27-return-dhaka-terms-it-bluff-india-urges-calm/",
+   "photo_query": "Jatiya Sangsad Bhaban Dhaka",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A wide city avenue in Dhaka at dusk with green armoured vehicles parked along the roadside, rickshaws and buses passing, barricades stacked on the pavement, warm haze over the skyline."
+  },
+  {
+   "id": "rupee-three-week-low-93-brent-90",
+   "category": "India",
+   "region": "India / Gulf",
+   "visual": "chart",
+   "headline": "Rupee touches 93 a dollar as oil stays above $90",
+   "tweet": "The rupee touched 93 to a dollar on Wednesday, its weakest in three weeks. It closed at 92.845. Oil is the big worry: Brent crude is above $90 a barrel amid the Iran war, Reuters reports. Costly oil means a bigger import bill for India. #Rupee #Oil",
+   "take": "India buys most of its oil from abroad and pays in dollars, so costly oil pulls the rupee down. Reuters says state-run banks sold dollars near 93 to slow the fall.",
+   "stat": {
+    "value": "92.845",
+    "label": "rupees per US dollar at Wednesday's close, per Reuters"
+   },
+   "fact": "The RBI raised its key interest rate to 6% in December, Business Standard reports.",
+   "source_name": "Reuters via Business Recorder",
+   "source_url": "https://www.brecorder.com/news/40454991/indian-rupee-dips-as-year-end-flows-oil-worries-pinch",
+   "photo_query": "Reserve Bank of India Mumbai",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A close view of Indian rupee banknotes and coins on a wooden desk beside a small glass bottle of dark crude oil, a blurred trading screen with rising and falling lines glowing in the background."
+  },
+  {
+   "id": "india-immigration-rules-foreigners-oci-protest-ban",
+   "category": "India",
+   "region": "India",
+   "visual": "gavel",
+   "headline": "New rules bar foreigners and OCI cardholders from joining protests in India",
+   "tweet": "Foreigners and OCI cardholders can no longer join protests in India. The Home Ministry notified the rule on Monday and it applies at once. Breaking it counts as breaking visa terms. OCI is a lifelong visa card for people of Indian origin abroad, PTI reports. #India #OCI",
+   "take": "The government's position is that OCI status is not citizenship and does not carry the political rights of citizens. Millions of people of Indian origin hold these cards, so the change will be watched closely abroad.",
+   "stat": {
+    "value": "₹50,000",
+    "label": "fine per case for employing or housing an illegal migrant under the new order, per PTI"
+   },
+   "fact": "The change came through the Immigration and Foreigners (Second Amendment) Order, 2026, PTI reports.",
+   "source_name": "PTI via Deccan Herald",
+   "source_url": "https://www.deccanherald.com/india/sweeping-changes-in-immigration-rules-foreigners-oci-cardholders-barred-from-participating-in-protests-4262842",
+   "photo_query": "North Block New Delhi",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. An airport immigration counter in India with a row of empty glass booths, a stack of dark blue passports and a rubber stamp on the desk, polished floor reflecting overhead lights."
+  },
+  {
+   "id": "ukraine-truce-still-stands-17-killed-six-waves",
+   "category": "Russia-Ukraine",
+   "region": "Ukraine / Russia",
+   "visual": "missile",
+   "headline": "Kremlin says Christmas truce 'still stands' after strikes kill 17 in Ukraine",
+   "tweet": "17 people killed in Ukraine, AP reports. Zelensky says Russia sent 36 ballistic missiles, 40 other missiles and over 240 drones in six waves. Russia says it shot down 852 Ukrainian drones. Yet the Kremlin says the truce \"still stands\". It starts 2:31 am IST. #Ukraine #Russia",
+   "take": "This is the first of three 48-hour pauses, covering Christmas, New Year and Orthodox Christmas. Russia says it will answer any breach \"immediately, on a large scale\". Watch the first few hours.",
+   "stat": {
+    "value": "17",
+    "label": "people killed in Russian strikes across Ukraine before the truce, per officials cited by AP"
+   },
+   "fact": "The three pauses add up to 144 hours, according to Ukrainian negotiator Davyd Arakhamia, cited by Censor.net.",
+   "source_name": "AP via The Irish News",
+   "source_url": "https://www.irishnews.com/news/world/russian-strikes-kill-17-and-wound-dozens-in-ukraine-ahead-of-christmas-ceasefire-LSUPIFBPYJM7NNNAXKX7PEX3MI/",
+   "photo_query": "Podilskyi Bridge Kyiv",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large river bridge in a snowy European city at dawn, closed with barriers, smoke rising in the distance behind apartment blocks, a string of Christmas lights on a lamp post in the foreground."
+  },
+  {
+   "id": "qatar-lng-carrier-al-shamal-hit-iran-four-tankers",
+   "category": "Middle East",
+   "region": "Gulf / Hormuz",
+   "visual": "ship",
+   "headline": "Qatar gas carrier hit in the Gulf as Iran claims four tankers struck mines",
+   "tweet": "A giant Qatari gas carrier, Al Shamal, was hit by an \"unidentified object\" in the Gulf on Tuesday, its owner Nakilat says. No crew were hurt. Iran now says four oil tankers struck sea mines near Hormuz. That claim is not confirmed, Al Jazeera reports. #Hormuz #Qatar #LNG",
+   "take": "Gas for Indian kitchens and factories sails through these waters. President Trump said the US has \"no immediate plan\" for new action against Iran, Al Jazeera reports.",
+   "stat": {
+    "value": "217,000",
+    "label": "cubic metres of gas the Al Shamal can carry, per LNG Prime"
+   },
+   "fact": "India imports about 60% of its LPG, and about 90% of those imports pass through the Strait of Hormuz, the Petroleum Ministry says, per Business Standard.",
+   "source_name": "Nakilat",
+   "source_url": "https://www.nakilat.com/al-shamal-vessel-incident-in-the-arabian-gulf/",
+   "photo_query": "LNG carrier Q-Flex",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A huge liquefied gas carrier ship with a long flat deck sailing slowly on calm hazy Gulf waters, a tugboat alongside, pale morning sun and a distant rocky coastline."
+  },
+  {
+   "id": "china-fines-japan-firms-gallium-518m-yuan",
+   "category": "Asia",
+   "region": "China / Japan",
+   "visual": "chip",
+   "headline": "China fines two Japan-linked firms 518 million yuan over gallium exports",
+   "tweet": "518 million yuan, about $77 million. That is what China has fined two Japan-linked companies for exporting gallium without a licence. Gallium is a metal used in computer chips. One fine alone is 445 million yuan, the South China Morning Post reports. #China #Japan #Chips",
+   "take": "China controls the supply of several metals that chip and magnet makers need, and it is showing it will enforce its export rules. India, which is building its own chip plants, depends on the same supply chains.",
+   "stat": {
+    "value": "518 million yuan",
+    "label": "total fines on the two firms, about $77 million, per SCMP citing China's commerce ministry"
+   },
+   "source_name": "South China Morning Post",
+   "source_url": "https://www.scmp.com/economy/global-economy/article/3379150/china-imposes-hefty-fines-japanese-firms-illegal-critical-mineral-exports",
+   "photo_query": "Gallium metal",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Shiny silver chunks of gallium metal in a glass laboratory dish, next to a bare green circuit board and steel tweezers on a clean white bench."
+  },
+  {
+   "id": "trump-well-see-chip-export-bill",
+   "category": "Tech & Trade",
+   "region": "US / China",
+   "visual": "chip",
+   "headline": "Trump says 'we'll see' on signing the AI chip export bill",
+   "tweet": "Not one member of the US Congress voted against it. But President Trump will not say if he will sign the bill that tightens AI chip sales to China. \"We'll see, I'm looking at it now,\" he said. He told the WSJ it could push chip stocks down, ABC News reports. #AI #Nvidia #China",
+   "take": "China has already warned it will hit back if the bill becomes law. If Trump refuses to sign, Congress can still pass it with a two-thirds vote in both houses.",
+   "fact": "The bill is called the Export Controls Modernization Act. The Senate passed it on Sunday and the House on Monday, ABC News reports.",
+   "source_name": "ABC News",
+   "source_url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+   "photo_query": "United States Capitol",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A printed bill and a fountain pen lying unsigned on a dark wooden desk, a computer processor chip resting beside them, soft window light and blurred flags in the background."
+  },
+  {
+   "id": "vande-bharat-sleeper-112-occupancy-fare-219",
+   "category": "Infrastructure",
+   "region": "India",
+   "visual": "train",
+   "headline": "Vande Bharat sleeper trains are running at about 112% occupancy",
+   "tweet": "Vande Bharat sleeper trains are running at about 112% occupancy, Railway Minister Ashwini Vaishnaw told the Lok Sabha on Wednesday. Chair car trains are almost 100% full. A chair car seat costs about ₹2.19 per km, Deccan Herald reports. #VandeBharat #IndianRailways",
+   "take": "Occupancy can cross 100% because one berth is sold to different passengers on different parts of a route. The minister said fares are kept below what the service costs to run.",
+   "stat": {
+    "value": "112%",
+    "label": "occupancy of Vande Bharat Sleeper trains, per the Railway Minister's Lok Sabha reply"
+   },
+   "fact": "Indian Railways carries more than 760 crore passengers a year, the minister's written reply says.",
+   "source_name": "Deccan Herald",
+   "source_url": "https://www.deccanherald.com/india/lsq-rail-fare-3-4265128",
+   "photo_query": "Vande Bharat Express",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A sleek white and orange semi-high-speed train standing at a clean Indian railway platform at night, soft light glowing from the coach windows, wet platform reflecting the train."
+  },
+  {
+   "id": "india-space-2026-private-rocket-orbit-review",
+   "category": "Science",
+   "region": "India",
+   "visual": "rocket",
+   "headline": "2026 in Indian space: a private rocket reached orbit for the first time",
+   "tweet": "2026 was the year a private Indian rocket reached orbit. Skyroot's Vikram-1 did it on July 18, a first for a private company from Indian soil. India's space economy is now about $8.4 billion, with around 400 start-ups, Deccan Herald's year-end review says. #ISRO #Skyroot",
+   "take": "ISRO also added a navigation satellite, NVS-03, in October for NavIC, India's own GPS-like system. The next big test is Gaganyaan's first crewless flight, now due in 2027.",
+   "stat": {
+    "value": "$8.4 billion",
+    "label": "size of India's space economy as of January 2026, per Deccan Herald"
+   },
+   "fact": "ISRO moved 83 home-grown technologies to industry through 118 agreements, the Department of Space year-end review says, per Deccan Herald.",
+   "source_name": "Deccan Herald",
+   "source_url": "https://www.deccanherald.com/science/space/yearender-2026-isro-indian-space-private-sector-push-new-frontiers-4264936",
+   "photo_query": "Satish Dhawan Space Centre launch pad",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A slim white rocket lifting off from a coastal launch pad in southern India, bright flame and billowing smoke, palm trees and the sea in the foreground under a clear morning sky."
+  },
+  {
+   "id": "kenya-ebola-outbreak-over-42-days",
+   "category": "Science",
+   "region": "Kenya",
+   "visual": "flask",
+   "headline": "Kenya declares its Ebola outbreak over after 42 days with no new case",
+   "tweet": "Kenya has declared its Ebola outbreak over. It went 42 days without a new case, the gap the WHO asks for. The count: 9 cases, 2 deaths, 7 recoveries. All 135 contacts were traced and over 870,000 travellers were screened, Kenya's health ministry says. #Ebola #Kenya #WHO",
+   "take": "Fast tracing kept the virus to a single chain of infection, the ministry says. Kenya will keep extra watch for 90 more days. A good lesson in how quick action stops an outbreak.",
+   "stat": {
+    "value": "42 days",
+    "label": "without a new confirmed Ebola case before Kenya declared the outbreak over, per its Ministry of Health"
+   },
+   "fact": "The outbreak was caused by the Bundibugyo type of Ebola virus, Kenya's Ministry of Health says.",
+   "source_name": "Ministry of Health, Kenya",
+   "source_url": "https://health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak",
+   "photo_query": "Afya House Nairobi",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A clean hospital isolation ward with empty beds and folded protective suits on a shelf, sunlight coming through open windows, a gloved hand placing a sample tube into a rack in the foreground."
+  }
+ ],
+ "threads": [
+  {
+   "id": "hormuz-ships-hit-india-gas-rupee-explainer",
+   "title": "Ships keep getting hit near Hormuz: what it means for India",
+   "category": "Middle East",
+   "visual": "ship",
+   "tweets": [
+    "A giant Qatari gas carrier was hit in the Gulf on Tuesday. Iran says four oil tankers struck sea mines on Wednesday. The rupee touched 93 to a dollar. These three things are linked, and they reach Indian kitchens. Here is how.",
+    "The Strait of Hormuz is a narrow sea lane out of the Gulf. The Iran war is now on day 299, Gulf News notes. Qatar's shipping firm Nakilat says its gas carrier Al Shamal was hit by an \"unidentified object\". No crew were hurt. Damage is being checked.",
+    "Iran says four tankers hit mines and caught fire near Hormuz, and that it seized a US drone. Neither claim is confirmed, Al Jazeera reports. The US military says it stopped a ship trying to slip past its blockade of Iran, Gulf News reports.",
+    "Why India feels it: India imports about 60% of its LPG, and about 90% of that comes through Hormuz, the Petroleum Ministry says, per Business Standard. Brent crude is above $90 a barrel and the rupee closed at 92.845 on Wednesday, Reuters reports.",
+    "What to watch: the UN is in talks with Iran on a plan to run safe shipping through the strait, Gulf News reports. Trump says there is \"no immediate plan\" for new US action. If ships can sail safely again, oil cools and the rupee gets relief."
+   ],
+   "source_name": "Gulf News",
+   "source_url": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418"
+  },
+  {
+   "id": "oci-foreigners-protest-rules-explainer",
+   "title": "Can foreigners and OCI cardholders protest in India? The new rules",
+   "category": "India",
+   "visual": "gavel",
+   "tweets": [
+    "If you hold a foreign passport, you can no longer join a protest in India. That now includes people of Indian origin who hold OCI cards. The rule came in on Monday and applies at once. Here is what changed and who it affects.",
+    "First, what is OCI? It stands for Overseas Citizen of India. It is a lifelong visa card for people of Indian origin who are citizens of another country. It lets them live and work in India. It is not Indian citizenship and gives no vote.",
+    "The Home Ministry's new order bars foreigners and OCI cardholders from taking part in protests. Doing so now counts as breaking visa conditions, PTI reports. OCI holders are limited to what the Citizenship Act allows them.",
+    "The order does more. Employers and hosts must check the passport and visa, or OCI papers, of any foreign national. Hiring or housing an illegal migrant can bring a fine of ₹50,000 per case, PTI reports.",
+    "Why now? In October an OCI cardholder got a 'Leave India' notice after joining a protest in Mumbai. The Bombay High Court paused it after he apologised, Business Standard reports. What to watch: whether the new order is challenged in court."
+   ],
+   "source_name": "Business Standard",
+   "source_url": "https://www.business-standard.com/amp/immigration/new-immigration-rules-oci-cardholders-cannot-join-protests-in-india-126122200252_1.html"
+  }
+ ]
+}
