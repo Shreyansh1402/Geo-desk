@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "id": "reko-diq-india-rejects-barrick-halts",
+      "category": "India",
+      "region": "Pakistan / India",
+      "visual": "talks",
+      "headline": "India rejects Pakistan's charge over Reko Diq mine attack as Barrick halts work",
+      "tweet": "Pakistan says it has \"concrete evidence\" that India was behind the deadly attack on its giant Reko Diq mine. India's answer: \"We completely reject these allegations.\" Mine developer Barrick has now stopped work there, India TV and Al Jazeera report. #India #Pakistan",
+      "take": "A Baloch armed group, the BLF, has claimed the December 4 attack. Pakistan has not made its evidence public. Watch whether it takes the charge to world bodies, and how long the mine stays shut.",
+      "stat": {
+        "value": "8",
+        "label": "people killed in the Reko Diq attack, including two South Africans and an Australian, per Al Jazeera"
+      },
+      "fact": "Reko Diq is a copper and gold project in Balochistan. Barrick owns half and Pakistan's federal and provincial governments own the other half, per Al Jazeera.",
+      "source_name": "India TV News",
+      "source_url": "https://www.indiatvnews.com/news/india/india-hits-back-at-pakistan-over-reko-diq-allegations-stop-pointing-fingers-look-inward-instead-2026-12-22-1062565",
+      "photo_query": "Chagai District Balochistan",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A remote desert mining site in dry brown hills, idle yellow excavators and trucks parked in rows, dust haze, a long fence line and an empty gravel road leading to the horizon."
+    },
+    {
+      "id": "urea-price-doubles-fertiliser-subsidy-gulf",
+      "category": "India",
+      "region": "India / Gulf",
+      "visual": "chart",
+      "headline": "Urea price more than doubled this year; India adds ₹21,700 crore so farmers do not pay more",
+      "tweet": "Urea, India's most used fertiliser, jumped from $447 to $947 a tonne between February and May. About two-thirds of India's imported nitrogen fertiliser comes from the Gulf. The government is adding over ₹21,700 crore so farmers do not pay more, PTI reports. #India #Farmers",
+      "take": "Finance Minister Nirmala Sitharaman told Parliament the government took on the higher cost and did not raise urea or DAP prices for farmers. The Gulf war is the reason. The bill for taxpayers keeps growing.",
+      "stat": {
+        "value": "112%",
+        "label": "rise in the urea price from February to May 2026, $447 to $947 a tonne, per the Finance Minister via PTI"
+      },
+      "fact": "India held 202.5 lakh tonnes of fertiliser stock on December 21, about 27.5% more than a year earlier, the Finance Minister's office said, per PTI.",
+      "source_name": "PTI via Free Press Journal",
+      "source_url": "https://www.freepressjournal.in/business/govt-provides-additional-funds-for-fertiliser-sector-as-west-asia-conflict-lifts-global-prices-fm-nirmala-sitharaman-video",
+      "photo_query": "Urea fertilizer bags",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Stacked white fertiliser sacks in an open warehouse beside green wheat fields in north India, a tractor trolley half loaded, morning sun through dust."
+    },
+    {
+      "id": "kushner-ukraine-guarantee-europe-russia-deal",
+      "category": "Russia-Ukraine",
+      "region": "Ukraine / US / Europe",
+      "visual": "shield",
+      "headline": "US says no Ukraine security promise until Europe and Russia agree a new deal",
+      "tweet": "The US will not decide on a promise to protect Ukraine after the war until Europe and Russia agree a new security deal. Trump envoy Jared Kushner said this to Politico. European officials say that cannot happen while fighting goes on, Kyiv Post reports. #Ukraine #Russia",
+      "take": "Ukraine wants a firm promise of protection before it signs any peace deal. This puts the next move on Europe. The first of three 48-hour holiday truces is the near-term test.",
+      "fact": "European officials say the option most discussed with Washington is an \"Article 5-like\" guarantee, meaning an attack on Ukraine would be treated like an attack on its partners, per Kyiv Post.",
+      "source_name": "Kyiv Post",
+      "source_url": "https://www.kyivpost.com/post/93637",
+      "photo_query": "Maidan Nezalezhnosti Kyiv",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A wide European conference hall with a long empty negotiating table, rows of empty chairs and bare flagpoles, grey winter daylight from tall windows."
+    },
+    {
+      "id": "us-drills-guantanamo-cuba-tension",
+      "category": "Americas",
+      "region": "Cuba / US",
+      "visual": "ship",
+      "headline": "US holds military drills near Guantanamo as tension with Cuba grows",
+      "tweet": "US forces are holding sea and beach-landing drills in the Caribbean, including near Guantanamo Bay in Cuba, the US military told Reuters. Cuba says it has updated its defence plans. Hundreds of US troops are in the area, CBS News reports. #Cuba #US",
+      "take": "The US cut Cuba's fuel supply this year and tightened sanctions. The White House has not said military action is coming. Cuba's president warned that any attacker would face \"hell on Earth\", CBS reports.",
+      "fact": "The US has run a naval base at Guantanamo Bay, on Cuba's south-east coast, since 1903.",
+      "source_name": "Reuters via Yahoo News",
+      "source_url": "https://www.yahoo.com/news/articles/us-military-holds-drills-near-054154584.html",
+      "photo_query": "Guantanamo Bay",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Grey naval ships and small landing craft off a dry, hilly Caribbean coastline, turquoise water, a watchtower on the shore, bright midday sun."
+    },
+    {
+      "id": "japan-defence-budget-10-trillion-yen",
+      "category": "Asia",
+      "region": "Japan",
+      "visual": "shield",
+      "headline": "Japan's defence budget set to cross 10 trillion yen for the first time",
+      "tweet": "Japan's defence budget is set to cross 10 trillion yen, about $63 billion, for the first time. It would be a record for the 15th year in a row, the Mainichi newspaper reports from a draft plan. Money is set aside for missiles fired from submarines. #Japan #Defence",
+      "take": "Japan approved a five-year defence plan of 66.3 trillion yen on December 18, up from 43 trillion. China and North Korea are the main worries. For India, Japan is a Quad partner in the Indo-Pacific.",
+      "stat": {
+        "value": "¥10 trillion",
+        "label": "Japan's expected defence budget for fiscal 2027, about $63 billion, per the Mainichi Shimbun"
+      },
+      "source_name": "Mainichi Shimbun via The Standard",
+      "source_url": "https://www.thestandard.com.hk/world/article/352102/Japan-defense-budget-to-hit-record-high-for-15th-consecutive-year-report",
+      "photo_query": "Yokosuka Naval Base",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A grey destroyer and a dark submarine moored at a naval pier in a Japanese harbour, cranes behind, low hills and calm water under an overcast sky."
+    },
+    {
+      "id": "israel-three-month-deadline-hamas-disarm",
+      "category": "Middle East",
+      "region": "Gaza / Israel",
+      "visual": "helmet",
+      "headline": "Israel gives Hamas three months to give up its weapons",
+      "tweet": "Israel's new government has set a clock for Gaza: Hamas must give up its weapons within three months, or Israel will act \"by all means\", the defence minister's office says. Gaza's health ministry counts 1,808 killed since the ceasefire began, the BBC reports. #Gaza #Israel",
+      "take": "The Board of Peace, the body overseeing the Gaza truce, calls disarmament by talks a real, time-bound chance. Watch whether strikes slow or grow as the deadline nears.",
+      "stat": {
+        "value": "3 months",
+        "label": "deadline for Hamas to disarm, set by Israel's defence minister's office, per the BBC"
+      },
+      "source_name": "BBC via Yahoo News",
+      "source_url": "https://www.yahoo.com/news/world/articles/israeli-strikes-gaza-kill-seven-200013643.html",
+      "photo_query": "Gaza City skyline",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Rows of pale tents among damaged concrete buildings in a coastal Middle Eastern city, laundry lines, dusty street, hazy afternoon sun, sea on the horizon."
+    },
+    {
+      "id": "ethiopia-egypt-nile-22-billion-claim",
+      "category": "Africa",
+      "region": "Ethiopia / Egypt",
+      "visual": "water",
+      "headline": "Ethiopia demands $22.5 billion from Egypt over blocked Nile projects",
+      "tweet": "$22.5 billion. That is what Ethiopia now demands from Egypt. Its water minister says Egypt pushed lenders to block more than 23 Ethiopian water projects. He gave no breakdown of the sum. Egypt has not yet replied, Addis Standard reports. #Ethiopia #Egypt #Nile",
+      "take": "The two countries have argued for years over Ethiopia's giant dam on the Nile. Egypt depends on the river for almost all its water. A money claim this large makes a deal harder.",
+      "stat": {
+        "value": "$22.5 billion",
+        "label": "compensation Ethiopia's water minister demanded from Egypt on December 22, per Addis Standard"
+      },
+      "fact": "Ethiopia says more than 86% of the Nile's yearly flow starts in its highlands, per Addis Standard.",
+      "source_name": "Addis Standard via allAfrica",
+      "source_url": "https://allafrica.com/stories/202612230026.html",
+      "photo_query": "Grand Ethiopian Renaissance Dam",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A huge concrete dam across a wide brown river in green highlands, water pouring through spillways, mist rising, rugged hills under a clear sky."
+    },
+    {
+      "id": "india-second-largest-cargo-railway-dfc",
+      "category": "Infrastructure",
+      "region": "India",
+      "visual": "train",
+      "headline": "India is now the world's second-largest cargo railway, minister tells Lok Sabha",
+      "tweet": "India's railways carried about 1,670 million tonnes of cargo last year, making it the world's second-largest freight railway, Minister Ashwini Vaishnaw told the Lok Sabha. Both freight-only corridors, about 2,843 km, are now complete, ANI reports. #IndianRailways",
+      "take": "Freight-only lines let goods trains run faster and free up old tracks for passenger trains. The minister expects more than 1,700 million tonnes this year. Cheaper cargo helps factories and exports.",
+      "stat": {
+        "value": "1,670 million tonnes",
+        "label": "cargo carried by Indian Railways last year, per the Railway Minister in the Lok Sabha via ANI"
+      },
+      "fact": "About 9,200 freight trains run in India every day, the Railway Minister said, per ANI.",
+      "source_name": "ANI via IndiaPost",
+      "source_url": "https://indiapost.com/indias-railway-network-expands-by-over-36000-km-in-decade-minister-ashwini-vaishnaw/",
+      "photo_query": "Dedicated Freight Corridor India",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A long double-stack container train on a straight electrified track across flat Indian farmland, overhead wires, golden evening light, dust in the air."
+    },
+    {
+      "id": "starship-double-catch-done",
+      "category": "Science",
+      "region": "US / Space",
+      "visual": "rocket",
+      "headline": "SpaceX catches both halves of Starship, a first for any orbital rocket",
+      "tweet": "It worked. SpaceX has caught both halves of its giant Starship rocket with the arms of its launch tower in Texas. The upper ship came back from orbit and was caught on Tuesday. SpaceX calls it the first full recovery of an orbital rocket, ABC News reports. #Starship #SpaceX",
+      "take": "Most rockets are thrown away after one flight. If both parts can fly again quickly, the cost of reaching space could drop sharply. Watch how soon SpaceX reuses this ship.",
+      "stat": {
+        "value": "16th",
+        "label": "Starship test flight, the first on which both the booster and the ship were caught, per ABC News"
+      },
+      "source_name": "ABC News",
+      "source_url": "https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890",
+      "photo_query": "SpaceX Starbase launch tower",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A tall steel launch tower with two giant mechanical arms holding a stainless-steel rocket stage above a flat coastal plain, steam drifting, blue sky and sea behind."
+    },
+    {
+      "id": "wmo-exceptional-el-nino-peak-january",
+      "category": "Science",
+      "region": "Global / India",
+      "visual": "globe",
+      "headline": "UN weather agency: 'exceptional' El Niño to peak in January, 2027 may be hotter still",
+      "tweet": "The UN weather agency calls this El Niño \"exceptional\". It should peak in January, with a key part of the Pacific about 3.7°C warmer than normal. The WMO says 2027 may be even hotter than 2026 and expects above-normal heat across the Indian subcontinent. #ElNino #Climate",
+      "take": "El Niño is a warming of the Pacific that shifts weather worldwide. Former IMD chief KJ Ramesh told Down To Earth that south India could feel summer-like heat by late February. That is his view, not the WMO's.",
+      "stat": {
+        "value": "3.7°C",
+        "label": "forecast January warming above average in the central Pacific's Niño 3.4 zone, per the WMO"
+      },
+      "fact": "November 2026 was the hottest November on record worldwide, the WMO says.",
+      "source_name": "World Meteorological Organization",
+      "source_url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027",
+      "photo_query": "Pacific Ocean from space",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A view from high above the Pacific Ocean at sunrise, swirling white cloud bands over deep blue water, the curve of the Earth and a thin glowing atmosphere."
+    }
+  ],
+  "threads": [
+    {
+      "id": "starship-double-catch-explainer",
+      "title": "SpaceX caught a whole rocket: why it matters",
+      "category": "Science",
+      "visual": "rocket",
+      "tweets": [
+        "A rocket taller than a 30-storey building flew to space and both of its halves came home to be caught by the launch tower. SpaceX did this with Starship this week. No orbital rocket has been fully recovered like this before. Here is why it matters.",
+        "Starship has two parts. The booster lifts it off the ground. The ship on top goes on to orbit. On this 16th test flight, the tower's giant arms, nicknamed chopsticks, caught the booster soon after launch, Teslarati reports.",
+        "The ship then circled the Earth at about 275 km up and released 24 Starlink internet satellites, Teslarati reports. On Tuesday it flew back to Starbase in Texas and was caught by the same tower it had left from.",
+        "Why care? Most rockets are used once and thrown away. Some reuse only the lower part. SpaceX says this is the first full recovery of an orbital launch system, ABC News reports. Reusing everything is the key to much cheaper trips to space.",
+        "What to watch: catching a rocket is one step. Flying the same booster and ship again, quickly and safely, is the real test. If that works, launching satellites, and one day crews to the Moon, could cost far less. Every space agency will be watching."
+      ],
+      "source_name": "ABC News",
+      "source_url": "https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890"
+    },
+    {
+      "id": "reko-diq-india-pakistan-row-explainer",
+      "title": "The Reko Diq mine attack and why Pakistan is blaming India",
+      "category": "India",
+      "visual": "talks",
+      "tweets": [
+        "An attack on a mine in Pakistan has become a new India-Pakistan row. Pakistan says India was behind it. India calls that baseless. The company building the mine has stopped work. Here is what each side says, and what is actually known.",
+        "Reko Diq is a huge copper and gold project in Balochistan. Canada's Barrick owns half and Pakistan's governments own the rest. Armed men attacked it on the night of December 4. Eight people died, including two South Africans and an Australian, Al Jazeera reports.",
+        "A Baloch armed group, the BLF, said it carried out the attack. On December 21, Pakistan's army spokesman and foreign secretary said they had \"concrete evidence\" that India directed it through handlers in Afghanistan. They have not made that evidence public.",
+        "India's foreign ministry called the charge \"baseless\". Spokesperson Randhir Jaiswal said: \"We completely reject these allegations\", and told Pakistan to look inward. The Taliban's spokesman said: if Pakistan has evidence, it should present it, Al Jazeera reports.",
+        "What to watch: Barrick has declared force majeure, a legal step that pauses its duties after events beyond its control. It has not said for how long. Mining had not even begun. Also watch whether Pakistan takes its claim to world bodies, and how India answers."
+      ],
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack"
+    }
+  ]
+}
