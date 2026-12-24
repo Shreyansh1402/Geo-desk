@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "id": "hasina-saturday-night-land-border-jashore",
+   "category": "India",
+   "region": "Bangladesh / India",
+   "visual": "talks",
+   "headline": "Hasina aide: she will cross a land border into Bangladesh on Saturday night",
+   "tweet": "Sheikh Hasina now has a day and a route. An aide told AP she plans to enter Bangladesh by a land border on Saturday night, December 26. Supporters are told to gather at the Jashore border with West Bengal. Dhaka says she will be arrested if she comes. #Bangladesh #India",
+   "take": "The crossing point named by her aide touches West Bengal, so India's border is directly involved. AP reports at least 26 deaths in violence since she announced her return in November.",
+   "stat": {
+    "value": "26",
+    "label": "people killed in violence in Bangladesh since Hasina's November announcement, per AP"
+   },
+   "fact": "Hasina, 79, has lived in India since August 2024. A Bangladeshi tribunal sentenced her to death in absentia.",
+   "source_name": "AP via Business Standard",
+   "source_url": "https://www.business-standard.com/amp/world-news/bangladesh-s-ousted-leader-sheikh-hasina-plans-to-return-home-by-dec-26-126122400170_1.html",
+   "photo_query": "Benapole Petrapole border",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A land border checkpoint between two countries at dusk, a wide gate across a highway, parked cargo trucks in a long line, floodlights coming on, flat green fields and winter mist on both sides."
+  },
+  {
+   "id": "crude-import-bill-126bn-up-54-april-nov",
+   "category": "India",
+   "region": "India",
+   "visual": "chart",
+   "headline": "India's oil import bill jumps 54% to $126 billion, for almost the same oil",
+   "tweet": "India bought almost the same amount of crude oil, but paid 54% more. The import bill for April to November hit $126.4 billion, up from $82.3 billion a year ago. Volumes rose only 1.6%. The numbers are from the oil ministry's data cell, ThePrint reports. #India #CrudeOil",
+   "take": "India imports about 88% of its crude, so war-time prices go straight into the import bill and weigh on the rupee. Watch whether prices keep cooling: the Indian basket fell from about $120 a barrel in October to $93 in November.",
+   "stat": {
+    "value": "$126.4 bn",
+    "label": "India's crude oil import bill for April to November, per PPAC data reported by ThePrint"
+   },
+   "fact": "India's crude import dependence was 88.1% in April to November, per PPAC.",
+   "source_name": "ThePrint",
+   "source_url": "https://theprint.in/economy/indias-crude-oil-import-bill-jumped-54-to-126-bn-in-april-nov-despite-marginal-rise-in-volumes/3133716/",
+   "photo_query": "Jamnagar Refinery",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large oil tanker moored at an Indian coastal refinery jetty in morning light, long pipelines running to rows of white storage tanks, calm sea, light haze."
+  },
+  {
+   "id": "palk-strait-bridge-panel-backs-30km",
+   "category": "India",
+   "region": "India / Sri Lanka",
+   "visual": "bridge",
+   "headline": "Parliament panel backs a 30-km road bridge from India to Sri Lanka",
+   "tweet": "A road from India to Sri Lanka? A Parliament panel has backed a 30-km bridge across the Palk Strait, from Dhanushkodi in Tamil Nadu to Talaimannar. Sri Lanka has agreed to an early study but has not yet given its formal view, Business Today reports. #India #SriLanka",
+   "take": "This is still at the study stage, not a cleared project. The panel on external affairs wants India to keep talking to Colombo, where some worry about security and depending too much on India.",
+   "stat": {
+    "value": "30 km",
+    "label": "length of the proposed Palk Strait road bridge, per the Parliament panel report cited by Business Today"
+   },
+   "fact": "Sri Lanka first proposed a road and rail bridge between Rameswaram and Talaimannar in 2002.",
+   "source_name": "Business Today",
+   "source_url": "https://www.businesstoday.in/india/story/will-a-road-from-india-to-sri-lanka-become-a-reality-shashi-tharoor-led-panel-backs-30-km-bridge-575330-2026-12-23",
+   "photo_query": "Dhanushkodi",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. The narrow sand spit at the southern tip of an Indian island stretching into a turquoise sea, a straight coastal road ending at the water, fishing boats on the shore, clear morning sky."
+  },
+  {
+   "id": "pakistan-strikes-paktika-12-vs-19",
+   "category": "Asia",
+   "region": "Pakistan / Afghanistan",
+   "visual": "missile",
+   "headline": "Pakistan bombs eastern Afghanistan: Kabul says 12 civilians died, Islamabad says 19 militants",
+   "tweet": "Two very different counts from one air raid. Afghanistan's Taliban government says Pakistani strikes on homes in Paktika killed 12 people, mostly women and children. Pakistan says it killed 19 militants. Neither claim could be checked, Euronews reports. #Pakistan #Afghanistan",
+   "take": "The strikes follow the Reko Diq mine attack, which Pakistan blames on groups based in Afghanistan and on India. India has rejected that charge. More cross-border strikes would keep India's neighbourhood on edge.",
+   "stat": {
+    "value": "1,100+",
+    "label": "civilians killed or wounded in Pakistan-Afghanistan cross-border fighting in 2026, per the UN mission in September"
+   },
+   "source_name": "Euronews",
+   "source_url": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit",
+   "photo_query": "Paktika Province",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A dry mountain valley in eastern Afghanistan at dawn, mud-brick houses on a slope with one collapsed wall and dust in the air, bare trees, rugged brown ridges behind."
+  },
+  {
+   "id": "ukraine-first-truce-in-effect-ends-saturday",
+   "category": "Russia-Ukraine",
+   "region": "Ukraine / Russia",
+   "visual": "shield",
+   "headline": "First of three holiday truces begins in Ukraine; it runs out early Saturday",
+   "tweet": "The guns were meant to stop at 12:01 am Moscow time today. The first of three short holiday truces in Ukraine lasts exactly 48 hours, until early Saturday, dpa reports. Both sides say they will hit back if it is broken. Kyiv wanted one long truce; Moscow said no. #Ukraine #Russia",
+   "take": "It was not clear at the start whether firing stopped everywhere on the front. The test is what happens when the 48 hours end, with gaps before the New Year and Orthodox Christmas pauses.",
+   "stat": {
+    "value": "48 hours",
+    "label": "length of the first holiday truce, per Russia's defence ministry as reported by dpa"
+   },
+   "fact": "Russian strikes killed at least 19 people in Ukraine in the hours before the truce, Reuters reported.",
+   "source_name": "dpa via The Spokesman-Review",
+   "source_url": "https://www.spokesman.com/stories/2026/dec/23/first-of-three-ceasefires-begins-in-ukraine-war/",
+   "photo_query": "Saint Sophia Cathedral Kyiv",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A quiet snow-covered square in Kyiv at night with a tall decorated Christmas tree, golden church domes behind, empty streets, soft street lamps and falling snow."
+  },
+  {
+   "id": "china-second-enforcement-east-of-taiwan",
+   "category": "Asia",
+   "region": "China / Taiwan / Japan",
+   "visual": "ship",
+   "headline": "China starts a second 'law enforcement' operation in waters east of Taiwan",
+   "tweet": "China has launched a second \"law enforcement\" operation with rescue drills in the sea east of Taiwan. State TV calls it a \"necessary response\" to Japan and the Philippines announcing talks on a sea boundary there, Reuters reports. #China #Taiwan #Japan",
+   "take": "The waters east of Taiwan face the open Pacific and matter to Japan and the Philippines too. For India, any trouble on these sea lanes touches trade with East Asia and the chip supply chain.",
+   "source_name": "Reuters via The Korea Times",
+   "source_url": "https://www.koreatimes.co.kr/world/20261224/china-launches-maritime-enforcement-east-of-taiwan",
+   "photo_query": "Hualien coast Taiwan",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large white patrol ship sailing on deep blue open ocean under a grey sky, steep green coastal mountains faint on the horizon, white wake behind the hull."
+  },
+  {
+   "id": "brazil-warns-us-force-cuba",
+   "category": "Americas",
+   "region": "Brazil / Cuba / United States",
+   "visual": "globe",
+   "headline": "Brazil warns the US against using force on Cuba",
+   "tweet": "Latin America's biggest country has spoken up on Cuba. Brazil's foreign ministry says US military drills near the island and the fuel blockade threaten peace in the region, and that any attack would deepen a humanitarian tragedy, IANS reports. #Cuba #Brazil",
+   "take": "The US military confirmed sea and beach-landing drills in the Caribbean this week. The UN chief has asked all sides to settle differences peacefully. Watch whether other big countries in the region join Brazil.",
+   "source_name": "IANS",
+   "source_url": "https://www.socialnews.xyz/2026/12/23/brazil-condemns-us-remarks-on-use-of-force-against-cuba/",
+   "photo_query": "Itamaraty Palace",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A modernist government palace with tall concrete arches reflected in a still water pool in Brasilia, late afternoon sun, wide empty plaza, a row of flagpoles with flags hanging still."
+  },
+  {
+   "id": "six-new-700mw-reactors-three-sites",
+   "category": "Infrastructure",
+   "region": "India",
+   "visual": "atom",
+   "headline": "India plans six new 700 MW nuclear reactors at Rawatbhata, Kakrapar and Narora",
+   "tweet": "India plans six new 700 MW nuclear reactors of Indian design at three existing sites: Rawatbhata in Rajasthan, Kakrapar in Gujarat and Narora in UP. Early site work has begun, the government told the Lok Sabha, Deccan Herald reports. #NuclearEnergy #India",
+   "take": "Building at existing sites saves time on land and approvals. India has 8.78 GW of nuclear power now and wants 100 GW by 2047, so it needs many more reactors like these.",
+   "stat": {
+    "value": "8.78 GW",
+    "label": "India's installed nuclear power capacity today, per Deccan Herald"
+   },
+   "fact": "India has three 700 MW reactors running: two at Kakrapar and one at Rawatbhata, per Deccan Herald.",
+   "source_name": "Deccan Herald",
+   "source_url": "https://www.deccanherald.com/india/centre-plans-six-new-700-mw-nuclear-power-stations-at-existing-sites-in-rajasthan-gujarat-and-uttar-pradesh-4265515",
+   "photo_query": "Kakrapar Atomic Power Station",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A nuclear power station with two large grey domed reactor buildings beside a wide canal in flat Indian farmland, power lines running into the distance, soft morning light."
+  },
+  {
+   "id": "rooftop-solar-75-lakh-homes-surya-ghar",
+   "category": "Infrastructure",
+   "region": "India",
+   "visual": "chart",
+   "headline": "75 lakh Indian homes now have rooftop solar, minister tells Lok Sabha",
+   "tweet": "75 lakh Indian homes have put solar panels on their roofs in about two and a half years. The first 1 lakh took 118 days. Now 1 lakh are added every five days, the renewable energy minister told the Lok Sabha, Deccan Herald reports. Target: 1 crore by March. #SolarEnergy #India",
+   "take": "Rooftop solar cuts household power bills and eases the load on the grid. Watch whether the scheme can add the last 25 lakh homes by March.",
+   "stat": {
+    "value": "75 lakh",
+    "label": "households with rooftop solar under PM Surya Ghar, per the minister's reply reported by Deccan Herald"
+   },
+   "fact": "The PM Surya Ghar scheme was cleared in February 2024 with an outlay of ₹75,021 crore.",
+   "source_name": "Deccan Herald",
+   "source_url": "https://www.deccanherald.com/india/over-75-lakh-households-get-rooftop-solar-under-pm-surya-ghar-scheme-pralhad-joshi-in-lok-sabha-4265654",
+   "photo_query": "rooftop solar panels India",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Rows of blue solar panels on the flat rooftops of a dense Indian neighbourhood, water tanks and clotheslines beside them, bright midday sun, hazy city skyline behind."
+  },
+  {
+   "id": "loxsat-liquid-oxygen-orbit-test",
+   "category": "Science",
+   "region": "United States / New Zealand",
+   "visual": "rocket",
+   "headline": "NASA-backed satellite launches to test storing rocket fuel in space",
+   "tweet": "Can super-cold rocket fuel be stored in space for months? LOXSAT, a small satellite, launched from New Zealand on Wednesday to find out. For nine months it will store liquid oxygen and move it between tanks, NASA says. A step toward fuel stations in space. #Space #NASA",
+   "take": "Refuelling in orbit is needed for long trips to the Moon and Mars. Space agencies planning deep-space missions, including India's, will watch the results.",
+   "stat": {
+    "value": "9 months",
+    "label": "planned length of the LOXSAT mission in low Earth orbit, per NASA"
+   },
+   "fact": "LOXSAT was built by Eta Space and flew on a Rocket Lab Electron rocket from the Mahia Peninsula, per NASA.",
+   "source_name": "NASA",
+   "source_url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/",
+   "photo_query": "Rocket Lab Launch Complex 1",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A slim black rocket lifting off at night from a small launch pad on a grassy coastal headland, bright flame lighting up steam clouds, dark ocean and stars behind."
+  }
+ ],
+ "threads": [
+  {
+   "id": "hasina-saturday-border-crossing-explainer",
+   "title": "Hasina's Saturday plan: what could happen at the border",
+   "category": "India",
+   "visual": "talks",
+   "tweets": [
+    "A former prime minister with a death sentence at home says she will walk back in through a land border on Saturday night. She has no passport. The government says it will arrest her. And the border in question is India's. Here is where things stand.",
+    "The plan: an aide, Abu Obaidha Arin, told AP that Sheikh Hasina will return \"by the 26th night\" of December through a land border. He asked supporters to gather on the Jashore side, facing West Bengal, and says he expects millions.",
+    "The papers: Hasina has no passport or travel papers from the present government. Her spokesman argues a country must let in a citizen who reaches its border and can prove who she is. \"Every citizen has the right to return,\" he told AP.",
+    "Dhaka's answer: PM Tarique Rahman's government still wants India to hand her over under an extradition treaty. It says that if she comes on her own, she will be arrested. At least 26 people have died in violence since her November announcement, AP reports.",
+    "What to watch: AP's report carries no comment from India on the Saturday plan. Watch whether she really reaches the border, how big the crowds get near Jashore, and whether there is trouble on a frontier that India shares."
+   ],
+   "source_name": "AP via Business Standard",
+   "source_url": "https://www.business-standard.com/amp/world-news/bangladesh-s-ousted-leader-sheikh-hasina-plans-to-return-home-by-dec-26-126122400170_1.html"
+  },
+  {
+   "id": "india-nuclear-100gw-plan-explainer",
+   "title": "How India plans to grow nuclear power 11 times by 2047",
+   "category": "Infrastructure",
+   "visual": "atom",
+   "tweets": [
+    "India makes 8.78 GW of nuclear power today. The target is 100 GW by 2047, about 11 times as much. This week the government told Parliament two things that show how it hopes to get there. Here is the plan in simple steps.",
+    "Step one: build more of what already works. Six new 700 MW reactors of Indian design are planned at Rawatbhata, Kakrapar and Narora. Early site studies have begun at the first two, Deccan Herald reports. Three such reactors are already running.",
+    "Step two: the numbers. Capacity should reach about 22 GW by 2031-32. The state-run NPCIL aims for about 54 GW by 2047. The other 46 GW is expected from other government firms, states and private companies, Deccan Herald reports.",
+    "Step three: let private firms in. The rules under the SHANTI Act, the 2025 law that opens nuclear power to private companies, have been cleared and now await formal notification, the minister told the Lok Sabha, ANI reports. Private firms can join only after that.",
+    "What to watch: when the rules are notified, which private firms come forward, and the earthquake safety study at Narora, which sits in a high-risk zone. Nuclear plants give steady power day and night without burning coal. That is the prize."
+   ],
+   "source_name": "Deccan Herald",
+   "source_url": "https://www.deccanherald.com/india/centre-plans-six-new-700-mw-nuclear-power-stations-at-existing-sites-in-rajasthan-gujarat-and-uttar-pradesh-4265515"
+  }
+ ]
+}
