@@ -1,0 +1,191 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "id": "us-strikes-cuba-havana-port-dec28",
+   "category": "Americas",
+   "region": "Cuba / United States",
+   "visual": "missile",
+   "headline": "US bombs military sites in Havana; Trump warns of a 'much more powerful' attack",
+   "tweet": "The US has bombed Cuba. President Trump says US forces hit a military site and a naval shipyard in the Port of Havana before dawn on Monday, to destroy attack drones. He warns of a \"much more powerful\" strike if Cuba hits back, Reuters reports. #Cuba #Trump",
+   "take": "The targets are disputed: CBS, citing sources, says four warehouse units were hit, and Reuters could not verify that. No casualty figures were reported in the first hours. Cuba lies about 150 km from Florida.",
+   "fact": "The US cut off Cuba's fuel supplies under an executive order on January 29, 2026, and the island's power grid collapsed in July, ABC News reports.",
+   "source_name": "Reuters via Cyprus Mail",
+   "source_url": "https://cyprus-mail.com/2026/12/28/trump-announces-strikes-on-cuba-and-warns-of-further-military-action",
+   "photo_query": "Port of Havana",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A wide harbour of an old Caribbean city at first light, a stone fortress and lighthouse at the harbour mouth, cranes and a shipyard on the far bank, a thin column of grey smoke rising in the distance, calm water."
+  },
+  {
+   "id": "hasina-turned-back-benapole-gate-locked",
+   "category": "India",
+   "region": "Bangladesh / India",
+   "visual": "talks",
+   "headline": "Hasina turned back at the Bangladesh border, says she will try again",
+   "tweet": "Sheikh Hasina reached the border today and was turned back. Bangladesh's border guards blocked her at Benapole, across from Petrapole in West Bengal. \"Bangladesh authorities have locked the gates,\" she said, and vowed to try again, PTI reports. #Bangladesh #India",
+   "take": "New since last week: the return attempt has now happened and failed. PTI reports at least two deaths in fresh clashes in Bangladesh on Monday, and India's foreign ministry asked Indians there to limit their movement.",
+   "fact": "It was her first public appearance in 28 months, PTI reports. She has lived in India since August 2024.",
+   "source_name": "PTI via Deccan Herald",
+   "source_url": "https://www.deccanherald.com/world/asia/sheikh-hasina-denied-entry-into-bangladesh-vows-to-try-again-and-again-to-return-home-4269748",
+   "photo_query": "Petrapole land port",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A closed steel border gate across a highway between two countries, a modern passenger terminal building beside it, security barricades, cargo trucks parked in a long line, hazy winter midday light over flat fields."
+  },
+  {
+   "id": "cuba-strike-world-reaction-russia-havana",
+   "category": "Americas",
+   "region": "Cuba / Russia / Latin America",
+   "visual": "globe",
+   "headline": "Cuba says US strike 'violates international law'; Russia calls it 'blatant aggression'",
+   "tweet": "Cuba's first official word on the US strike: \"This aggression violates international law.\" Russia called it \"blatant aggression, entirely unprovoked\" and offered to help find a peaceful way out, AFP reports. Caribbean nations had offered to mediate a day earlier. #Cuba",
+   "take": "Oil barely moved: Brent rose less than 0.1% to $88.23 and India's Sensex was almost flat, AP reports. India's foreign ministry said on December 22 that a handful of Indians live in Cuba and it is watching the situation.",
+   "stat": {
+    "value": "$88.23",
+    "label": "Brent crude per barrel after the Cuba strike, up less than 0.1%, per AP"
+   },
+   "source_name": "AFP via The Standard",
+   "source_url": "https://www.thestandard.com.hk/world/article/352500/Cuban-government-says-US-attack-violates-international-law",
+   "photo_query": "Malecon Havana",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A long seaside boulevard in an old Caribbean capital, waves breaking over the sea wall, faded pastel buildings, a few vintage cars parked, overcast morning sky."
+  },
+  {
+   "id": "ukraine-truce-counts-next-pause-dec30",
+   "category": "Russia-Ukraine",
+   "region": "Ukraine / Russia",
+   "visual": "shield",
+   "headline": "Ukraine counts 7,383 truce breaches, Russia counts 5,924; next pause starts December 30",
+   "tweet": "A 48-hour Christmas truce, and thousands of claimed breaches. Ukraine says Russia broke it 7,383 times. Russia says Ukraine broke it 5,924 times. The Kremlin says the truce still \"took place\". The next 48-hour pause starts late on December 30. #Ukraine #Russia",
+   "take": "Neither count could be checked, Euromaidan Press says. Russian missiles hit Kyiv soon after the first pause ended, and Foreign Minister Lavrov told TASS that Russia will not agree to a permanent ceasefire before a deal.",
+   "stat": {
+    "value": "7,383",
+    "label": "Russian truce violations in 48 hours as counted by Ukraine's General Staff, per Euromaidan Press; not independently verified"
+   },
+   "fact": "Three separate 48-hour holiday pauses were agreed. The third covers Orthodox Christmas, January 5 to 7.",
+   "source_name": "Euromaidan Press",
+   "source_url": "https://euromaidanpress.com/2026/12/28/kremlin-claims-christmas-truce-took-place-though-ukraine-counted-7383-russian-violations-in-48-hours-next-pause-starts-30-december/",
+   "photo_query": "Kyiv Dnipro river winter",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A wide frozen river running through a large Eastern European city in winter, snow on the banks, apartment blocks and a power plant chimney in the distance, pale grey sky."
+  },
+  {
+   "id": "trump-wont-sign-chip-bill-lets-it-become-law",
+   "category": "Tech & Trade",
+   "region": "United States / China",
+   "visual": "chip",
+   "headline": "Trump will not sign the AI chip export bill, but will let it become law",
+   "tweet": "Trump says he will not sign the new AI chip export bill, but he will let it become law anyway. He called it \"so bad and dangerous\" and said it harms ties with China, ABC News reports. Congress passed it without a single No vote; the House count was 331-0. #AI #China",
+   "take": "New since last week, when he said he would sign. The law bars sales of the most advanced AI chips to Chinese firms and orders tracking of such chips shipped abroad. AP says Asian tech shares fell on Monday as the curbs near.",
+   "fact": "In the US, a bill can become law without the president's signature if he does not veto it while Congress is in session.",
+   "source_name": "ABC News",
+   "source_url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+   "photo_query": "United States Capitol",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A close view of a silicon wafer with rows of computer chips on a clean laboratory bench, soft daylight from a window, a blurred shipping crate in the background."
+  },
+  {
+   "id": "afghanistan-muttaqi-pakistan-demands-unacceptable",
+   "category": "Asia",
+   "region": "Afghanistan / Pakistan",
+   "visual": "talks",
+   "headline": "Kabul calls Pakistan's demands 'unacceptable' but stays in talks",
+   "tweet": "Afghanistan's foreign minister says Pakistan's demands are \"unacceptable\", but Kabul has not walked out of talks to end the fighting. He welcomed help from Qatar, Turkiye and Saudi Arabia, and told Al Jazeera that ties with India are normal. #Afghanistan #Pakistan",
+   "take": "India condemned Pakistan's December 23 air strikes in Paktika; Pakistan rejected that and accused India of backing militants, which India denies. Kabul says 12 people died in the strikes, while Pakistan says it killed fighters.",
+   "fact": "A truce reached in Doha in October 2025 soon collapsed, Al Jazeera reports.",
+   "source_name": "Al Jazeera",
+   "source_url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable",
+   "photo_query": "Paktika Province",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A dry mountain valley on a remote border, a winding dirt road, mud-brick compounds on a hillside, snow on distant peaks, cold clear morning light."
+  },
+  {
+   "id": "asia-holiday-hack-wave-ai-tools",
+   "category": "Tech & Trade",
+   "region": "Asia",
+   "visual": "shield",
+   "headline": "Hackers hit Japan, Singapore, South Korea and China over the holiday weekend",
+   "tweet": "A wave of hacks hit Asia over the holidays. Singapore: health data of about 1.1 million people exposed. South Korea: about 860,000 hit at the customs website. Japan: data of about 300,000 may have leaked from a government portal, Bloomberg reports. #CyberSecurity #AI",
+   "take": "Bloomberg says the attackers used AI tools and names no country or group. It is part of a wave of AI-assisted attacks on money systems since September. The report does not mention India.",
+   "stat": {
+    "value": "1.1 million",
+    "label": "people whose personal data was exposed in a hack at Singapore's NHG Health, per Bloomberg"
+   },
+   "source_name": "Bloomberg via Taipei Times",
+   "source_url": "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870183",
+   "photo_query": "data center server room",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A long aisle of server racks in a data centre with small blue and amber status lights, cool even lighting, cables neatly bundled overhead, an empty chair at a monitoring desk."
+  },
+  {
+   "id": "bullet-train-64-percent-surat-bilimora-trials",
+   "category": "Infrastructure",
+   "region": "India",
+   "visual": "train",
+   "headline": "India's bullet train line is about 64% built; track trials due by June 2027",
+   "tweet": "India's first bullet train line is about 64% built. The 508 km Mumbai-Ahmedabad route has all its land, and the 50 km Surat-Bilimora stretch now has power in its overhead wires. Track trials are expected by June 2027, Business Today reports. #BulletTrain #IndianRailways",
+   "take": "The figures are from Indian Railways' 2026 review, as of November. The first B-28 trainset is slated for the end of 2027.",
+   "stat": {
+    "value": "64%",
+    "label": "overall physical progress of the Mumbai-Ahmedabad bullet train line as of November 2026, per Business Today citing Indian Railways"
+   },
+   "fact": "Kavach, India's own system that stops trains from colliding, now covers 4,309 route km, the same review says.",
+   "source_name": "Business Today",
+   "source_url": "https://www.businesstoday.in/india/story/indian-railways-2026-report-card-just-7-accidents-vande-bharat-sleeper-sees-112-occupancy-575772-2026-12-27",
+   "photo_query": "Mumbai Ahmedabad high speed rail viaduct",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A long concrete high-speed rail viaduct crossing green farmland and a river in western India, overhead electric masts along the track, clear afternoon sky."
+  },
+  {
+   "id": "pslv-c63-stacking-begins-return-to-flight",
+   "category": "Science",
+   "region": "India",
+   "visual": "rocket",
+   "headline": "ISRO starts building PSLV-C63, the rocket's comeback after a January failure",
+   "tweet": "ISRO has started putting together PSLV-C63, the comeback flight for India's workhorse rocket. Its third stage failed in January, so the stage was reworked and test-fired in November. Launch is tentatively set for early 2027, New Space Economy reports. #ISRO #PSLV",
+   "take": "The report cites ISRO's December 25 programme update. A second ground test is due in early January, and a smaller SSLV rocket is to fly the fixed stage first. The payload, TDS-01, will test electric propulsion and quantum-secure links.",
+   "fact": "PSLV has four stages. In its XL form it can carry 1,750 kg to a 600 km polar orbit, per ISRO.",
+   "source_name": "New Space Economy",
+   "source_url": "https://newspaceeconomy.ca/2026/12/26/india-pslv-c63-stacking-return-to-flight-december-2026/",
+   "photo_query": "PSLV rocket Sriharikota",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. The lower stage of a tall white rocket standing inside a huge assembly building at a coastal spaceport, steel work platforms around it, a yellow overhead crane, daylight entering through a tall open door."
+  },
+  {
+   "id": "drdo-heauv-deep-dive-trials-arabian-sea",
+   "category": "Science",
+   "region": "India",
+   "visual": "water",
+   "headline": "DRDO's underwater robot completes deep-dive trials in the Arabian Sea",
+   "tweet": "India's defence lab DRDO has tested an underwater robot that steers itself. Over three days in the Arabian Sea it made several dives on its own autopilot, found targets with Indian-made sonar and mapped the seabed, the Defence Ministry says. #DRDO #IndianNavy",
+   "take": "It is called HEAUV, short for High Endurance Autonomous Underwater Vehicle. Such craft help navies watch the seabed without risking a crew. More trials are planned at greater depths; no depth or range figures were given.",
+   "fact": "The trials involved DRDO's NSTL, NPOL and CAIR labs, the Indian Navy and Cochin Shipyard, ETV Bharat reports.",
+   "source_name": "ETV Bharat",
+   "source_url": "https://etvbharat.com/en/technology/drdo-conducts-successful-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicle-enn26122503881",
+   "photo_query": "autonomous underwater vehicle",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A long torpedo-shaped grey underwater vehicle being lowered by crane from a support ship into calm blue sea, cables and deck equipment in the foreground, bright morning sun."
+  }
+ ],
+ "threads": [
+  {
+   "id": "us-strike-on-cuba-explainer-dec28",
+   "title": "The US has bombed Cuba: what we know and what we don't",
+   "category": "Americas",
+   "visual": "missile",
+   "tweets": [
+    "The United States bombed Cuba before dawn today. It is an island about 150 km from Florida with 9.4 million people. Here is what is known so far, what is still unclear, and why the rest of the world is watching.",
+    "What happened: President Trump says US forces hit a military site and a naval shipyard in the Port of Havana. The Pentagon chief says F-35 jets led the strike and destroyed attack drones built for air and sea. Trump told Fox News 32 bombs were dropped.",
+    "What is unclear: CBS, citing sources, says four warehouse units were hit. Reuters could not verify that. No casualty numbers were out in the first hours. Even the time differs: Reuters says 3 a.m. in Cuba, Al Jazeera says 2 a.m.",
+    "How it got here: in January the US cut off fuel supplies to Cuba. The power grid collapsed in July. Havana expects its economy to shrink 12% this year, Al Jazeera reports. Washington added new sanctions on December 18.",
+    "What to watch: Cuba calls the strike a breach of international law. Russia calls it \"blatant aggression\". Trump warns of a \"much more powerful\" attack if Cuba hits back. Oil barely moved, so the effect on India's fuel bill looks small for now."
+   ],
+   "source_name": "Reuters via Cyprus Mail",
+   "source_url": "https://cyprus-mail.com/2026/12/28/trump-announces-strikes-on-cuba-and-warns-of-further-military-action"
+  },
+  {
+   "id": "hasina-turned-back-what-next-explainer",
+   "title": "Hasina reached the border and was turned back: what happens next",
+   "category": "India",
+   "visual": "talks",
+   "tweets": [
+    "For weeks Sheikh Hasina said she would go home. Today she stood at the gate between India and Bangladesh, and the gate stayed shut. Here is what happened at the border and what it means for India.",
+    "The attempt: she reached Kolkata early on Monday and drove to Petrapole, the Indian side of the crossing. She spoke to reporters, her first public appearance in 28 months, and went into the terminal. Over an hour later she was back, PTI reports.",
+    "The block: Bangladesh's border guards refused her entry at the zero line, IANS reports. She has no valid passport. Dhaka says she can return only through the extradition process with India. A court there sentenced her to death in her absence in 2025.",
+    "The cost: at least two people died in fresh clashes in Bangladesh on Monday and at least three over the weekend, PTI reports. Soldiers patrolled Jashore. India asked its citizens in Bangladesh to limit their movement.",
+    "What to watch: Hasina says she will try \"again and again\", possibly next month. Dhaka still wants India to hand her over, and PTI says Delhi maintains the request is being processed. The border next door stays tense."
+   ],
+   "source_name": "PTI via Deccan Herald",
+   "source_url": "https://www.deccanherald.com/world/asia/sheikh-hasina-denied-entry-into-bangladesh-vows-to-try-again-and-again-to-return-home-4269748"
+  }
+ ]
+}
