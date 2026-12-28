@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "id": "hasina-escorted-back-son-says-no-second-try-soon",
+   "category": "India",
+   "region": "India / Bangladesh",
+   "visual": "talks",
+   "headline": "Hasina's son says she is unlikely to try again soon; 7 dead in clashes",
+   "tweet": "New on Hasina: Indian security escorted her back after a crowd came up from the Bangladesh side, Reuters reports. Her son says she is unlikely to try again until the government changes. At least 7 died in clashes. My take: India needs a clear policy here. #Bangladesh #India",
+   "take": "Earlier today Hasina said she would try again. Her son's line to Reuters points the other way, which eases the pressure on India's border for now.",
+   "source_name": "Reuters via Devdiscourse",
+   "source_url": "https://www.devdiscourse.com/article/international/4026248-reuters-world-news-summary",
+   "photo_query": "Benapole border",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A quiet land border crossing in South Asia at dusk, closed gates, barricades and parked trucks on a tree-lined highway.",
+   "stat": {
+    "value": "7+",
+    "label": "people killed in clashes in Bangladesh, per police and hospital officials quoted by Reuters"
+   }
+  },
+  {
+   "id": "sensex-up-340-nifty-25390-banks-realty",
+   "category": "India",
+   "region": "India",
+   "visual": "chart",
+   "headline": "Sensex gains 340 points, Nifty closes above 25,390",
+   "tweet": "Sensex closed at 82,519, up 340 points. Nifty ended at 25,390, up 110, NationPress reports. Banks and realty led, metals lagged. Same day, the rupee fell 50 paise. My take: stocks are calm, the currency is not. Watch the rupee, not the index. #Sensex #Nifty",
+   "take": "Shares rose on bank and real estate buying even as costly oil hurt the rupee. A weak rupee makes imports and foreign travel costlier for Indians.",
+   "source_name": "NationPress",
+   "source_url": "https://www.nationpress.com/business/sensex-climbs-340-as-banks-realty-lead",
+   "photo_query": "Bombay Stock Exchange",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. The tall tower of a stock exchange building in Mumbai seen from street level, late afternoon sun, traffic blur below.",
+   "stat": {
+    "value": "82,519",
+    "label": "Sensex close on 28 December 2026, as reported by NationPress"
+   }
+  },
+  {
+   "id": "india-largest-ai-talent-pool-cbre",
+   "category": "Tech & Trade",
+   "region": "India",
+   "visual": "chip",
+   "headline": "India has the world's largest pool of AI developers, CBRE data shows",
+   "tweet": "7,29,100. That is how many AI development professionals India has, the most in the world, says a report citing consultancy CBRE. The US has 6,57,700 and mainland China about 6.2 lakh. Hot take: we have the people. Now we need the Indian AI products. #AI #India",
+   "take": "A big talent pool is a real edge. The harder test is whether this talent builds products in India or mostly serves foreign firms.",
+   "source_name": "Indian Opinion (citing CBRE, Economic Times)",
+   "source_url": "https://indianopinion.org/india-becomes-worlds-largest-ai-talent-hub-with-729100-professionals/",
+   "photo_query": "Bengaluru technology park",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A modern glass technology campus in Bengaluru with trees and a wide walkway, soft morning light, rows of office windows.",
+   "stat": {
+    "value": "7,29,100",
+    "label": "AI development professionals in India, per a report citing CBRE"
+   }
+  },
+  {
+   "id": "railways-115-special-trains-sankranti",
+   "category": "Infrastructure",
+   "region": "India",
+   "visual": "train",
+   "headline": "Railways to run 115 special trains for the Sankranti rush",
+   "tweet": "115 special trains will run from 5 to 22 January for the Sankranti rush, Union Minister Kishan Reddy said in a post on X, The Hans India reports. My take: specials help, but the festival crush every year says the same thing. We need more regular trains. #IndianRailways #Sankranti",
+   "take": "Festival travel is the yearly stress test for the Railways. Extra trains ease the rush for families going home, but route details were not given in the report.",
+   "source_name": "The Hans India via Indian Opinion",
+   "source_url": "https://indianopinion.org/railways-to-run-115-special-trains-for-sankranti-rush/",
+   "photo_query": "Secunderabad Junction railway station",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A long passenger train standing at a busy Indian railway platform at sunrise, luggage trolleys and platform roof in view."
+  },
+  {
+   "id": "modi-chilli-exports-44-percent-buy-indian-sauces",
+   "category": "India",
+   "region": "India",
+   "visual": "flask",
+   "headline": "India holds nearly 44% of world dried chilli exports, PM says buy Indian sauces",
+   "tweet": "India had nearly 44% of the world's dried chilli exports in 2024, PM Modi said in Mann Ki Baat, asking people to pick Indian-made chilli sauces. Hot take: we export the chilli and import the bottle. The money is in the brand, not the crop. #MannKiBaat #VocalForLocal",
+   "take": "India leads in raw farm exports but earns less from finished, branded foods. Processing at home keeps more of the price with Indian farmers and firms.",
+   "source_name": "Indian Opinion",
+   "source_url": "https://indianopinion.org/modi-urges-consumers-to-choose-homegrown-chilli-sauces/",
+   "photo_query": "Guntur chilli market",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Heaps of bright red dried chillies spread out to dry in an open yard in south India, jute sacks stacked behind, strong sunlight.",
+   "stat": {
+    "value": "44%",
+    "label": "India's share of global dried chilli exports in 2024, as cited by PM Modi"
+   }
+  },
+  {
+   "id": "axis-bank-cyber-incident-services-unaffected",
+   "category": "Tech & Trade",
+   "region": "India",
+   "visual": "shield",
+   "headline": "Axis Bank reports a cyber incident, says services were not hit",
+   "tweet": "Axis Bank says it detected a cybersecurity incident on Sunday. In a filing, it says banking and payments kept running and a detailed check is on, Indian Opinion reports citing ET and TOI. My take: tell customers what was touched, and fast. #AxisBank #CyberSecurity",
+   "take": "This comes days after a wave of hacks across Asia. Indian banks run on digital payments, so quick and full disclosure matters for trust.",
+   "source_name": "Indian Opinion (citing Economic Times, Times of India)",
+   "source_url": "https://indianopinion.org/axis-bank-reports-cyber-incident-says-services-unaffected/",
+   "photo_query": "bank data centre servers",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A dim server room with long rows of blinking racks and a glass security door, cool blue light."
+  },
+  {
+   "id": "cuba-airspace-faa-bars-us-airlines-flights-cancelled",
+   "category": "Americas",
+   "region": "US / Cuba",
+   "visual": "globe",
+   "headline": "Airlines pull out of Cuban skies after the US strike",
+   "tweet": "The skies over Cuba are emptying. The US FAA barred American airlines from Havana's airspace, Europe's regulator told airlines to stay out, and Air Europa cancelled Monday and Tuesday flights, Reuters reports. Airlines usually price in more trouble, not less. #Cuba #Aviation",
+   "take": "Airspace closures push up flight times and fares on Americas routes. Indians flying to or through the Caribbean should check with their airline.",
+   "source_name": "Reuters via Devdiscourse",
+   "source_url": "https://www.devdiscourse.com/article/international/4026248-reuters-world-news-summary",
+   "photo_query": "José Martí International Airport",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. An empty airport apron in the Caribbean with a single parked airliner, palm trees and a control tower under a hazy sky."
+  },
+  {
+   "id": "cuba-president-military-ready-uk-not-involved",
+   "category": "Americas",
+   "region": "US / Cuba",
+   "visual": "missile",
+   "headline": "Cuba's president says the military is ready to respond; UK says it was not involved",
+   "tweet": "Trump calls the Cuba strike \"completely successful\". Cuba's President Diaz-Canel rejects the US reason and says his military is ready to respond. Britain says: \"We were not involved.\" Reuters reports. My take: even close US allies are keeping their distance. #Cuba #Trump",
+   "take": "India has stayed careful in its public words so far. If US allies keep away from this strike, India has more room to keep calling for restraint.",
+   "source_name": "Reuters via Devdiscourse",
+   "source_url": "https://www.devdiscourse.com/article/international/4026248-reuters-world-news-summary",
+   "photo_query": "Havana harbour",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A wide view of an old harbour city at dawn, cranes of a shipyard on the far shore, calm grey water, thin smoke on the horizon."
+  },
+  {
+   "id": "fico-meets-putin-kremlin-fifth-time",
+   "category": "Russia-Ukraine",
+   "region": "Russia / Slovakia",
+   "visual": "talks",
+   "headline": "Slovakia's PM Fico meets Putin at the Kremlin, his fifth such meeting since 2022",
+   "tweet": "Slovakia's PM Robert Fico held informal talks with Putin at the Kremlin today, his fifth such meeting since 2022, Reuters reports. Slovakia is in the EU and NATO. Debate: if an EU leader can talk to Moscow, why does the West lecture India for buying Russian oil? #Russia #Ukraine",
+   "take": "Europe is not united on how to deal with Russia. That weakens the case of those who press India to cut its own ties with Moscow.",
+   "source_name": "Reuters via Devdiscourse",
+   "source_url": "https://www.devdiscourse.com/article/international/4026248-reuters-world-news-summary",
+   "photo_query": "Moscow Kremlin",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Red brick fortress walls and towers beside a frozen river in Moscow on a grey winter afternoon, snow on the embankment."
+  },
+  {
+   "id": "italy-decree-ukraine-aid-through-2027",
+   "category": "Europe",
+   "region": "Italy / Ukraine",
+   "visual": "shield",
+   "headline": "Italy set to extend Ukraine aid through 2027, but new weapons may wait",
+   "tweet": "Italy's cabinet is set to approve a decree allowing aid to Ukraine through 2027, Reuters reports. But a coalition party leader says new weapons may be delayed until after the next election. My take: Europe's support is real, but it runs on election calendars. #Ukraine #Italy",
+   "take": "The longer the war runs, the longer energy and fertiliser prices stay uncertain for India. Signs of fatigue in Europe may push both sides toward talks.",
+   "source_name": "Reuters via Devdiscourse",
+   "source_url": "https://www.devdiscourse.com/article/international/4026248-reuters-world-news-summary",
+   "photo_query": "Palazzo Chigi",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A grand stone government palace on a Roman square in winter light, flags on the balcony, wet cobblestones."
+  },
+  {
+   "id": "brent-set-for-40-percent-gain-in-2026",
+   "category": "Middle East",
+   "region": "Gulf / India",
+   "visual": "chart",
+   "headline": "Brent near $90.75, set for its biggest yearly gain since 2021",
+   "tweet": "Brent crude was near $90.75 a barrel early Monday and is set to end 2026 about 40% higher, its biggest yearly gain since 2021, Oilprice.com reports citing Reuters. India imports most of its oil. Hot take: 2027's budget maths starts with this one number. #CrudeOil #India",
+   "take": "Costlier crude widens India's import bill, weakens the rupee and feeds into fuel and transport prices. It is the main outside risk for next year's budget.",
+   "source_name": "Oilprice.com",
+   "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
+   "photo_query": "oil tanker Arabian Sea",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large oil tanker moving slowly through hazy open sea at sunrise, a refinery skyline faint in the distance.",
+   "stat": {
+    "value": "~40%",
+    "label": "Brent's expected rise over 2026, per Reuters as cited by Oilprice.com"
+   }
+  },
+  {
+   "id": "iran-seven-conditions-vance-talks-offer",
+   "category": "Middle East",
+   "region": "Iran / US",
+   "visual": "ship",
+   "headline": "Iran sets seven conditions for talks after a US offer",
+   "tweet": "It was US Vice President JD Vance who proposed restarting direct talks, an Iranian official told Reuters. Iran has 7 conditions, including an end to the US naval blockade, sanctions relief on its crude and release of frozen assets, Oilprice.com reports. #Iran #Hormuz",
+   "take": "Iran's foreign minister says there is still no serious negotiating track. Until that changes, Hormuz stays tight and India keeps paying more for fuel.",
+   "source_name": "Oilprice.com (citing Reuters, Bloomberg)",
+   "source_url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
+   "photo_query": "Strait of Hormuz",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A narrow sea strait seen from a rocky coast, several cargo ships at anchor in a line, dusty golden light."
+  },
+  {
+   "id": "lathrop-gurdwara-shooting-six-wounded",
+   "category": "Americas",
+   "region": "United States",
+   "visual": "gavel",
+   "headline": "Six wounded in a shooting at a Sikh temple in California",
+   "tweet": "Six people were wounded in what the sheriff's office calls a targeted shooting at a Sikh temple in Lathrop, California, on Sunday, Reuters reports. No motive is in the report. India should seek a full briefing. A place of worship must be safe anywhere. #California #Sikh",
+   "take": "California has a large Indian-origin community. The cause is not yet known, so it is too early to draw conclusions.",
+   "source_name": "Reuters via Devdiscourse",
+   "source_url": "https://www.devdiscourse.com/article/international/4026248-reuters-world-news-summary",
+   "photo_query": "Lathrop California",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A quiet suburban street in California's Central Valley at dusk, police tape across a parking lot, flat farmland beyond."
+  }
+ ],
+ "threads": [
+  {
+   "id": "thread-india-ai-talent-numbers",
+   "title": "India has the most AI developers: what the numbers really say",
+   "category": "Tech & Trade",
+   "visual": "chip",
+   "tweets": [
+    "India now has more AI developers than any other country: 7,29,100, says a report citing consultancy CBRE. The US has 6,57,700. Mainland China has about 6.2 lakh. Here is what that number means and what it does not. #AI #India",
+    "Bengaluru alone has 1,70,100 AI professionals, the report says. It is second in the world for AI job openings with 16,100, behind the San Francisco Bay Area's 19,500. Six Indian cities are among the world's 13 largest tech talent markets.",
+    "But counts differ by what you measure. NDTV, on a narrower measure, says India has about 28% of the AI talent in global capability centres, the offshore offices of big firms. On that count India is second to the US.",
+    "Headcount is not the same as ownership. Much of this talent works for foreign companies. The big AI models, the chips and most of the profits still sit outside India.",
+    "My take: this is India's best card in the AI race. The next step is Indian products, Indian computing power and Indian patents. Talent that only builds for others is an export, not an industry. #AI #TechIndia"
+   ],
+   "source_name": "Indian Opinion (citing CBRE, Economic Times, NDTV)",
+   "source_url": "https://indianopinion.org/india-becomes-worlds-largest-ai-talent-hub-with-729100-professionals/"
+  }
+ ]
+}
