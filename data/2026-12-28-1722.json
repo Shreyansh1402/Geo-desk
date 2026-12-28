@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "id": "india-says-hasina-chose-to-go-own-free-will",
+   "category": "India",
+   "region": "India / Bangladesh",
+   "visual": "talks",
+   "headline": "India says Hasina chose to go back of her own free will",
+   "tweet": "Sheikh Hasina did not get into Bangladesh today. Indian government sources say she chose to go \"of her own free will\" and the security given to her was a \"legitimate precaution\", The Wire reports. She says she will try again. #Bangladesh #India",
+   "take": "Bangladesh wants her extradited. How India handles a second attempt will shape ties with Dhaka.",
+   "source_name": "The Wire",
+   "source_url": "https://m.thewire.in/article/south-asia/india-defends-security-to-sheikh-hasina-legitimate-precautions",
+   "photo_query": "Petrapole",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A closed iron border gate on a South Asian highway, sandbags and barricades in front, hazy winter afternoon light."
+  },
+  {
+   "id": "rupee-closes-93-51-down-50-paise",
+   "category": "India",
+   "region": "India",
+   "visual": "chart",
+   "headline": "Rupee drops 50 paise to close at 93.51 a dollar",
+   "tweet": "The rupee fell 50 paise today to close at 93.51 a dollar. PTI's report blames a stronger dollar, costly crude, Middle East tension and thin year-end trade. My take: oil is still India's weak spot. #Rupee #Economy",
+   "take": "A weaker rupee makes imported oil, electronics and foreign study costlier for Indians.",
+   "source_name": "PTI via Deccan Herald",
+   "source_url": "https://www.deccanherald.com/business/markets/rupee-slumps-50-paise-to-close-at-9351-against-us-dollar-4269981",
+   "photo_query": "Reserve Bank of India Mumbai",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Close view of Indian rupee banknotes beside US dollar notes on a trading desk, blurred market screens behind.",
+   "stat": {
+    "value": "93.51",
+    "label": "rupees per US dollar at the close on 28 December, provisional, per PTI"
+   }
+  },
+  {
+   "id": "iip-november-growth-slips-2-8",
+   "category": "India",
+   "region": "India",
+   "visual": "chart",
+   "headline": "Factory and industrial growth slows to 2.8% in November",
+   "tweet": "India's industrial output grew just 2.8% in November, down from 14.2% in October, official data shows. Mining shrank 4.7%. Cars and electrical equipment still grew well. My take: one month to watch, not to panic over. #IIP #Economy",
+   "take": "Consumer goods output fell, a sign to watch for household demand. April to November growth is still 7.1%.",
+   "source_name": "PTI via Deccan Herald",
+   "source_url": "https://www.deccanherald.com/business/indias-industrial-production-growth-slips-to-28-in-november-govt-data-shows-4270018",
+   "photo_query": "Factory assembly line India",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A wide modern factory floor with car body frames on an assembly line, overhead cranes, soft daylight from roof windows.",
+   "stat": {
+    "value": "7.1%",
+    "label": "industrial output growth, April to November 2026, against 4.1% a year earlier"
+   }
+  },
+  {
+   "id": "jute-anti-subsidy-duty-bangladesh-nepal",
+   "category": "Tech & Trade",
+   "region": "India / Bangladesh / Nepal",
+   "visual": "ship",
+   "headline": "India puts a five-year anti-subsidy duty on jute from Bangladesh and Nepal",
+   "tweet": "India has put a 5-year anti-subsidy duty on jute goods from Bangladesh and Nepal. It covers yarn, twine, sacks and cloth, and comes on top of the existing anti-dumping duty. Good news for Indian jute mills, trade tension for neighbours. #Jute #Trade",
+   "take": "It protects Indian mills and jute farmers, mostly in eastern India, but adds friction with two neighbours.",
+   "source_name": "TaxGuru (Finance Ministry notification)",
+   "source_url": "https://taxguru.in/custom-duty/india-imposes-countervailing-duty-jute-products-bangladesh-nepal.html",
+   "photo_query": "Jute mill West Bengal",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Stacks of golden jute bales and coarse jute sacks inside an old mill warehouse, dust in shafts of light.",
+   "fact": "The notification is dated 26 December and sets the duty in US dollars per tonne, by producer."
+  },
+  {
+   "id": "ipo-record-197-lakh-crore-2026",
+   "category": "India",
+   "region": "India",
+   "visual": "chart",
+   "headline": "Record Rs 1.97 lakh crore raised through IPOs in 2026",
+   "tweet": "Rs 1.97 lakh crore. That is what Indian IPOs raised in 2026, a new record, from 138 issues, Business Today reports. My take: a great year for companies raising money. Buyers should still check the price, not the hype. #IPO #StockMarket",
+   "take": "Deep domestic money lets Indian companies raise funds at home. The 2027 pipeline is above Rs 3.56 lakh crore.",
+   "source_name": "Business Today",
+   "source_url": "https://www.businesstoday.in/markets/ipo-corner/story/ipo-fundraising-hits-record-rs-1-97-lakh-crore-in-2026-can-2027-cross-rs-2-lakh-crore-575913-2026-12-28",
+   "photo_query": "Bombay Stock Exchange building",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A tall stock exchange tower in Mumbai seen from street level, clear sky, busy road blurred below.",
+   "stat": {
+    "value": "Rs 1.97 lakh crore",
+    "label": "raised through IPOs in 2026, per Business Today"
+   }
+  },
+  {
+   "id": "vande-bharat-170-services-sleeper-112",
+   "category": "Infrastructure",
+   "region": "India",
+   "visual": "train",
+   "headline": "170 Vande Bharat services, and sleeper trains are over full",
+   "tweet": "India now has 170 Vande Bharat services, and the new sleeper version ran at 112% occupancy from January to November, the Railways' year-end review shows. My take: the demand is proven. Now build more, and faster. #VandeBharat #IndianRailways",
+   "take": "High demand for faster overnight trains strengthens the case for a quicker rollout on long routes.",
+   "source_name": "Business Today",
+   "source_url": "https://www.businesstoday.in/india/story/vande-bharats-2026-snapshot-170-trains-112-sleeper-occupancy-and-a-third-link-to-kashmir-575797-2026-12-27",
+   "photo_query": "Vande Bharat Express",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A sleek white and blue semi-high-speed train crossing green fields at sunrise in India.",
+   "stat": {
+    "value": "112%",
+    "label": "Vande Bharat Sleeper occupancy, 22 January to 30 November 2026"
+   }
+  },
+  {
+   "id": "ramsar-sites-103-mann-ki-baat",
+   "category": "Science",
+   "region": "India",
+   "visual": "water",
+   "headline": "India added seven Ramsar wetlands in 2026, taking the total to 103",
+   "tweet": "India added 7 Ramsar wetlands this year, taking the total to 103, PM Modi said in Mann Ki Baat. A Ramsar tag marks a wetland of world importance. The real test is keeping them clean and free of encroachment. #Wetlands #MannKiBaat",
+   "take": "Wetlands store floodwater, recharge groundwater and support fishing and farming families.",
+   "source_name": "IANS via Morung Express",
+   "source_url": "https://www.morungexpress.com/pm-modi-hails-indias-2026-milestones-credits-youth-women-and-farmers",
+   "photo_query": "Ramsar wetland India",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A calm Indian wetland at dawn with migratory birds, reeds and mist over the water.",
+   "stat": {
+    "value": "103",
+    "label": "Ramsar wetlands in India, per PM Modi"
+   }
+  },
+  {
+   "id": "china-condemns-us-strike-cuba",
+   "category": "Americas",
+   "region": "China / Cuba / United States",
+   "visual": "missile",
+   "headline": "China 'strongly condemns' the US strike on Cuba",
+   "tweet": "China says it \"strongly condemns\" the US strike on Cuba and wants military action, blockade and sanctions to stop now. It reports no Chinese casualties. India said last week only a handful of its nationals are in Cuba. Should Delhi speak up? #Cuba #China",
+   "take": "India usually weighs ties with Washington against its support for sovereignty. Watch for an MEA statement.",
+   "source_name": "China Foreign Ministry",
+   "source_url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261228_12087549.html",
+   "photo_query": "Havana harbour",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A quiet Caribbean harbour with an old stone fort, overcast sky, a patrol boat in the distance.",
+   "fact": "MEA spokesperson Randhir Jaiswal said on 22 December that a handful of Indian nationals were in Cuba."
+  },
+  {
+   "id": "hormuz-transits-35-a-day-vs-138",
+   "category": "Middle East",
+   "region": "Iran / Gulf",
+   "visual": "ship",
+   "headline": "Hormuz traffic is about a quarter of pre-war levels",
+   "tweet": "Only about 35 ships a day crossed the Strait of Hormuz on Dec 24-26, against about 138 before the war, Gulf News reports. About 310 vessels were sitting still on Sunday. My take: this is India's fuel bill, not a faraway war. #Hormuz #Oil",
+   "take": "Much of India's oil and gas from the Gulf passes through this strait.",
+   "source_name": "Gulf News",
+   "source_url": "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058",
+   "photo_query": "Strait of Hormuz",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Several oil tankers anchored on a hazy blue sea off a rocky desert coastline.",
+   "stat": {
+    "value": "35 vs 138",
+    "label": "ship transits per day through Hormuz, 24 to 26 December against pre-war"
+   }
+  },
+  {
+   "id": "us-asked-iran-direct-talks",
+   "category": "Middle East",
+   "region": "Iran / United States",
+   "visual": "talks",
+   "headline": "US asked Iran for direct talks, Iranian official says",
+   "tweet": "The US has asked Iran for direct talks, a senior Iranian official says, Khaleej Times reports. But Iran's foreign minister says there is no serious negotiation yet and Hormuz stays shut until Tehran's demands are met. #Iran #US",
+   "take": "A real channel would be the fastest route to cheaper oil and safer shipping for India.",
+   "source_name": "Khaleej Times",
+   "source_url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-28-2026",
+   "photo_query": "Tehran skyline",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. An empty conference table with two chairs facing each other, tall windows, muted light.",
+   "fact": "The foreign minister's remarks were reported by Iran's state-run Nour News, as carried by Angel One."
+  },
+  {
+   "id": "houthis-jeddah-power-station",
+   "category": "Middle East",
+   "region": "Saudi Arabia / Yemen",
+   "visual": "shield",
+   "headline": "Saudi Arabia says Houthis hit a power station in Jeddah",
+   "tweet": "Saudi Arabia says the Houthis hit a power transmission station in Jeddah, damaging a transformer, and warns of \"a firm response\", Gulf News reports. With so many Indians working in the kingdom, this spread of the war matters to us. #SaudiArabia #Yemen",
+   "take": "Attacks on Saudi cities raise risks for Indian workers and for Gulf energy supply.",
+   "source_name": "Gulf News",
+   "source_url": "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058",
+   "photo_query": "Jeddah skyline",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Electrical transformers and pylons at a substation near a Red Sea city at dusk, faint smoke."
+  },
+  {
+   "id": "russia-strikes-after-truce-kyiv-blackouts",
+   "category": "Russia-Ukraine",
+   "region": "Russia / Ukraine",
+   "visual": "helmet",
+   "headline": "Russian strikes kill four and black out parts of Kyiv after the truce",
+   "tweet": "The Christmas truce is over and the strikes are back. Russian attacks killed 4 and caused new blackouts in Kyiv, AP reports. Russia says it downed 198 Ukrainian drones overnight. A 48-hour pause is not peace. #Ukraine #Russia",
+   "take": "A longer war keeps energy and fertiliser markets jumpy, both of which matter to India.",
+   "source_name": "AP via KRMG",
+   "source_url": "https://krmg.com/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/",
+   "photo_query": "Kyiv night skyline",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A European city at night with whole blocks in darkness during a power cut, snow on rooftops."
+  },
+  {
+   "id": "taiwan-rejects-trump-part-of-china",
+   "category": "Asia",
+   "region": "Taiwan / China / United States",
+   "visual": "chip",
+   "headline": "Taiwan pushes back after Trump says it 'is China'",
+   "tweet": "\"Taiwan is Taiwan.\" Taipei rejected President Trump's reported message to lawmakers that Taiwan, maker of most of the world's chips, \"is China\", Taipei Times reports. My take: India's own chip push looks wiser by the day. #Taiwan #Semiconductors",
+   "take": "Any shock around Taiwan would hit phones, cars and electronics made or sold in India.",
+   "source_name": "Taipei Times",
+   "source_url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227",
+   "photo_query": "Taipei skyline",
+   "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A semiconductor wafer glowing under clean-room light with robotic arms around it."
+  }
+ ],
+ "threads": [
+  {
+   "id": "rupee-oil-hormuz-explainer-dec28",
+   "title": "Why the rupee fell to 93.51 and what Hormuz has to do with it",
+   "category": "India",
+   "visual": "chart",
+   "tweets": [
+    "The rupee closed at 93.51 a dollar today, down 50 paise in one session. It opened at 92.89. Here is why it matters to your wallet, and what to watch next.",
+    "What pushed it: a stronger US dollar, costlier crude, tension in the Middle East and thin year-end trading, according to PTI's market report.",
+    "The oil link: India buys most of its crude from abroad and pays in dollars. Brent is near $91 a barrel. A weaker rupee makes every barrel cost more in rupees.",
+    "The chokepoint: only about 35 ships a day crossed the Strait of Hormuz on Dec 24-26, against about 138 before the war, Gulf News reports.",
+    "What to watch: HDFC Securities' Dilip Parmar sees 94.30 as the next hurdle and 93.15 as support for the dollar-rupee rate. A real US-Iran opening could ease the pressure."
+   ],
+   "source_name": "PTI via Deccan Herald",
+   "source_url": "https://www.deccanherald.com/business/markets/rupee-slumps-50-paise-to-close-at-9351-against-us-dollar-4269981"
+  }
+ ]
+}
