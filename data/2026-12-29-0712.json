@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "cuba-cuts-ties-us-32-bombs",
+      "category": "Americas",
+      "region": "Cuba / United States",
+      "headline": "Cuba cuts diplomatic ties with the US; Trump says 32 bombs were dropped",
+      "tweet": "Cuba has cut diplomatic ties with the US and will set a deadline for American diplomats to leave, its foreign minister says, Reuters reports. Trump told Fox News 32 precision bombs were dropped, per Xinhua. My take: when embassies shut, the off-ramps shut too. #Cuba #US",
+      "take": "India has few nationals in Cuba, but a longer crisis can push up oil and airline costs and tests the rule that borders should not be changed by force. Delhi usually backs talks in such cases.",
+      "visual": "globe",
+      "stat": {
+        "value": "32",
+        "label": "precision-guided bombs dropped on Havana sites, President Trump told Fox News, per Xinhua"
+      },
+      "fact": "Cuba says one person was injured in the strike; the US military says no shots were fired at its aircraft, Reuters reports.",
+      "photo_query": "Havana harbour",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A quiet harbour at dawn with old stone fortifications and an empty embassy-style building with closed gates, soft haze over the water.",
+      "source_name": "Reuters",
+      "source_url": "https://www.yahoo.com/news/articles/trump-says-us-military-launched-071726123.html"
+    },
+    {
+      "id": "gaganyaan-g1-orbital-module-clears-environment-tests",
+      "category": "Science",
+      "region": "India / Space",
+      "headline": "Gaganyaan G1 orbital module clears its environment tests",
+      "tweet": "India's first Gaganyaan test flight is a step closer. ISRO says the G1 orbital module passed its environment tests on 27 December, shaken at 1.48 times the expected launch load. It has 450+ sensors and goes to Sriharikota in January. Launch target: early 2027. #Gaganyaan #ISRO",
+      "take": "G1 is the uncrewed flight that must work before Indian astronauts fly on an Indian rocket. ISRO says EMI, acoustic and solar panel tests are still to come.",
+      "visual": "rocket",
+      "stat": {
+        "value": "1.48x",
+        "label": "vibration test level against estimated launch loads for the Gaganyaan G1 orbital module, per ISRO"
+      },
+      "fact": "The tests were done at the U R Rao Satellite Centre in Bengaluru, ISRO says.",
+      "photo_query": "Satish Dhawan Space Centre",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A spacecraft module wrapped in gold foil standing on a test stand inside a large clean room, cables and sensors attached, bright even lighting.",
+      "source_name": "ISRO",
+      "source_url": "https://www.isro.gov.in/OrbitalModuleforG1.html"
+    },
+    {
+      "id": "rbi-gross-npa-1-5-percent-multi-decade-low",
+      "category": "India",
+      "region": "India / Banking",
+      "headline": "Bad loans at Indian banks fall to 1.5%, a multi-decade low, RBI says",
+      "tweet": "1.5%. That is the share of bad loans at Indian banks at end-September 2026, a multi-decade low, the RBI's yearly banking report says, PTI reports. It was 1.7% in March. Hot take: a decade ago bad loans were the crisis. Clean banks are a quiet Indian success. #RBI #Banking",
+      "take": "Banks with fewer bad loans can lend more to homes, factories and small firms. The RBI report also shows banks holding capital of 17.6%, well above the minimum.",
+      "visual": "chart",
+      "stat": {
+        "value": "1.5%",
+        "label": "gross bad-loan ratio of scheduled commercial banks at end-September 2026, per the RBI"
+      },
+      "photo_query": "Reserve Bank of India building Mumbai",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A tall white central bank tower seen from street level against a clear sky, trees in the foreground, morning light.",
+      "source_name": "PTI via The Hans India",
+      "source_url": "https://www.thehansindia.com/business/banks-gross-npas-declines-to-multi-decadal-low-of-15-pc-at-end-sep-2026-rbi-1156865"
+    },
+    {
+      "id": "bank-fraud-value-up-56-percent-fy26",
+      "category": "India",
+      "region": "India / Banking",
+      "headline": "Bank fraud cases fall 57%, but the money involved rises 56%",
+      "tweet": "Bank fraud cases fell 57% to 10,085 in 2025-26. But the money involved rose 56% to Rs 48,379 crore, RBI data shows, Deccan Chronicle reports. Part of it: 315 old cases worth Rs 30,364 crore reported afresh after a Supreme Court ruling. Fewer frauds, bigger ones. #RBI #BankFraud",
+      "take": "The RBI says fraud figures do not always equal final losses. Still, most of this money sits in loans, so the check on big borrowers matters more than ever.",
+      "visual": "gavel",
+      "stat": {
+        "value": "Rs 48,379 crore",
+        "label": "amount involved in bank frauds reported in 2025-26, per the RBI"
+      },
+      "fact": "The data covers frauds of Rs 1 lakh and above, Deccan Chronicle reports.",
+      "photo_query": "Bank vault door",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A heavy steel bank vault door half open in a dim corridor, stacks of ledgers on a table nearby.",
+      "source_name": "Deccan Chronicle",
+      "source_url": "https://www.deccanchronicle.com/nation/bank-fraud-cases-fall-57-but-value-rises-56-per-cent-to-48379-in-fy26-2018241"
+    },
+    {
+      "id": "jk-snow-toll-16-four-soldiers-machil",
+      "category": "India",
+      "region": "Jammu and Kashmir",
+      "headline": "Snow toll in J&K reported at 16, including four soldiers in Machil",
+      "tweet": "Four soldiers died in an avalanche in Kupwara's Machil sector. With six more bodies found on Monday, the snow-related toll in Jammu and Kashmir is put at 16, Indian Opinion reports citing The Hans India and National Herald. Other counts are lower. #Kashmir #IndianArmy",
+      "take": "The Jammu-Srinagar highway reopened on Monday evening after four days and Srinagar flights resumed, the report says. Soldiers hold these posts through the worst of winter so the Line of Control stays guarded.",
+      "visual": "helmet",
+      "stat": {
+        "value": "16",
+        "label": "snow-related deaths in Jammu and Kashmir as reported by Indian Opinion; accounts differ on the toll"
+      },
+      "photo_query": "Kupwara snow mountains",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A steep snow-covered Himalayan slope with a small stone army post and a winding track buried in fresh snow, grey winter sky.",
+      "source_name": "Indian Opinion",
+      "source_url": "https://indianopinion.org/avalanche-toll-reaches-16-in-jammu-and-kashmir-as-flights-resume/"
+    },
+    {
+      "id": "modi-council-of-ministers-dec-30-trade-deals",
+      "category": "India",
+      "region": "India / Trade",
+      "headline": "PM expected to meet all ministers on 30 December; trade deals on the agenda",
+      "tweet": "PM Modi is expected to meet his full Council of Ministers on 30 December, with a briefing on using the new trade deals with the EU, US and Canada, Indian Opinion reports citing NDTV and India Today. My take: signing is step one. Exporters using it is the real test. #Trade",
+      "take": "The report says the women's reservation law and export priorities are also on the agenda. This is an expected meeting, so no decisions are reported yet.",
+      "visual": "talks",
+      "photo_query": "Container port India",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Rows of colourful shipping containers at a busy Indian port with cranes loading a cargo ship, clear morning sky.",
+      "source_name": "Indian Opinion",
+      "source_url": "https://indianopinion.org/modi-to-discuss-trade-deals-womens-quota-at-december-30-meeting/"
+    },
+    {
+      "id": "unmannd-5-million-fury-interceptor",
+      "category": "Tech & Trade",
+      "region": "India / Defence tech",
+      "headline": "Bengaluru startup UNMANND raises $5 million to build a drone interceptor",
+      "tweet": "Bengaluru startup UNMANND has raised $5 million in a round led by Accel to turn its FURY drone interceptor from a concept into a product in 12 to 24 months, Indian Opinion reports citing BusinessLine and ET. Hot take: cheap drones need cheap Indian answers. #DefenceTech #Drones",
+      "take": "Recent wars show small drones can hit costly targets. If Indian startups can build low-cost interceptors, the forces get a home-made shield. The timelines here are the company's own claims.",
+      "visual": "shield",
+      "stat": {
+        "value": "$5 million",
+        "label": "seed funding raised by UNMANND, as reported by Indian Opinion citing BusinessLine and ET"
+      },
+      "photo_query": "Quadcopter drone",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A small dark quadcopter drone hovering over an open test field at sunrise, a workshop shed in the background.",
+      "source_name": "Indian Opinion",
+      "source_url": "https://indianopinion.org/unmannd-raises-5-million-to-advance-fury-interceptor/"
+    },
+    {
+      "id": "china-pakistan-pak-sbas-0-39-metre",
+      "category": "Asia",
+      "region": "China / Pakistan",
+      "headline": "China-built system gives Pakistan satellite positioning accurate to about 0.4 metres",
+      "tweet": "0.39 metres. That is the horizontal accuracy a Chinese study reports for Pakistan's satellite positioning network, which uses GPS and China's BeiDou, SCMP reports. A Chinese state firm helped build it. Take: India's NavIC and GAGAN now need speed, not just pride. #China #Pakistan",
+      "take": "Sharper positioning helps planes land and can also guide drones and weapons. The study comes from the firm that helped build the network, so treat it as the maker's own assessment.",
+      "visual": "satellite",
+      "stat": {
+        "value": "0.39 m",
+        "label": "horizontal accuracy of Pakistan's Pak-SBAS network in a 90-day test, per a Chinese study cited by SCMP"
+      },
+      "photo_query": "Satellite ground station antenna",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large white satellite dish antenna pointed at a pale sky on a dry plain, low hills behind.",
+      "source_name": "South China Morning Post",
+      "source_url": "https://www.scmp.com/news/china/science/article/3379586/china-boosts-pakistans-satellite-positioning-accuracy-04-metres-amid-indian-rivalry"
+    },
+    {
+      "id": "dhaka-party-offices-torched-after-hasina-bid",
+      "category": "Asia",
+      "region": "Bangladesh",
+      "headline": "Party offices vandalised and set on fire in Dhaka after Hasina's failed return",
+      "tweet": "Dhaka burned after Hasina's failed return. NCP supporters vandalised and set fire to Awami League and Jatiya Party offices on Monday, ANI reports citing Prothom Alo. Police used tear gas. My take: India needs a calm neighbour, not a winner. #Bangladesh #Dhaka",
+      "take": "India shares a border of over 4,000 km with Bangladesh. Street violence there means pressure on the border, on trade through Petrapole and on Indians' safety.",
+      "visual": "ballot",
+      "photo_query": "Dhaka street",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A city street at dusk with smoke drifting past shuttered shops and scattered debris on the road, street lamps glowing.",
+      "source_name": "ANI via The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/world/violence-erupts-in-dhaka-after-hasinas-failed-return-bid-ncp-activists-vandalise-awami-league-jatiya-party-offices"
+    },
+    {
+      "id": "pakistan-replies-kabul-act-on-assurances",
+      "category": "Asia",
+      "region": "Pakistan / Afghanistan",
+      "headline": "Pakistan tells Kabul to act on its assurances, says it can defend itself",
+      "tweet": "Pakistan has answered Kabul. \"Afghan territory must not be used for terrorism against Pakistan,\" its Foreign Office says, adding it keeps the right to defend itself, The Nation reports. Debate: Pakistan now says what India has told Pakistan for decades. #Pakistan #Afghanistan",
+      "take": "Pakistan thanked Qatar, Turkiye, Saudi Arabia and China for mediating. For India, a Pakistan busy on its western border and a Kabul open to Delhi both change the regional balance.",
+      "visual": "talks",
+      "photo_query": "Torkham border crossing",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A mountain border crossing with a closed gate, parked cargo trucks in a long line and dry rocky hills on both sides.",
+      "source_name": "The Nation",
+      "source_url": "https://www.nation.com.pk/29-Dec-2026/pakistan-links-action-terrorists-talks-taliban-regime"
+    },
+    {
+      "id": "two-tankers-hit-hormuz-ukmto-dec28",
+      "category": "Middle East",
+      "region": "Strait of Hormuz / Oman",
+      "headline": "Two tankers hit by projectiles near Oman in one day, UK maritime agency says",
+      "tweet": "Two tankers were hit by unknown projectiles near Oman's coast in the Strait of Hormuz on Monday, the UK's maritime agency UKMTO says, TAFS reports. One crew member was hurt. Nobody has claimed it. My take: every hit raises ship insurance, and India pays at the pump. #Hormuz #Oil",
+      "take": "A large share of India's oil and gas comes through this strait, and many of the world's seafarers are Indian. Each attack makes ships costlier to send and crews harder to find.",
+      "visual": "ship",
+      "stat": {
+        "value": "2",
+        "label": "tankers reported hit near Oman on 28 December, per UKMTO as cited by TAFS"
+      },
+      "photo_query": "Musandam Oman coast",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large oil tanker moving through a narrow sea passage between bare rocky cliffs, hazy afternoon light on the water.",
+      "source_name": "TAFS, citing UKMTO",
+      "source_url": "https://tafs.uz/en/2026/12/29/tankers-in-the-strait-of-hormuz-two-hits-by-unidentified-projectiles-in-one-day"
+    },
+    {
+      "id": "iran-not-diplomacy-trump-total-control-hormuz",
+      "category": "Middle East",
+      "region": "Iran / United States",
+      "headline": "Iran says no talks under blockade; Trump says the US has 'total control' of Hormuz",
+      "tweet": "\"This is not diplomacy.\" Iran's foreign ministry says no talks until sanctions are lifted and the naval blockade ends, The New Arab reports. Trump says the US has \"total control\" of Hormuz, is \"waiting around\", per The National. Both wait. Our oil bill does not. #Iran #Hormuz",
+      "take": "Each side wants the other to move first. Until one does, Gulf shipping stays risky and crude stays costly for India, which imports most of its oil.",
+      "visual": "talks",
+      "photo_query": "Persian Gulf warship",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A grey naval warship on patrol on calm blue water with a distant oil tanker on the horizon, midday haze.",
+      "source_name": "The New Arab",
+      "source_url": "https://www.newarab.com/news/us-turns-its-sights-cuba-iran-rejects-terms-talks"
+    },
+    {
+      "id": "ukraine-warns-70-missile-strike-before-new-year-truce",
+      "category": "Russia-Ukraine",
+      "region": "Ukraine / Russia",
+      "headline": "Ukraine warns of a 70-missile Russian strike before the New Year truce",
+      "tweet": "About 70 missiles. That is the strike Ukraine's military intelligence says Russia is preparing, days before a 48-hour New Year truce starts late on 30 December, Kyiv Independent reports. 700 Ukrainian POWs are due home that day. Truce and threat, same week. #Ukraine #Russia",
+      "take": "Russia has not confirmed any such plan; this is Ukraine's warning. For India, a war that pauses for holidays but does not end keeps fuel, fertiliser and shipping costs uncertain.",
+      "visual": "missile",
+      "stat": {
+        "value": "~70",
+        "label": "missiles Russia may use in a coming strike, per Ukraine's military intelligence chief"
+      },
+      "photo_query": "Kyiv skyline winter",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A snow-dusted city skyline at night with many dark apartment blocks and a few lit windows, a wide frozen river in front.",
+      "source_name": "The Kyiv Independent",
+      "source_url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/"
+    },
+    {
+      "id": "putin-stubb-missile-finland-malfunction",
+      "category": "Europe",
+      "region": "Russia / Finland",
+      "headline": "Putin tells Finland a Russian missile entered its airspace by malfunction",
+      "tweet": "A Russian missile flew into NATO member Finland. In a call with President Stubb on Monday, Putin put it down to a technical malfunction, Kyiv Independent reports. Finland wants a full account. My take: one stray missile is how a regional war becomes a bigger one. #Russia #Finland",
+      "take": "Finnish authorities assessed the object as a Kh-101 cruise missile, the report says. India has friends on both sides and gains nothing from a Russia-NATO clash.",
+      "visual": "missile",
+      "stat": {
+        "value": "1,340 km",
+        "label": "length of Finland's border with Russia, per Kyiv Independent"
+      },
+      "photo_query": "Finland Russia border forest",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A snowy pine forest with a border fence and a watchtower running along a cleared strip, pale winter sun.",
+      "source_name": "The Kyiv Independent",
+      "source_url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"
+    }
+  ],
+  "threads": [
+    {
+      "id": "rbi-banking-report-two-sides",
+      "title": "India's banks: cleanest books in decades, but bigger frauds",
+      "category": "India",
+      "visual": "chart",
+      "tweets": [
+        "The RBI has released its yearly report card on Indian banks. Two numbers tell two different stories: bad loans at 1.5%, and Rs 48,379 crore caught up in fraud. Here is what both mean for you.",
+        "First, the good news. Bad loans at banks fell from 1.7% in March 2026 to 1.5% in September, a multi-decade low, PTI reports from the RBI's report. Banks also hold capital of 17.6%. In plain words: they have a thick cushion.",
+        "Now the worry. Fraud cases fell 57% to 10,085 in 2025-26, but the money involved rose 56% to Rs 48,379 crore, Deccan Chronicle reports. Fewer cases, much bigger amounts.",
+        "One reason: 315 older cases worth Rs 30,364 crore were reported afresh after a 2023 Supreme Court ruling. The RBI also notes that fraud figures do not always mean final losses.",
+        "My take: Indian banks are stronger than they have been in decades. The next fight is not bad loans, it is big-ticket fraud and cyber risk. Strong books deserve strong locks. #RBI #Banking"
+      ],
+      "source_name": "PTI via The Hans India",
+      "source_url": "https://www.thehansindia.com/business/banks-gross-npas-declines-to-multi-decadal-low-of-15-pc-at-end-sep-2026-rbi-1156865"
+    }
+  ]
+}
