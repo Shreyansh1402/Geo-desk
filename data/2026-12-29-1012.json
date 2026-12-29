@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "gst-bills-parliament-arrest-powers-removed",
+      "category": "India",
+      "region": "India",
+      "headline": "Parliament clears three GST bills; tax officers lose arrest powers",
+      "tweet": "Parliament has cleared 3 GST amendment bills, PTI reports. Tax officers lose the power to arrest, and prosecution starts only above Rs 5 crore. The general penalty drops from Rs 25,000 to Rs 10,000. My take: a tax law should collect tax, not scare small traders. #GST #MSME",
+      "take": "The Rajya Sabha returned the bills on Monday after the Lok Sabha passed them on 24 December. Most changes start on 1 April 2027, so small businesses should watch how the rules are written.",
+      "visual": "gavel",
+      "stat": {
+        "value": "Rs 5 crore",
+        "label": "new threshold for GST prosecution, per PTI"
+      },
+      "fact": "The Lok Sabha passed the three bills on 24 December; the Rajya Sabha returned them on 28 December, PTI reports.",
+      "photo_query": "Parliament House New Delhi",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A stack of tax invoices and a calculator on a small shop counter in an Indian market, shelves of goods softly blurred behind.",
+      "source_name": "PTI via Kashmir Reader",
+      "source_url": "https://kashmirreader.com/2026/12/29/parliament-approves-3-gst-amendment-bills/"
+    },
+    {
+      "id": "india-mea-cuba-deeply-concerning-envoy-almost-normal",
+      "category": "India",
+      "region": "India / Cuba",
+      "headline": "India calls the US strike on Cuba 'deeply concerning'; envoy says Havana is 'almost normal'",
+      "tweet": "India has spoken on Cuba. The MEA calls the US strike on Havana port \"deeply concerning\" and asks for restraint and respect for sovereignty, The Tribune reports. India's envoy in Havana says things are \"almost normal\" and no Indian is stranded, per NationPress. #Cuba #MEA",
+      "take": "India is choosing careful words: concern for sovereignty without naming the US. The embassy has asked Indians in Cuba to stay cautious and register with it.",
+      "visual": "globe",
+      "fact": "Ambassador Hansraj Singh Verma described the Indian community in Cuba as very small, NationPress reports.",
+      "photo_query": "Havana harbour",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A wide view of an old Caribbean harbour city at dawn, calm water, a seawall road with vintage cars in the distance.",
+      "source_name": "The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/india/india-expresses-deep-concern-over-us-strike-on-havana-port-in-cuba"
+    },
+    {
+      "id": "brent-crosses-91-sensex-holds-fii-buying",
+      "category": "Tech & Trade",
+      "region": "India",
+      "headline": "Brent crosses $91 after the tanker hits; Sensex still holds above 82,600",
+      "tweet": "Brent crude is up 1.1% to about $91.20 after two tankers were hit near Oman, News24 reports citing ANI. Yet the Sensex was up 178 points at 82,697 at 10 am, Business Standard says. My take: the market is calm. Your fuel bill may not be. #Sensex #CrudeOil",
+      "take": "Foreign investors bought shares worth about Rs 1,298 crore on Monday. But India buys most of its oil abroad, so every dollar on Brent raises the import bill. Stocks are steady for now because the Cuba strike has not spread.",
+      "visual": "chart",
+      "stat": {
+        "value": "$91.20",
+        "label": "Brent crude a barrel on Tuesday morning, per News24 citing ANI"
+      },
+      "photo_query": "Bombay Stock Exchange building",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A tall stock exchange tower in a busy Indian city street in morning light, traffic passing below.",
+      "source_name": "Business Standard",
+      "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+    },
+    {
+      "id": "exports-april-november-645-billion-up-15-percent",
+      "category": "Tech & Trade",
+      "region": "India",
+      "headline": "India's exports are up 15% this year, after a record $862.8 billion last year",
+      "tweet": "$645 billion. That is India's total exports from April to November, up 15.26% on last year, a PIB backgrounder says, as cited by CrackTarget. Last year's full total was a record $862.8 billion. Hot take: with oil at $91, exports are the cushion India needs. #Exports #MakeInIndia",
+      "take": "Strong exports bring in the dollars that pay for costly oil. The new trade deals with the US, EU and Canada will show whether this pace can last.",
+      "visual": "ship",
+      "stat": {
+        "value": "15.26%",
+        "label": "growth in India's total exports, April-November, per PIB as cited by CrackTarget"
+      },
+      "photo_query": "Jawaharlal Nehru Port container terminal",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Rows of coloured shipping containers and tall cranes at a large Indian seaport, a cargo ship being loaded.",
+      "source_name": "CrackTarget (citing PIB)",
+      "source_url": "https://cracktarget.com/current-affairs-28-december-2026/"
+    },
+    {
+      "id": "delhi-metro-magenta-line-phase-4-trial-runs",
+      "category": "Infrastructure",
+      "region": "India / Delhi",
+      "headline": "Trial runs begin on a new 6 km stretch of Delhi Metro's Magenta Line",
+      "tweet": "Trial runs have begun on a new 6 km stretch of Delhi Metro's Magenta Line, from Krishna Park Extension to Deepali Chowk, CrackTarget's digest reports. The Delhi-NCR network will reach 422 km. My take: this is how you fight Delhi's smog. #DelhiMetro #Infrastructure",
+      "take": "The stretch brings the metro to Paschim Vihar, Peeragarhi and Mangolpuri in west Delhi. More metro means fewer cars on roads in a city that chokes every winter.",
+      "visual": "train",
+      "stat": {
+        "value": "422 km",
+        "label": "Delhi-NCR metro network length after this stretch, per CrackTarget's digest"
+      },
+      "photo_query": "Delhi Metro Magenta Line train",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A modern metro train on an elevated track above a wide city road in soft winter haze, a new station building beside it.",
+      "source_name": "CrackTarget",
+      "source_url": "https://cracktarget.com/current-affairs-28-december-2026/"
+    },
+    {
+      "id": "india-first-indigenous-h5n1-poultry-vaccine-icar",
+      "category": "Science",
+      "region": "India",
+      "headline": "India now has its first home-made bird flu vaccine for poultry, ICAR review says",
+      "tweet": "India now has its first home-made H5N1 bird flu vaccine for poultry, the farm research body ICAR says in its 2026 review, as cited by CrackTarget. It also lists 386 new crop varieties across 44 crops. My take: quiet lab work protects our food more than slogans. #ICAR #BirdFlu",
+      "take": "Bird flu outbreaks force farmers to kill whole flocks and push up egg and chicken prices. A local vaccine cuts dependence on imports when the next outbreak comes.",
+      "visual": "flask",
+      "stat": {
+        "value": "386",
+        "label": "new crop varieties across 44 crops in 2026, per ICAR's review as cited by CrackTarget"
+      },
+      "photo_query": "Poultry farm India",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A clean laboratory bench with vaccine vials and a pipette, a window showing farmland outside.",
+      "source_name": "CrackTarget (citing ICAR year-end review)",
+      "source_url": "https://cracktarget.com/current-affairs-28-december-2026/"
+    },
+    {
+      "id": "kuki-zo-council-asks-ec-defer-manipur-polls",
+      "category": "India",
+      "region": "India / Manipur",
+      "headline": "Kuki-Zo Council asks the Election Commission to put off Manipur's Assembly polls",
+      "tweet": "The Kuki-Zo Council has asked the Election Commission to put off Manipur's Assembly polls until peace returns, and wants President's Rule, Indian Opinion reports. It says civil groups were not consulted. Debate: can a vote be fair before peace comes? #Manipur #Elections",
+      "take": "The request went in a memorandum to the Chief Election Commissioner. The Commission's answer will show how it weighs the right to vote against safety on the ground.",
+      "visual": "ballot",
+      "photo_query": "Imphal valley Manipur",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Green hills and a winding road in a north-east Indian valley under morning mist, a small empty polling booth tent by the roadside.",
+      "source_name": "Indian Opinion",
+      "source_url": "https://indianopinion.org/today-in-india-29-december-2026"
+    },
+    {
+      "id": "lok-sabha-three-bills-railways-anti-doping-tobacco",
+      "category": "India",
+      "region": "India",
+      "headline": "Lok Sabha lists three bills for today, a day before the session ends",
+      "tweet": "Three bills are listed in the Lok Sabha today: the Railways (Amendment) Bill, the National Anti-Doping (Amendment) Bill and the Tobacco Board (Amendment) Bill, News24 reports. The session ends tomorrow. My take: three bills in a day leaves little debate. #Parliament #LokSabha",
+      "take": "The Winter Session ends on 30 December. Bills pushed through in the final days often get the least scrutiny, so watch what the Railways bill changes.",
+      "visual": "gavel",
+      "photo_query": "Sansad Bhavan",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A grand sandstone parliament building with a circular colonnade on a foggy winter morning, empty lawns in front.",
+      "source_name": "News24",
+      "source_url": "https://news24online.com/india/breaking-news-live-updates-december-29-2026-india-news-delhi-ncr-weather-dense-fog-aqi-today-sheikh-hasina-return-parliament-winter-session-pm-modi-rahul-gandhi-yogi-adityanath-manipur-violence-world/966824"
+    },
+    {
+      "id": "unsc-emergency-meeting-cuba-guterres-condemns",
+      "category": "Americas",
+      "region": "Cuba / UN",
+      "headline": "UN Security Council meets on Cuba today; Guterres condemns the US strike",
+      "tweet": "The UN Security Council meets on Cuba today at 10 am New York time, 8.30 pm in India. Russia's mission says Moscow and Beijing asked for it, ANI reports. UN chief Guterres: \"I condemn this attack which is in violation of international law.\" The US holds a veto. #Cuba #UNSC",
+      "take": "No resolution against the US can pass because of its veto, so this is about world opinion. India is not on the Council now, but its call for respect for sovereignty will be read closely.",
+      "visual": "talks",
+      "photo_query": "United Nations Security Council chamber",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. An empty horseshoe-shaped council table in a large meeting chamber with a mural wall, soft overhead light.",
+      "source_name": "ANI via The Tribune",
+      "source_url": "https://www.tribuneindia.com/news/cuba-military-strikes/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint"
+    },
+    {
+      "id": "trump-cuba-not-finished-rubio-talks-cuba-denies",
+      "category": "Americas",
+      "region": "US / Cuba",
+      "headline": "Trump on Cuba: 'we're not finished'; Havana denies any talks with Washington",
+      "tweet": "\"They'll do as we say.\" Trump says if talks with Cuba fail, \"we're not finished\", and that Rubio spoke to Cuban leaders, Al Jazeera reports. Cuba's foreign minister denies any talks. Hot take: bomb first, talk later is no world order. #Cuba #Trump",
+      "take": "Cuba's president says one person was hurt. Trump admitted there was no statement that Cuba was about to attack. For India, the worry is a world where big powers strike first, a habit others nearby could copy.",
+      "visual": "missile",
+      "fact": "Four US warplanes hit four warehouse units at the Havana port facility at about 2:57 am local time, Al Jazeera reports.",
+      "photo_query": "Port of Havana",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Warehouses and cranes at a Caribbean port at first light, a thin line of smoke rising far away over the water.",
+      "source_name": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba"
+    },
+    {
+      "id": "trump-iran-just-hanging-around-talks-via-qatar-uae-iraq",
+      "category": "Middle East",
+      "region": "Iran / US",
+      "headline": "Trump on Iran: 'We're just hanging around'; US message went through Qatar, UAE and Iraq",
+      "tweet": "\"We're not fighting now with Iran. We're just hanging around.\" Trump says Iran wants to talk, Gulf News reports. Iranian state TV says the US request came via Qatar, the UAE and Iraq. No date is set. My take: India's oil is stuck in this pause. #Iran #Hormuz",
+      "take": "Iran's and Oman's foreign ministers also spoke by phone on Monday, with no result made public. Until talks begin, Hormuz stays risky and India's oil stays costly.",
+      "visual": "talks",
+      "photo_query": "Strait of Hormuz",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A narrow sea strait seen from rocky cliffs at sunset, two oil tankers far apart on calm water.",
+      "source_name": "Gulf News",
+      "source_url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+    },
+    {
+      "id": "centcom-destroys-iran-sea-drone-53-tankers-stuck",
+      "category": "Middle East",
+      "region": "Iran / Gulf",
+      "headline": "US says it destroyed an Iranian sea drone suspected of laying mines in Hormuz",
+      "tweet": "The US military says its aircraft destroyed an Iranian sea drone on 28 December suspected of trying to lay mines in Hormuz, Gulf News reports. Monitor UANI counts 53 loaded oil tankers stuck off Iran. Mines there mean costlier fuel here. #Hormuz #OilPrices",
+      "take": "The US Central Command did not say whether any mines were actually laid. Even the fear of mines raises ship insurance, and India pays for that in its oil and gas bills.",
+      "visual": "ship",
+      "stat": {
+        "value": "53",
+        "label": "oil-laden tankers still along Iran's coast, per monitoring group UANI via Gulf News"
+      },
+      "photo_query": "Oil tanker Gulf of Oman",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large oil tanker at anchor on a hazy sea, a grey patrol aircraft small in the sky above.",
+      "source_name": "Gulf News",
+      "source_url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+    },
+    {
+      "id": "zelensky-us-interceptors-delayed-nasams",
+      "category": "Russia-Ukraine",
+      "region": "Ukraine",
+      "headline": "Zelensky says US air defence missiles are delayed as Russia readies a big strike",
+      "tweet": "Ukraine's shield is running late. Zelensky says deliveries of US interceptor missiles have been delayed, \"particularly\" a large package for NASAMS air defence systems, Reuters reports. My take: India is right to build its own air defence. #Ukraine #Russia",
+      "take": "Zelensky says Russia is readying dozens of missiles before the New Year truce. The lesson for India: weapons that depend on a foreign supplier can arrive late when you need them most.",
+      "visual": "shield",
+      "photo_query": "NASAMS air defence launcher",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A truck-mounted air defence launcher under camouflage netting in a snowy field at dusk.",
+      "source_name": "Reuters via Free Malaysia Today",
+      "source_url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/zelensky-says-russia-gearing-up-for-new-attacks-on-infrastructure"
+    },
+    {
+      "id": "pakistan-2026-deadliest-year-since-2015-crss",
+      "category": "Asia",
+      "region": "Pakistan",
+      "headline": "Pakistan had its deadliest year since 2015, with 3,801 killed, think tank says",
+      "tweet": "3,801 people were killed in violence in Pakistan in 2026, its deadliest year since 2015, says Islamabad think tank CRSS, Arab News reports. Deaths in Balochistan doubled to 1,926. My take: an unstable neighbour is never good news for India's borders. #Pakistan #Balochistan",
+      "take": "The count includes 2,364 militants, with the rest civilians and security personnel. Balochistan and Khyber Pakhtunkhwa, both on the Afghan side, saw over 96% of the deaths.",
+      "visual": "helmet",
+      "stat": {
+        "value": "3,801",
+        "label": "violence-linked deaths in Pakistan in 2026, per think tank CRSS via Arab News"
+      },
+      "photo_query": "Quetta Balochistan",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A dry mountain road with a roadside checkpoint barrier and sandbags in a rugged brown landscape.",
+      "source_name": "Arab News",
+      "source_url": "https://www.arabnews.pk/pakistan/with-3801-casualties-2026-was-pakistans-deadliest-year-in-over-a-decade-report-3011335"
+    }
+  ],
+  "threads": [
+    {
+      "id": "gst-bills-what-changes-explainer-dec29",
+      "title": "Parliament's three GST bills: what changes for small businesses",
+      "category": "India",
+      "visual": "gavel",
+      "tweets": [
+        "Parliament has cleared three GST amendment bills, PTI reports. The Lok Sabha passed them on 24 December and the Rajya Sabha sent them back on Monday. Here is what changes for traders and small businesses, in plain words.",
+        "Less fear. Tax officers lose the power to arrest. A case can go to prosecution only when the amount is above Rs 5 crore. The rule of a fixed minimum jail term is removed, per the PTI report.",
+        "Smaller fines. The general penalty falls from Rs 25,000 to Rs 10,000. If you pay the due tax and interest within a set time, a 5% charge replaces the penalty. GST notices need a minimum amount of Rs 10,000.",
+        "On the road and in the shop. Stopping goods in transit will need a written order from a Joint Commissioner-rank officer. Businesses can claim tax credit on free samples and on goods destroyed after expiry.",
+        "Most changes start on 1 April 2027. The Finance Minister says they help consumers and businesses, \"particularly MSMEs\". My take: good step. The real test is whether officers on the ground follow it."
+      ],
+      "source_name": "PTI via Kashmir Reader",
+      "source_url": "https://kashmirreader.com/2026/12/29/parliament-approves-3-gst-amendment-bills/"
+    }
+  ]
+}
