@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "dhaka-summons-indian-envoy",
+      "category": "Asia",
+      "region": "Bangladesh / India",
+      "headline": "Bangladesh summons India's High Commissioner over Hasina's border appearance",
+      "tweet": "Bangladesh summoned India's High Commissioner today and handed him a protest note. Dhaka calls Hasina's appearance at Petrapole a \"carefully staged event\" and again demands her extradition, PTI reports. My take: India must state its Hasina policy clearly. #Bangladesh #India",
+      "take": "This is the first formal protest from Dhaka after Monday's failed return. India shares a 4,000 km border with Bangladesh, so a long diplomatic fight hurts trade, security and border states.",
+      "visual": "talks",
+      "fact": "Sheikh Hasina was sentenced to death in absentia in Bangladesh in November 2025, PTI notes.",
+      "photo_query": "Petrapole border",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A wide border road with a closed boundary gate, parked cargo trucks on both sides and winter haze, seen from a distance.",
+      "source_name": "Business Standard (PTI)",
+      "source_url": "https://www.business-standard.com/external-affairs-defence-security/news/bangladesh-summons-indian-envoy-over-hasina-s-failed-attempt-to-return-126122900245_1.html"
+    },
+    {
+      "id": "kamjong-seven-killed",
+      "category": "India",
+      "region": "Manipur",
+      "headline": "Seven Naga men killed in a suspected militant attack in Manipur's Kamjong",
+      "tweet": "Seven Naga men were shot dead when two vehicles were fired on in Manipur's Kamjong district on Monday evening, The Federal reports. No group has claimed it. The injured count is 1 in The Federal and 2 in News24. My take: a fast, open probe matters more than blame now. #Manipur",
+      "take": "A Naga body says the dead include four civil society leaders, a student activist and two village guards. This comes as Manipur waits for a decision on Assembly polls, so calm in the hills is a national concern.",
+      "visual": "shield",
+      "stat": {
+        "value": "7",
+        "label": "people killed in the Kamjong attack on 28 December, per officials cited by The Federal"
+      },
+      "photo_query": "Kamjong district Manipur hills",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. An empty winding hill road through green forested hills in north-east India under grey evening light.",
+      "source_name": "The Federal",
+      "source_url": "https://thefederal.com/category/states/north-east/manipur/seven-nagas-killed-in-suspected-militant-attack-in-manipur-kamjong-267767"
+    },
+    {
+      "id": "sensex-down-500-defence",
+      "category": "India",
+      "region": "India / Markets",
+      "headline": "Sensex falls 500 points by 1 pm; HAL drops 4% as defence shares slide",
+      "tweet": "Sensex was down 506 points at 82,013 at 1 pm and Nifty down 179 at 25,211, Business Standard reports. Realty and PSU banks led the fall. HAL lost 4% and the defence index fell about 2%. Hot take: after a strong year, year-end profit booking should surprise nobody. #Sensex #Nifty",
+      "take": "Monday's gains were wiped out in half a day. Thin year-end trading makes swings bigger, so small investors should not read too much into one session.",
+      "visual": "chart",
+      "stat": {
+        "value": "-506",
+        "label": "points on the Sensex at 1 pm on 29 December, per Business Standard"
+      },
+      "photo_query": "Bombay Stock Exchange building",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A tall stock exchange tower in a busy city street under a hazy afternoon sky, traffic blurred below.",
+      "source_name": "Business Standard",
+      "source_url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html"
+    },
+    {
+      "id": "mv-bill-licence-points",
+      "category": "India",
+      "region": "India / Parliament",
+      "headline": "New Motor Vehicles Bill brings licence points and lets 16-year-olds ride small e-bikes",
+      "tweet": "Break traffic rules again and again, lose your licence. The Motor Vehicles (Amendment) Bill 2026 in the Lok Sabha brings a points system for licences. It also lets 16-year-olds ride e-bikes up to 1,500 W and 40 kmph, DriveSpark reports. #RoadSafety #Parliament",
+      "take": "The Bill does not say how many points mean suspension; the Centre will set that later in rules. For a country with one of the world's highest road death counts, the details will decide if this works.",
+      "visual": "gavel",
+      "fact": "Under the Bill, drivers aged 75 and above must pass a driving test when renewing a licence, DriveSpark reports.",
+      "photo_query": "Traffic in Delhi",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A crowded city junction with cars, buses and scooters waiting at a traffic signal, shot from above in soft morning light.",
+      "source_name": "DriveSpark",
+      "source_url": "https://www.drivespark.com/four-wheelers/2026/motor-vehicles-amendment-bill-2026-proposesals-explained-088751.html"
+    },
+    {
+      "id": "mv-bill-take",
+      "category": "India",
+      "region": "India / Road safety",
+      "headline": "The licence points Bill leaves the key numbers to the government",
+      "tweet": "The new Motor Vehicles Bill gives a recorded warning for speeding up to 20% over the limit, and lets police detain uninsured vehicles, DriveSpark reports. But point values are left to later rules. My take: points only work if cameras, not bribes, do the counting. #RoadSafety",
+      "take": "Points systems cut repeat offences in many countries because the penalty builds up. India's test will be honest, automatic enforcement across states.",
+      "visual": "gavel",
+      "photo_query": "Speed camera highway India",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A multi-lane national highway with an overhead camera gantry and light traffic at dusk.",
+      "source_name": "DriveSpark",
+      "source_url": "https://www.drivespark.com/four-wheelers/2026/motor-vehicles-amendment-bill-2026-proposesals-explained-088751.html"
+    },
+    {
+      "id": "sugar-duty-free-imports",
+      "category": "Tech & Trade",
+      "region": "India / Farm trade",
+      "headline": "India, a top sugar producer, is importing duty-free sugar as output is set to fall",
+      "tweet": "India is buying sugar from abroad. Traders have booked 7-8 lakh tonnes of duty-free raw sugar and imports could reach 30 lakh tonnes in 2026-27, a sugar co-op federation chief says, ChiniMandi reports. Home output may fall 5%. Hot take: drought is now a trade policy issue. #Sugar",
+      "take": "Until August imports faced a 100% duty. Cheaper imports help keep prices steady for families, but cane farmers and mills will watch how much comes in.",
+      "visual": "ship",
+      "stat": {
+        "value": "265 lakh t",
+        "label": "India's expected sugar output this season, down about 5%, per an industry body cited by ChiniMandi"
+      },
+      "photo_query": "Sugarcane field Maharashtra",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A wide sugarcane field with dry cracked soil at the edge and a sugar mill chimney far in the background.",
+      "source_name": "ChiniMandi",
+      "source_url": "https://www.chinimandi.com/indian-sugar-mills-and-refiners-step-up-duty-free-imports-as-global-prices-slump/"
+    },
+    {
+      "id": "three-firms-cyber-incidents",
+      "category": "Tech & Trade",
+      "region": "India / Cybersecurity",
+      "headline": "Bandhan Bank, CreditAccess Grameen and Info Edge all report cyber incidents",
+      "tweet": "Three more listed Indian firms have reported cyber incidents: Bandhan Bank, CreditAccess Grameen and Info Edge, Upstox reports. All say services or finances are not hit. Axis Bank disclosed one a day earlier. My take: four in two days needs a word from regulators. #CyberSecurity",
+      "take": "Info Edge says the breach was at its Jeevansathi platform and a subsidiary, and that these do not store payment or banking data. Customers should still watch for phishing calls and messages.",
+      "visual": "shield",
+      "photo_query": "Data center server room",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Rows of server racks with blue indicator lights in a dim data centre corridor.",
+      "source_name": "Upstox",
+      "source_url": "https://upstox.com/news/market-news/stocks/credit-access-grameen-bandhan-bank-info-edge-report-cybersecurity-incidents-here-is-what-happened/article-205730/"
+    },
+    {
+      "id": "renewables-record-51gw",
+      "category": "Infrastructure",
+      "region": "India / Energy",
+      "headline": "India adds a record 51.69 GW of renewable power in 2026",
+      "tweet": "51.69 GW. That is the renewable power capacity India added in 2026 up to November, its highest ever in a year, the Renewable Energy Ministry's year-end review says. The total is now 309.70 GW. Solar alone added 44.73 GW. #RenewableEnergy #Solar #India",
+      "take": "More home-made power means less imported fuel, which matters when Brent is near $90. The next test is storage and grid lines so this power is not wasted.",
+      "visual": "chart",
+      "stat": {
+        "value": "309.70 GW",
+        "label": "India's installed renewable capacity on 30 November 2026, per the MNRE year-end review"
+      },
+      "fact": "Non-fossil sources are about 55.9% of India's installed power capacity, the same review says.",
+      "photo_query": "Solar park Rajasthan",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Endless rows of solar panels across a flat desert plain under a clear sky, with wind turbines on the horizon.",
+      "source_name": "PIB",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&reg=48&lang=2"
+    },
+    {
+      "id": "major-ports-record-cargo",
+      "category": "Infrastructure",
+      "region": "India / Ports",
+      "headline": "India's major ports handle a record 915 million tonnes of cargo",
+      "tweet": "915.17 million tonnes. India's major ports handled that much cargo in 2025-26, a record and 7% more than the year before, the Ports Ministry's year-end review says, as carried by DD News. Cargo on rivers reached 218 MT, up from 18 MT in 2013-14. #Ports #Infrastructure",
+      "take": "Faster ports mean cheaper exports and imports. With Hormuz risky and trade deals signed, port capacity is one thing India fully controls.",
+      "visual": "ship",
+      "stat": {
+        "value": "915.17 MT",
+        "label": "cargo handled by India's major ports in FY 2025-26, per the Ports Ministry"
+      },
+      "photo_query": "Jawaharlal Nehru Port container terminal",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large container terminal with tall cranes loading a cargo ship at sunrise, stacked containers in the foreground.",
+      "source_name": "DD News (PIB)",
+      "source_url": "https://ddnews.gov.in/en/mopsw-year-end-review-2026-major-ports-handle-record-915-17-mt-cargo-inland-waterways-movement-rises-to-218-mt/"
+    },
+    {
+      "id": "fog-trains-delayed",
+      "category": "India",
+      "region": "North India",
+      "headline": "Dense fog delays Delhi-bound trains by up to 140 minutes",
+      "tweet": "Visibility fell to about 50 metres in parts of Lucknow this morning. Dense fog delayed Delhi-bound trains by up to 140 minutes, ANI reports from the 6.10 am railway report. IMD warns of very dense fog across the northern plains. Travelling? Check your train first. #Fog #Delhi",
+      "take": "Delhi's minimum may drop to 5-7 degrees on Wednesday, ANI reports citing the forecast. Fog season hits rail, road and flights every year, right in the holiday rush.",
+      "visual": "train",
+      "photo_query": "Fog railway station India",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A railway platform and tracks fading into thick white winter fog, signal lights glowing faintly.",
+      "source_name": "Asianet Newsable (ANI)",
+      "source_url": "https://newsable.asianetnews.com/india/dense-fog-and-bitter-cold-disrupt-railway-operations-across-north-india-articleshow-ll27twv"
+    },
+    {
+      "id": "unsc-cuba-waltz-veto",
+      "category": "Americas",
+      "region": "US / Cuba",
+      "headline": "US envoy defends the Cuba strike before today's Security Council meeting",
+      "tweet": "Before today's UN Security Council meeting on Cuba, US envoy Mike Waltz says the strike \"eliminated a potential threat to critical infrastructure\" in Florida, IANS reports. It expects no outcome because of the US veto. Hot take: a veto ends a vote, not a debate. #Cuba #UN",
+      "take": "India is not on the Council now, so it can only speak from outside. The meeting is at 8.30 pm India time; watch what Russia and China propose.",
+      "visual": "globe",
+      "photo_query": "United Nations Security Council chamber",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. An empty horseshoe-shaped council table with vacant chairs in a large formal hall, soft overhead light.",
+      "source_name": "The Hawk (IANS)",
+      "source_url": "https://www.thehawk.in/news/world/america/unsc-to-meet-in-emergency-session-on-us-bombing-of-cuba"
+    },
+    {
+      "id": "oil-pulls-back-iran-talks",
+      "category": "Middle East",
+      "region": "Gulf / Oil",
+      "headline": "Oil slips as traders bet on US-Iran talks despite the tanker attacks",
+      "tweet": "Oil has turned lower. US crude was near $79.64, down about 1.5%, as hopes of US-Iran talks beat fear over tanker attacks, Business Standard reports. A Mirae Asset Sharekhan analyst sees more downside if talks happen. For India, cheaper crude helps the rupee. #CrudeOil #Iran",
+      "take": "Earlier today prices were rising on the tanker hits. The swing shows the market is trading headlines, so fuel-cost relief for India is not locked in yet.",
+      "visual": "chart",
+      "stat": {
+        "value": "$79.64",
+        "label": "US crude (WTI) price around 11 am IST on 29 December, per Business Standard"
+      },
+      "photo_query": "Oil tanker Arabian Sea",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A large oil tanker sailing on calm open sea under a pale morning sky, seen from far away.",
+      "source_name": "Business Standard",
+      "source_url": "https://www.business-standard.com/markets/news/crude-oil-prices-fall-as-prospects-of-us-iran-talks-offset-supply-risks-126122900255_1.html"
+    },
+    {
+      "id": "hormuz-sanctioned-ships-india-coast",
+      "category": "Middle East",
+      "region": "Hormuz / Arabian Sea",
+      "headline": "Monitor spots five US-sanctioned cargo ships off India's west coast",
+      "tweet": "Five US-sanctioned cargo ships are sitting off India's west coast, several sending false registration details, says monitoring group UANI, Iran International reports. The UN shipping body IMO counts 187 incidents and 32 seafarers killed since the Iran war began. #Hormuz #Shipping",
+      "take": "The Gulf crisis is now visible in waters near India. Thousands of Indians work on merchant ships, so the seafarer toll is a direct Indian concern.",
+      "visual": "ship",
+      "stat": {
+        "value": "32",
+        "label": "seafarers killed in 187 incidents since the Iran war began, per IMO figures cited by Iran International"
+      },
+      "photo_query": "Cargo ships anchored Arabian Sea",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. Several cargo ships anchored far apart on a hazy sea near a coastline at dawn.",
+      "source_name": "Iran International",
+      "source_url": "https://www.iranintl.com/en/202612292984"
+    },
+    {
+      "id": "ukraine-new-year-truce-swap",
+      "category": "Russia-Ukraine",
+      "region": "Ukraine / Russia",
+      "headline": "New Year truce in Ukraine starts at 2.31 am India time on 31 December",
+      "tweet": "The 48-hour New Year truce in Ukraine starts at 11.01 pm Kyiv time on 30 December, that is 2.31 am on 31 December in India, Kyiv Post reports. Kyiv had wanted at least two weeks without a break. A prisoner swap of 1,702 from each side is under way. #Ukraine #Russia",
+      "take": "A third 48-hour pause is set for 5 to 7 January. Short truces save lives for a few days, but only a lasting deal would calm the oil and fertiliser prices India pays.",
+      "visual": "talks",
+      "stat": {
+        "value": "1,702",
+        "label": "prisoners to be exchanged by each side, as announced by Trump, per Kyiv Post"
+      },
+      "photo_query": "Kyiv skyline winter",
+      "image_prompt": "Photorealistic editorial image, wide 16:9, natural light, no people's faces, no text, no logos. A snow-covered city skyline with a wide frozen river and bridges under a grey winter sky.",
+      "source_name": "Kyiv Post",
+      "source_url": "https://www.kyivpost.com/post/94109"
+    }
+  ],
+  "threads": [
+    {
+      "id": "dhaka-summons-envoy-thread",
+      "title": "Dhaka summons India's envoy over Hasina: what it means",
+      "category": "Asia",
+      "visual": "talks",
+      "tweets": [
+        "Bangladesh has formally protested to India. On Tuesday its foreign ministry summoned Indian High Commissioner Dinesh Trivedi to the State Guest House Padma in Dhaka and handed him a protest note, PTI reports. Here is what happened and why it matters.",
+        "The cause: on Monday Sheikh Hasina appeared at Petrapole on the Indian side and tried to cross. Bangladesh's border guards stopped her at Benapole. Dhaka's foreign ministry calls it a \"carefully staged event\" and a matter of \"grave concern\".",
+        "Dhaka's main demand is old: send Hasina back under the extradition treaty. She was sentenced to death in absentia in November 2025. The ministry says the delay risks hurting trust. India's stated line, per PTI: the request is being examined through a legal process.",
+        "India's side so far: government sources said on Monday that Hasina chose to go to the border of her own free will. PTI's report carries no Indian reply to today's summons yet. Bangladesh's PM also chaired an all-party meeting with 44 parties on the unrest.",
+        "My take: India cannot stay silent for long. A neighbour with a 4,000 km shared border is angry, and trade and border security are at stake. Delhi should state its Hasina policy plainly, whatever it is, and keep talking to Dhaka."
+      ],
+      "source_name": "Business Standard (PTI)",
+      "source_url": "https://www.business-standard.com/external-affairs-defence-security/news/bangladesh-summons-indian-envoy-over-hasina-s-failed-attempt-to-return-126122900245_1.html"
+    }
+  ]
+}
